@@ -492,3 +492,4 @@
   .thermal-58mm { page: ndh-thermal-58; }
   .thermal-80mm { page: ndh-thermal-80; }
 }
+.ndh-a4-sheet p, .ndh-a4-sheet li, .ndh-a4-sheet span, .ndh-card textarea, .ndh-card input[type="text"] { unicode-bidi: plaintext; }

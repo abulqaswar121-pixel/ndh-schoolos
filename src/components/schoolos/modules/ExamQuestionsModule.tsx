@@ -30,6 +30,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { ExamSymbolToolbar } from "@/components/schoolos/exam/ExamSymbolToolbar";
 import { useSchoolOS } from "@/context/SchoolOSContext";
 import { getActiveProgrammes } from "@/services/calculations";
 import {
@@ -902,6 +903,8 @@ export function ExamQuestionsModule() {
               </div>
             )}
         </div>
+
+        {!isLockedForTeacher && <ExamSymbolToolbar />}
 
         {/* SECTION A: EDITABLE OBJECTIVE QUESTIONS */}
         <div className="ndh-card space-y-3 p-4 sm:p-5">
