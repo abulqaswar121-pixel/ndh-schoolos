@@ -7,6 +7,7 @@ import {
   Printer,
   Trash2,
   Users,
+  MessageCircle,
 } from "lucide-react";
 import React, { useMemo, useState } from "react";
 import { toast } from "sonner";
@@ -36,6 +37,7 @@ import {
 } from "@/services/calculations";
 import { getResolvedCustomization } from "@/services/customizationDefaults";
 import type { ProgrammeId, Student } from "@/types/school";
+import { buildResultMessage, whatsappDigits, whatsappResultLink } from "@/services/whatsappResult";
 
 export function StudentsModule() {
   const {
@@ -486,6 +488,33 @@ export function StudentsModule() {
                             title="Print Report Card"
                           >
                             <Printer className="h-3.5 w-3.5 text-[#1E3A8A]" />
+                          </Button>
+                        )}
+                        {canPrintReport && (
+                          <Button
+                            size="sm"
+                            variant="outline"
+                            title="Send result to parent on WhatsApp"
+                            onClick={() => {
+                              if (!whatsappDigits(stu.parentPhone)) {
+                                toast.error("Add the parent's phone number first.");
+                                return;
+                              }
+                              const msg = buildResultMessage({
+                                student: stu,
+                                students,
+                                subjects: db.subjects,
+                                scores: db.scores,
+                                classes,
+                                settings,
+                                session: settings.currentSession,
+                                term: termFilter,
+                              });
+                              window.open(whatsappResultLink(stu.parentPhone, msg), "_blank", "noopener");
+                            }}
+                            className="h-8 border-slate-200 bg-white px-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+                          >
+                            <MessageCircle className="h-3.5 w-3.5 text-emerald-600" />
                           </Button>
                         )}
                         {canEdit && stu.status === "Active" && (
