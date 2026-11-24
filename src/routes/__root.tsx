@@ -16,6 +16,7 @@ import { Toaster } from "../components/ui/sonner";
 import { SchoolOSProvider } from "../context/SchoolOSContext";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { registerOfflineServiceWorker } from "../services/offlineService";
+import { AppChrome } from "../components/pwa/AppChrome";
 
 function NotFoundComponent() {
   return (
@@ -105,14 +106,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "theme-color", content: "#0c2340" },
+      { name: "theme-color", content: "#0A1A30" },
       { name: "mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       {
         name: "apple-mobile-web-app-status-bar-style",
         content: "black-translucent",
       },
-      { name: "apple-mobile-web-app-title", content: "NDH SchoolOS" },
+      { name: "apple-mobile-web-app-title", content: "SchoolOS" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -170,6 +171,7 @@ function RootComponent() {
       <SchoolOSProvider>
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
         <Outlet />
+        <AppChrome />
       </SchoolOSProvider>
     </QueryClientProvider>
   );

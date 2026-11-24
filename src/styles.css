@@ -493,3 +493,16 @@
   .thermal-80mm { page: ndh-thermal-80; }
 }
 .ndh-a4-sheet p, .ndh-a4-sheet li, .ndh-a4-sheet span, .ndh-card textarea, .ndh-card input[type="text"] { unicode-bidi: plaintext; }
+
+/* NDH app chrome: splash, top loading line, offline notice */
+:root { --ndh-navy: #0A1A30; --ndh-laser: #38bdf8; --ndh-cyan: #22d3ee; --ndh-porcelain: #f4f5f7; }
+.ndh-splash { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: var(--ndh-navy); transition: opacity .35s ease; }
+.ndh-splash[data-leaving="true"] { opacity: 0; pointer-events: none; }
+.ndh-splash img { width: 96px; height: 96px; object-fit: contain; animation: ndh-fade-pulse 1s ease-out both; }
+.ndh-splash small { color: var(--ndh-laser); letter-spacing: .3em; font-size: 10px; font-weight: 700; animation: ndh-fade .6s ease-out both; }
+.ndh-splash strong { color: var(--ndh-porcelain); font-size: 22px; font-weight: 800; animation: ndh-fade .6s .15s ease-out both; }
+@keyframes ndh-fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes ndh-fade-pulse { 0% { opacity: 0; transform: scale(.9); filter: drop-shadow(0 0 0 var(--ndh-cyan)); } 60% { opacity: 1; filter: drop-shadow(0 0 18px var(--ndh-cyan)); } 100% { opacity: 1; transform: scale(1); filter: drop-shadow(0 0 6px var(--ndh-laser)); } }
+.ndh-progress { position: fixed; top: 0; left: 0; height: 2px; z-index: 9998; background: linear-gradient(90deg, var(--ndh-cyan), var(--ndh-laser)); box-shadow: 0 0 8px var(--ndh-laser); transition: width .3s ease, opacity .3s ease; }
+.ndh-notice { position: fixed; top: 0; left: 50%; transform: translateX(-50%); z-index: 9997; margin-top: 6px; display: flex; align-items: center; gap: 8px; max-width: calc(100vw - 16px); border-radius: 999px; background: var(--ndh-navy); color: var(--ndh-porcelain); padding: 6px 8px 6px 14px; font-size: 12px; box-shadow: 0 6px 20px rgb(10 26 48 / .25); }
+.ndh-notice button { border-radius: 999px; background: var(--ndh-laser); color: var(--ndh-navy); padding: 3px 10px; font-weight: 700; }

@@ -19,11 +19,11 @@ export default defineConfig({
       strategies: "generateSW", filename: "sw.js", outDir: "dist/client", manifest: false,
       injectRegister: null, registerType: "autoUpdate", devOptions: { enabled: false },
       workbox: {
-        globPatterns: ["assets/*.{js,css,woff,woff2}"], navigateFallback: null,
+        globPatterns: ["assets/*.{js,css,woff,woff2}", "offline.html", "ndh-runner.js", "images/ndh-logo-gateway-cropped.png"], navigateFallback: null,
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         cleanupOutdatedCaches: true, clientsClaim: true, skipWaiting: true,
         runtimeCaching: [
-          { urlPattern: ({ request, url }) => request.mode === "navigate" && url.origin === self.location.origin && !/^\/(?:~oauth|api|auth|rest|functions)(?:\/|$)/.test(url.pathname), handler: "NetworkFirst", options: { cacheName: "ndh-schoolos-pages-v7", networkTimeoutSeconds: 4, expiration: { maxEntries: 40, maxAgeSeconds: 7 * 86400 }, cacheableResponse: { statuses: [200] } } },
+          { urlPattern: ({ request, url }) => request.mode === "navigate" && url.origin === self.location.origin && !/^\/(?:~oauth|api|auth|rest|functions)(?:\/|$)/.test(url.pathname), handler: "NetworkFirst", options: { cacheName: "ndh-schoolos-pages-v7", networkTimeoutSeconds: 4, expiration: { maxEntries: 40, maxAgeSeconds: 7 * 86400 }, cacheableResponse: { statuses: [200] }, precacheFallback: { fallbackURL: "/offline.html" } } },
           { urlPattern: ({ url }) => url.origin === self.location.origin && /^\/assets\/.*-[a-zA-Z0-9_-]+\.(js|css|woff2?)$/.test(url.pathname), handler: "CacheFirst", options: { cacheName: "ndh-schoolos-assets-v7", expiration: { maxEntries: 250, maxAgeSeconds: 30 * 86400 } } },
           { urlPattern: ({ url }) => url.origin === self.location.origin && /^\/api\/public\/school-app\//.test(url.pathname), handler: "NetworkFirst", options: { cacheName: "ndh-schoolos-branding-v7", cacheableResponse: { statuses: [200] } } },
         ],

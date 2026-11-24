@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A1A30"><title>Offline • SchoolOS</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#f4f5f7;color:#0A1A30;font-family:system-ui,sans-serif;text-align:center;padding:16px;box-sizing:border-box}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(10,26,48,.12);width:100%;max-width:640px;box-sizing:border-box}
+canvas{width:100%;height:auto;border-radius:14px;touch-action:manipulation;display:block}
+button{border:0;border-radius:999px;background:#0A1A30;color:#fff;padding:10px 18px;font-weight:600;font-size:14px}
+#back{display:none}
+</style></head><body>
+<div class="card"><h1 style="margin:0 0 6px;font-size:20px">You are offline</h1>
+<p style="margin:0 0 14px;color:#475569;font-size:14px">This page was not saved yet. Pages you opened before still work. Play while you wait!</p>
+<canvas id="game"></canvas></div>
+<button id="back" onclick="location.reload()">Back online • Tap to reload</button>
+<script src="/ndh-runner.js"></script>
+<script>NDHRunner(document.getElementById("game"));
+function on(){document.getElementById("back").style.display=navigator.onLine?"inline-block":"none"}addEventListener("online",on);addEventListener("offline",on);</script>
+</body></html>

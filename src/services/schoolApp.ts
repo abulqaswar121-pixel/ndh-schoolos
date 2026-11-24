@@ -6,9 +6,9 @@ export function validSchoolSlug(value: string): boolean {
 export function schoolManifest(school: { schoolId: string; name: string }) {
   const base = `/api/public/school-app/${school.schoolId}`;
   return {
-    id: `/s/${school.schoolId}`, name: school.name, short_name: school.name,
+    id: `/s/${school.schoolId}`, name: school.name, short_name: shortAppName(school.name),
     start_url: `/s/${school.schoolId}`, scope: "/", display: "standalone", orientation: "any",
-    theme_color: "#0c2340", background_color: "#f5f6f8",
+    theme_color: "#0A1A30", background_color: "#0A1A30",
     icons: [192, 512].map(size => ({ src: `${base}?icon=${size}`, sizes: `${size}x${size}`, type: "image/png", purpose: "any" })),
   };
 }
@@ -20,4 +20,12 @@ export function refuseOfflineWorker(hostname: string, production: boolean, frame
   return !production || framed || new URLSearchParams(query).get("sw") === "off" ||
     (lovableDomain && (/^(?:id-preview|preview)(?:-[a-z0-9]+)?--.+$/.test(label) || /^project--.+-dev$/.test(label))) ||
     /(^|\.)(lovableproject\.com|lovableproject-dev\.com|beta\.lovable\.dev)$/.test(host);
+}
+/** Phone home screens cut names longer than ~12 characters with dots, so keep it under 12. */
+export function shortAppName(name: string): string {
+  const clean = name.trim().replace(/\s+/g, " ");
+  if (clean.length < 12) return clean || "SchoolOS";
+  const first = clean.split(" ")[0] ?? "";
+  if (first.length >= 3 && first.length < 12) return first;
+  return clean.slice(0, 11).trim();
 }

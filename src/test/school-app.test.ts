@@ -44,3 +44,11 @@ describe("School links and school apps", () => {
     expect(queue.dirty).toBe(false);
   });
 });
+import { shortAppName } from "@/services/schoolApp";
+describe("school app short name", () => {
+  it("keeps the home-screen name under 12 characters", () => {
+    expect(shortAppName("MARKAZUSSALAF FOR MEMORIZATION OF THE GLORIOUS QURAN")).toBe("MARKAZUSSAL");
+    expect(shortAppName("Bright Future Academy")).toBe("Bright");
+    expect(shortAppName("Al-Huda")).toBe("Al-Huda");
+  });
+});
