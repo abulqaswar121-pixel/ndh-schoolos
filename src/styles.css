@@ -506,3 +506,11 @@
 .ndh-progress { position: fixed; top: 0; left: 0; height: 2px; z-index: 9998; background: linear-gradient(90deg, var(--ndh-cyan), var(--ndh-laser)); box-shadow: 0 0 8px var(--ndh-laser); transition: width .3s ease, opacity .3s ease; }
 .ndh-notice { position: fixed; top: 0; left: 50%; transform: translateX(-50%); z-index: 9997; margin-top: 6px; display: flex; align-items: center; gap: 8px; max-width: calc(100vw - 16px); border-radius: 999px; background: var(--ndh-navy); color: var(--ndh-porcelain); padding: 6px 8px 6px 14px; font-size: 12px; box-shadow: 0 6px 20px rgb(10 26 48 / .25); }
 .ndh-notice button { border-radius: 999px; background: var(--ndh-laser); color: var(--ndh-navy); padding: 3px 10px; font-weight: 700; }
+.ndh-notice, .ndh-install { animation: ndh-pop-in .3s ease-out both; }
+.ndh-notice .ndh-x, .ndh-install .ndh-x { background: transparent; color: var(--ndh-porcelain); padding: 3px 6px; }
+.ndh-install { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 9996; display: flex; align-items: center; gap: 10px; width: min(420px, calc(100vw - 16px)); border-radius: 18px; background: var(--ndh-navy); color: var(--ndh-porcelain); padding: 10px 10px 10px 12px; box-shadow: 0 10px 30px rgb(10 26 48 / .3); }
+.ndh-install img { width: 44px; height: 44px; border-radius: 12px; }
+.ndh-install strong { display: block; font-size: 14px; }
+.ndh-install span { display: block; font-size: 12px; opacity: .8; }
+.ndh-install button { border-radius: 999px; background: var(--ndh-laser); color: var(--ndh-navy); padding: 6px 14px; font-weight: 700; font-size: 13px; }
+@keyframes ndh-pop-in { from { opacity: 0; translate: 0 -8px; } to { opacity: 1; translate: 0 0; } }

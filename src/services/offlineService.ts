@@ -28,7 +28,7 @@ export async function registerOfflineServiceWorker(): Promise<void> {
     const registration = await navigator.serviceWorker.register("/sw.js", { scope: "/" });
     void registration.update();
     // Retire only the old hand-written app cache; leave messaging workers and other caches alone.
-    if ("caches" in window) await caches.delete("ndh-schoolos-offline-v6");
+    if ("caches" in window) for (const key of await caches.keys()) if (key.startsWith("ndh-schoolos-") && !key.endsWith("-v8")) await caches.delete(key);
   } catch { /* Unsupported browser or offline first visit. */ }
 }
 
