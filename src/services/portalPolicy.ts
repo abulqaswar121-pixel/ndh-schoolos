@@ -1,4 +1,4 @@
-import { getAuthorizedSnapshot, evaluateScoreWritePermission } from "./accessControl";
+import { getAuthorizedSnapshot, evaluateScoreWritePermission, canMarkAttendanceForClass } from "./accessControl";
 import type { ActivePortalSession, SchoolDatabaseSnapshot } from "@/types/school";
 
 export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolDatabaseSnapshot, portal: ActivePortalSession): SchoolDatabaseSnapshot {
@@ -7,7 +7,7 @@ export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolData
     ? ["students", "payments", "payroll", "parentNotices", "feeItems"]
     : portal.role === "secretary" ? ["students", "attendance", "parentNotices", "examPapers"]
     : portal.role === "parent" ? ["payments"]
-    : ["scores", "attendance", "affective", "quranRecords", "examPapers", "pendingScoreEdits", "termLocks"];
+    : ["scores", "attendance", "affective", "quranRecords", "examPapers", "pendingScoreEdits", "termLocks", ...(portal.role === "class_teacher" ? ["students" as const] : [])];
   const merged = { ...raw };
   for (const key of Object.keys(scope) as Array<keyof SchoolDatabaseSnapshot>) {
     // Client audit text is never trusted; keep the server's existing audit trail.
@@ -22,6 +22,27 @@ export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolData
     const visibleIds = new Set((before as Array<{id: string}>).map((r) => r.id));
     const all = raw[key] as Array<{id: string}>;
     const hiddenIds = new Set(all.filter((r) => !visibleIds.has(r.id)).map((r) => r.id));
+    if (key === "students" && portal.role === "class_teacher") {
+      const fields = ["fullName", "arabicName", "gender", "dateOfBirth", "healthNotes", "homeAddress", "guardianName", "guardianRelationship", "parentPhone", "parentEmail"];
+      if (before.length !== after.length) throw new Error("Teachers cannot add or remove learners.");
+      for (const student of after as SchoolDatabaseSnapshot["students"]) {
+        const old = scope.students.find(s => s.id === student.id);
+        if (!old) throw new Error("Learner outside your assigned classes.");
+        const unchanged = (value: typeof student) => Object.fromEntries(Object.entries(value).filter(([field]) => !fields.includes(field)));
+        if (JSON.stringify(unchanged(old)) !== JSON.stringify(unchanged(student))) throw new Error("Teachers can update learner details, not placements or fees.");
+        if (!student.fullName.trim()) throw new Error("Learner name is required.");
+      }
+    }
+    if (key === "attendance") {
+      for (const a of after as SchoolDatabaseSnapshot["attendance"]) {
+        const old = raw.attendance.find(r => r.id === a.id);
+        if (JSON.stringify(old) === JSON.stringify(a)) continue;
+        if (!canMarkAttendanceForClass(raw, portal, a.classId) || !scope.students.some(s => s.id === a.studentId && s.programmeClasses[a.programmeId] === a.classId)) throw new Error("Attendance outside your assigned class.");
+      }
+      for (const old of raw.attendance.filter(a => visibleIds.has(a.id))) {
+        if (!(after as SchoolDatabaseSnapshot["attendance"]).some(a => a.id === old.id) && !canMarkAttendanceForClass(raw, portal, old.classId)) throw new Error("Attendance outside your assigned class.");
+      }
+    }
     if ((after as Array<{id: string}>).some((r) => hiddenIds.has(r.id))) throw new Error("Record outside your assigned access.");
     // Read-only portals do not mutate academic data. Every changed teaching record must remain in scope.
     if (["scores", "attendance", "affective", "quranRecords", "pendingScoreEdits"].includes(key)) {

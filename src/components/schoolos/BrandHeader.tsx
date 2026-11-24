@@ -313,7 +313,7 @@ export function BrandHeader({ onOpenMobileMenu }: BrandHeaderProps) {
                 </div>
               </DropdownMenuLabel>
 
-              {isPlatformOwner && (
+              {isPlatformOwner && !schoolMode && (
                 <DropdownMenuItem
                   onClick={() => void navigate({ to: "/platform" })}
                 >

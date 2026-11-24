@@ -9,6 +9,10 @@ import React, {
 } from "react";
 import { toast } from "sonner";
 import { saveSchoolPortal } from "@/services/schoolPortal.functions";
+import { getPublicSchoolBranding } from "@/services/publicSchoolBranding.functions";
+import { schoolEntryId } from "@/services/schoolApp";
+import { offlineBranding } from "@/services/offlineBranding";
+import { applyLearnerDetails, type LearnerDetailRow } from "@/services/learnerDetails";
 import { readOfflineSchool, saveOfflineSchool, clearOfflineSchools, sameOfflineScope } from "@/services/offlineSchoolStore";
 import {
   CloudSaveQueue,
@@ -358,7 +362,8 @@ interface SchoolOSContextValue {
   }) => ParentNoticeLog | null;
 
   // Staff & Payroll
-  upsertStaffMember: (staff: StaffMember) => void;
+  upsertStaffMember: (staff: StaffMember) => Promise<void>;
+  saveLearnerDetails: (rows: LearnerDetailRow[]) => Promise<void>;
   deleteStaffMember: (id: string) => void;
   generateMonthlyPayroll: (monthKey: string, monthLabel: string) => number;
   updatePayrollRecord: (record: PayrollRecord) => void;
@@ -682,7 +687,13 @@ export function SchoolOSProvider({ children }: { children: React.ReactNode }) {
       const previousUser = activeCloudUser.current;
       activeCloudUser.current = userId;
       if (userId) {
-        void restoreCloudAccount(userId).catch(() => {});
+        const entry = schoolEntryId(window.location.pathname);
+        const restore = async () => {
+          const branding = entry && !navigator.onLine ? offlineBranding(entry) : null;
+          const schoolId = entry ? (branding || await getPublicSchoolBranding({ data: { schoolId: entry } })).schoolId : undefined;
+          if (activeCloudUser.current === userId && !disposed) await restoreCloudAccount(userId, schoolId);
+        };
+        void restore().catch(() => {});
       } else {
         if (previousUser) clearOfflineSchools(previousUser);
         ++cloudRequest.current;
@@ -2754,25 +2765,35 @@ export function SchoolOSProvider({ children }: { children: React.ReactNode }) {
     [portal]
   );
 
+  const saveLearnerDetails = useCallback(async (rows: LearnerDetailRow[]) => {
+    if (!["admin", "class_teacher", "secretary"].includes(portal.role)) throw new Error("You cannot update learner details.");
+    const scope = getAuthorizedSnapshot(rawDb, portal);
+    if (rows.some(r => !scope.students.some(s => s.id === r.studentId))) throw new Error("Learner outside your assigned classes.");
+    const next = applyLearnerDetails(rawDb, rows);
+    const queue = saveQueue.current;
+    if (cloudConfigured && !queue) throw new Error("Your school is still loading.");
+    setRawDb(next);
+    if (queue) await queue.enqueue(next);
+  }, [rawDb, portal, cloudConfigured]);
+
   const upsertStaffMember = useCallback(
-    (staff: StaffMember) => {
+    async (staff: StaffMember) => {
       if (!canManagePayroll(portal)) {
         toast.error(
           "Only the Proprietor / Admin or Bursar can manage staff records."
         );
-        return;
+        throw new Error("You cannot manage staff records.");
       }
-      setRawDb((prev) => {
-        const exists = prev.staff.some((s) => s.id === staff.id);
-        return {
-          ...prev,
-          staff: exists
-            ? prev.staff.map((s) => (s.id === staff.id ? staff : s))
-            : [...prev.staff, staff],
-        };
-      });
+      const next = { ...rawDb, staff: rawDb.staff.some(s => s.id === staff.id)
+        ? rawDb.staff.map(s => s.id === staff.id ? staff : s) : [...rawDb.staff, staff] };
+      setRawDb(next);
+      if (cloudConfigured) {
+        const queue = saveQueue.current;
+        if (!queue) throw new Error("Your school is still loading. Try again.");
+        await queue.enqueue(next);
+      }
     },
-    [portal]
+    [portal, rawDb, cloudConfigured]
   );
 
   const deleteStaffMember = useCallback(
@@ -3236,6 +3257,7 @@ export function SchoolOSProvider({ children }: { children: React.ReactNode }) {
       confirmBankTransfer,
       sendParentNotice,
       upsertStaffMember,
+      saveLearnerDetails,
       deleteStaffMember,
       generateMonthlyPayroll,
       updatePayrollRecord,
@@ -3302,6 +3324,7 @@ export function SchoolOSProvider({ children }: { children: React.ReactNode }) {
       confirmBankTransfer,
       sendParentNotice,
       upsertStaffMember,
+      saveLearnerDetails,
       deleteStaffMember,
       generateMonthlyPayroll,
       updatePayrollRecord,

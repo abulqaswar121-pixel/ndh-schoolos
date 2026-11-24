@@ -5,6 +5,7 @@ import { SchoolOSApplication } from "@/components/schoolos/SchoolOSApplication";
 import { useSchoolOS } from "@/context/SchoolOSContext";
 import { useEffect } from "react";
 import { offlineBranding, rememberSchoolBranding } from "@/services/offlineBranding";
+import { SCHOOL_APP_KEY } from "@/services/schoolApp";
 
 export const Route = createFileRoute("/s/$schoolId")({
   loader: ({ params }) => {
@@ -24,6 +25,9 @@ export const Route = createFileRoute("/s/$schoolId")({
 function SchoolPortalPage() {
   const school = Route.useLoaderData();
   const { portal, cloudSchool } = useSchoolOS();
-  useEffect(() => { rememberSchoolBranding(school); }, [school]);
+  useEffect(() => {
+    rememberSchoolBranding(school);
+    try { localStorage.setItem(SCHOOL_APP_KEY, school.schoolId); } catch { /* Optional device routing hint, never authorization. */ }
+  }, [school]);
   return portal.isAuthenticated && cloudSchool?.id === school.schoolId ? <SchoolOSApplication /> : <LoginPortalScreen schoolBranding={school} />;
 }

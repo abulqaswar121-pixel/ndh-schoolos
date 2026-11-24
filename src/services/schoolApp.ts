@@ -7,10 +7,17 @@ export function schoolManifest(school: { schoolId: string; name: string }) {
   const base = `/api/public/school-app/${school.schoolId}`;
   return {
     id: `/s/${school.schoolId}`, name: school.name, short_name: shortAppName(school.name),
-    start_url: `/s/${school.schoolId}`, scope: "/", display: "standalone", orientation: "any",
+    start_url: `/s/${school.schoolId}`, scope: `/s/${school.schoolId}`, display: "standalone", orientation: "any",
     theme_color: "#0A1A30", background_color: "#0A1A30",
     icons: [192, 512].map(size => ({ src: `${base}?icon=${size}`, sizes: `${size}x${size}`, type: "image/png", purpose: "any" })),
   };
+}
+export const SCHOOL_APP_KEY = "ndh-school-app-school";
+export function schoolEntryId(pathname: string): string | null {
+  return /^\/s\/([^/]+)\/?$/.exec(pathname)?.[1] ?? null;
+}
+export function installedSchoolDestination(pathname: string, installed: boolean, schoolId: string | null): string | null {
+  return installed && schoolId && !pathname.startsWith("/s/") ? schoolId : null;
 }
 export function refuseOfflineWorker(hostname: string, production: boolean, framed: boolean, query: string): boolean {
   const host = hostname.toLowerCase();

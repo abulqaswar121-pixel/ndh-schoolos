@@ -50,6 +50,13 @@
       "when": 1795364996382,
       "tag": "0006_school_short_links",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795564610402,
+      "tag": "0007_sync_staff_portal_roles",
+      "breakpoints": true
     }
   ]
 }

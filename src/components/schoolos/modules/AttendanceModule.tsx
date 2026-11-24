@@ -14,6 +14,7 @@ import {
   isStudentInProgramme,
 } from "@/services/calculations";
 import type { AttendanceStatus, ProgrammeId } from "@/types/school";
+import { subjectTeacherProgrammeIds, canMarkAttendanceForClass } from "@/services/accessControl";
 
 const STATUS_OPTIONS: Array<{
   status: AttendanceStatus;
@@ -49,12 +50,12 @@ export function AttendanceModule() {
   const { settings, classes, students, attendance } = db;
 
   const activeProgrammes = useMemo(
-    () => getActiveProgrammes(settings),
-    [settings]
+    () => getActiveProgrammes(settings).filter(p => portal.role !== "subject_teacher" || subjectTeacherProgrammeIds(db).has(p.id)),
+    [settings, portal.role, db]
   );
 
   // Daily Register State
-  const [selectedDate, setSelectedDate] = useState("2026-10-24");
+  const [selectedDate, setSelectedDate] = useState(() => new Date().toLocaleDateString("en-CA"));
   const [selectedProgId, setSelectedProgId] = useState<ProgrammeId>(
     classes[0]?.programmeId ?? activeProgrammes[0]?.id ?? "prog-main"
   );

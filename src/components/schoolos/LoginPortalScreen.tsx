@@ -67,7 +67,7 @@ export function LoginPortalScreen({ schoolBranding }: { schoolBranding?: { schoo
       const owner = await loginSchoolAdmin(staffIdentifier, staffPin, schoolBranding?.schoolId);
       setStaffPin("");
       toast.success("Signed in to your cloud account.");
-      if (schoolBranding && !owner) await navigate({ to: "/s/$schoolId", params: { schoolId: schoolBranding.schoolId } });
+      if (schoolBranding) await navigate({ to: "/s/$schoolId", params: { schoolId: schoolBranding.schoolId } });
       else await navigate({ to: owner ? "/platform" : "/app" });
     } catch (error) {
       setStaffError(

@@ -19,7 +19,7 @@ export const loadSchoolPortal = createServerFn({ method: "POST" })
     if (!workspace || !school) throw new Error("School workspace unavailable.");
     const raw = workspace.snapshot as unknown as SchoolDatabaseSnapshot;
     const staff = raw.staff.find((s) => s.id === account.staff_id);
-    if (account.role !== "parent" && (!staff || staff.status !== "Active" || staff.systemRole !== account.role)) throw new Error("Staff access is inactive or changed. Ask your administrator.");
+    if (account.role !== "parent" && (!staff || staff.status !== "Active" || staff.staffCategory === "non_teaching" || staff.systemRole !== account.role)) throw new Error("Staff access is inactive or changed. Ask your administrator.");
     if (account.role === "muallim" && !raw.settings.enableQuranModule) throw new Error("This school has not enabled Qur’an tools.");
     const portal: ActivePortalSession = { isAuthenticated: true, role: account.role as ActivePortalSession["role"], staffId: account.staff_id || undefined, parentStudentIds: account.student_ids, schoolCode: raw.settings.code, displayName: staff?.fullName || "Parent / Guardian", subtitle: account.role.replaceAll("_", " "), isExamOfficer: staff?.isExamOfficer || account.role === "exam_officer" };
     return { school, portal, workspace: { schoolId: account.school_id, revision: Number(workspace.revision), snapshot: getAuthorizedSnapshot(raw, portal) } };
@@ -36,7 +36,7 @@ export const saveSchoolPortal = createServerFn({ method: "POST" })
     if (!workspace || Number(workspace.revision) !== data.revision) throw new Error("School data changed. Reload before saving.");
     const raw = workspace.snapshot as unknown as SchoolDatabaseSnapshot;
     const staff = raw.staff.find((s) => s.id === account.staff_id);
-    if (account.role !== "parent" && (!staff || staff.status !== "Active" || staff.systemRole !== account.role)) throw new Error("Staff access is inactive.");
+    if (account.role !== "parent" && (!staff || staff.status !== "Active" || staff.staffCategory === "non_teaching" || staff.systemRole !== account.role)) throw new Error("Staff access is inactive.");
     if (account.role === "muallim" && !raw.settings.enableQuranModule) throw new Error("Qur’an tools are disabled.");
     const portal: ActivePortalSession = { isAuthenticated: true, role: account.role as ActivePortalSession["role"], staffId: account.staff_id || undefined, parentStudentIds: account.student_ids, displayName: staff?.fullName || "Parent", subtitle: "", isExamOfficer: staff?.isExamOfficer || account.role === "exam_officer" };
     const merged = mergePortalChanges(raw, data.snapshot, portal);

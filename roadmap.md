@@ -1,4 +1,10 @@
 # Agreed school experience updates
+## Workshop corrections
+- [ ] Keep installed school apps on their own school after refresh and sign-in.
+- [ ] Save staff edits with linked portal roles kept in step.
+- [ ] Prepare a printable learner details sheet and reviewed class-scoped scan import.
+- [ ] Give subject teachers academic class access and class attendance.
+
 - [x] Add school-branded login links and server-checked school-scoped access.
 - [x] Make report previews match A4 print layout on phones and desktops.
 - [x] Add shared report settings for photos and Class/Halqah information.

@@ -18,3 +18,6 @@
 - School aliases are unique public-branding fields; stable school UUIDs identify installed apps so alias edits never change an installed app's start address.
 - Offline app shells use generated Workbox NetworkFirst navigation caching and one preview-guarded registrar; API responses and authentication never become app-shell caches.
 - Offline copies and drafts are scoped to the signed-in user and school, cleared on sign-out, and replayed with the original revision through existing server authorization; conflicts never silently overwrite newer records.
+- Installed school entry hints are routing-only; school UUIDs remain the start address and every restore verifies the requested school to prevent refresh leaving its portal.
+- Linked staff roles synchronize atomically on administrator workspace saves; contact edits never rewrite shared authentication credentials.
+- Subject teacher access uses academic programmes and assigned classes, with server-checked attendance; learner detail imports preserve identifiers, placements and financial records.

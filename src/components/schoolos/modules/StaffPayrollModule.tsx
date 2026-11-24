@@ -30,6 +30,7 @@ import type {
   UserRole,
 } from "@/types/school";
 import { NON_TEACHING_DUTIES, isNonTeaching, type StaffCategory } from "@/types/school";
+import { subjectTeacherProgrammeIds } from "@/services/accessControl";
 
 const PAYROLL_MONTHS = [
   { key: "2026-09", label: "September 2026" },
@@ -86,6 +87,7 @@ export function StaffPayrollModule() {
   );
   const [editingStaff, setEditingStaff] = useState<StaffMember | null>(null);
   const [staffModalOpen, setStaffModalOpen] = useState(false);
+  const [staffSaving, setStaffSaving] = useState(false);
 
   const availableSystemRoles: Array<{
     role: Exclude<UserRole, "parent">;
@@ -211,15 +213,19 @@ export function StaffPayrollModule() {
     setStaffModalOpen(true);
   };
 
-  const handleSaveStaff = (e: React.FormEvent) => {
+  const handleSaveStaff = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!editingStaff || !editingStaff.fullName.trim()) {
       toast.error("Enter staff full name.");
       return;
     }
-    upsertStaffMember(editingStaff);
-    toast.success(`Saved staff record for ${editingStaff.fullName}`);
-    setStaffModalOpen(false);
+    setStaffSaving(true);
+    try {
+      await upsertStaffMember(editingStaff);
+      toast.success(`Saved staff record for ${editingStaff.fullName}. Existing login stays the same.`);
+      setStaffModalOpen(false);
+    } catch (error) { toast.error(error instanceof Error ? error.message : "Could not save staff details."); }
+    finally { setStaffSaving(false); }
   };
 
   const handleExportPayrollCsv = () => {
@@ -801,18 +807,7 @@ export function StaffPayrollModule() {
                     }
                   />
                 </div>
-                <div className="space-y-1">
-                  <Label className="text-xs font-bold">Login PIN</Label>
-                  <Input
-                    value={editingStaff.loginPin ?? ""}
-                    onChange={(e) =>
-                      setEditingStaff({
-                        ...editingStaff,
-                        loginPin: e.target.value,
-                      })
-                    }
-                  />
-                </div>
+                <p className="text-xs text-muted-foreground">Contact changes do not change the saved login phone or PIN.</p>
                 <div className="space-y-1">
                   <Label className="text-xs font-bold">Bank Name</Label>
                   <Input
@@ -873,7 +868,7 @@ export function StaffPayrollModule() {
                     Assigned {settings.labels.classPlural} (Strict Access Scope)
                   </div>
                   <div className="flex flex-wrap gap-2">
-                    {classes.map((cls) => {
+                    {classes.filter(cls => editingStaff.systemRole !== "subject_teacher" || subjectTeacherProgrammeIds(db).has(cls.programmeId)).map((cls) => {
                       const checked = editingStaff.assignedClassIds.includes(
                         cls.id
                       );
@@ -953,9 +948,10 @@ export function StaffPayrollModule() {
                 </Button>
                 <Button
                   type="submit"
+                  disabled={staffSaving}
                   className="bg-[#0F172A] font-bold text-white hover:bg-[#1E3A8A]"
                 >
-                  Save Staff Member
+                  {staffSaving ? "Saving…" : "Save Staff Member"}
                 </Button>
               </div>
             </form>

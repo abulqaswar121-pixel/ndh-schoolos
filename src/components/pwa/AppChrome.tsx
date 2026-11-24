@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { useRouterState } from "@tanstack/react-router";
+import { useNavigate, useRouterState } from "@tanstack/react-router";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 
-import { refuseOfflineWorker } from "@/services/schoolApp";
+import { refuseOfflineWorker, installedSchoolDestination, SCHOOL_APP_KEY } from "@/services/schoolApp";
 
 declare global { interface Window { NDHTimes?: (root: HTMLElement) => () => void } }
 type InstallEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
@@ -65,7 +65,7 @@ function InstallPopup() {
   const [ios, setIos] = useState(false);
   const [evt, setEvt] = useState<InstallEvent | null>(null);
   useEffect(() => {
-    if (isInstalled() || refuseOfflineWorker(window.location.hostname, import.meta.env.PROD, window.self !== window.top, window.location.search)) return;
+    if (window.location.pathname.startsWith("/s/") || isInstalled() || refuseOfflineWorker(window.location.hostname, import.meta.env.PROD, window.self !== window.top, window.location.search)) return;
     const apple = /iphone|ipad|ipod/i.test(navigator.userAgent);
     setIos(apple);
     if (apple) setShow(true);
@@ -89,6 +89,14 @@ function InstallPopup() {
 }
 
 export function AppChrome() {
+  const navigate = useNavigate();
+  const pathname = useRouterState({ select: s => s.location.pathname });
+  useEffect(() => {
+    let schoolId: string | null = null;
+    try { schoolId = localStorage.getItem(SCHOOL_APP_KEY); } catch { /* Storage may be blocked. */ }
+    const destination = installedSchoolDestination(pathname, isInstalled(), schoolId);
+    if (destination) void navigate({ to: "/s/$schoolId", params: { schoolId: destination }, replace: true });
+  }, [pathname, navigate]);
   const [notice, setNotice] = useState<"offline" | "back" | null>(null);
   const [game, setGame] = useState(false);
   useEffect(() => {

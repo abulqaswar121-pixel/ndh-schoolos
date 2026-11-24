@@ -38,6 +38,7 @@ import {
 import { getResolvedCustomization } from "@/services/customizationDefaults";
 import type { ProgrammeId, Student } from "@/types/school";
 import { buildResultMessage, whatsappDigits, whatsappResultLink } from "@/services/whatsappResult";
+import { LearnerDetailsCollection } from "../scanner/LearnerDetailsCollection";
 
 export function StudentsModule() {
   const {
@@ -340,6 +341,7 @@ export function StudentsModule() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          <LearnerDetailsCollection />
           {canEdit && <Button size="sm" variant="outline" disabled={filteredStudents.length === 0} onClick={() => openPrintPreview({ type: "parent_slips", count: filteredStudents.length })}>
             <Printer className="mr-1.5 h-3.5 w-3.5" />
             Print Parent Slips ({filteredStudents.length})

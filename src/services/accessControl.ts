@@ -25,6 +25,9 @@ export function getActiveProgrammeIds(db: SchoolDatabaseSnapshot): ProgrammeId[]
   }
   return db.settings.programmes.map((p) => p.id);
 }
+export function subjectTeacherProgrammeIds(db: SchoolDatabaseSnapshot): Set<string> {
+  return new Set(db.settings.programmes.filter(p => !/halq|tahf|qur|islamiyya/i.test(p.groupLabel || p.name)).map(p => p.id));
+}
 
 export function getStaffForPortal(
   rawDb: SchoolDatabaseSnapshot,
@@ -143,7 +146,7 @@ export function getAllowedNavSections(
             "attendance",
             "backups",
           ]
-        : ["overview", "academics", "exams"];
+        : ["overview", "students", "classes", "academics", "exams", "attendance"];
     case "bursar":
       return ["overview", "students", "fees", "notices", "staff", "backups"];
     case "secretary":
@@ -343,8 +346,9 @@ export function getAuthorizedSnapshot(
 
   // 3. Subject Teacher: ONLY assigned classes/combined groups AND ONLY assigned subjects' scores & exam papers!
   if (portal.role === "subject_teacher") {
+    const academicProgrammeIds = subjectTeacherProgrammeIds(rawDb);
     const staffMember = getStaffForPortal(rawDb, portal);
-    const assignedClassSet = new Set(staffMember?.assignedClassIds ?? []);
+    const assignedClassSet = new Set((staffMember?.assignedClassIds ?? []).filter(id => progFilteredClasses.some(c => c.id === id && academicProgrammeIds.has(c.programmeId))));
     const assignedSubjectSet = new Set(staffMember?.assignedSubjectIds ?? []);
 
     const allowedSubjects = progFilteredSubjects.filter((sub) =>
@@ -356,7 +360,7 @@ export function getAuthorizedSnapshot(
       allTeachingGroups,
       staffMember,
       allowedSubjectIdSet
-    );
+    ).filter(g => academicProgrammeIds.has(g.programmeId));
     const groupStudentIds = new Set<string>();
     myGroups.forEach((g) => {
       g.classIds.forEach((cid) => assignedClassSet.add(cid));
@@ -374,7 +378,7 @@ export function getAuthorizedSnapshot(
     // so recording scores once in the combined sheet routes directly to each student's home class!
     allowedStudents.forEach((stu) => {
       Object.entries(stu.programmeClasses).forEach(([pid, cid]) => {
-        if (activeProgSet.has(pid) && cid) {
+        if (academicProgrammeIds.has(pid) && cid) {
           assignedClassSet.add(cid);
         }
       });
@@ -411,7 +415,7 @@ export function getAuthorizedSnapshot(
       auditLogs: [],
       quranRecords: [],
       affective: [],
-      attendance: [],
+      attendance: rawDb.attendance.filter(a => allowedClassIdSet.has(a.classId) && allowedStudentIdSet.has(a.studentId)),
       feeItems: [],
       payments: [],
       parentNotices: [],
@@ -550,6 +554,10 @@ export function canMarkAttendanceForClass(
   classId: string
 ): boolean {
   if (portal.role === "admin" || portal.role === "secretary") return true;
+  if (portal.role === "subject_teacher") {
+    const cls = rawDb.classes.find(c => c.id === classId);
+    return Boolean(cls && subjectTeacherProgrammeIds(rawDb).has(cls.programmeId) && getStaffForPortal(rawDb, portal)?.assignedClassIds.includes(classId));
+  }
   if (portal.role === "class_teacher" || portal.role === "muallim") {
     const staffMember = getStaffForPortal(rawDb, portal);
     return Boolean(staffMember?.assignedClassIds.includes(classId));
