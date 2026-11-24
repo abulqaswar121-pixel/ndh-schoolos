@@ -213,7 +213,7 @@ export function RoleVideoTutorialPlayer({
     <div
       ref={containerRef}
       data-testid="role-video-tutorial-player"
-      className="overflow-hidden rounded-3xl border border-[#d0d5dd] bg-[#0a1a30] text-white shadow-lg"
+      className="w-full min-w-0 max-w-full overflow-hidden rounded-3xl border border-[#d0d5dd] bg-[#0a1a30] text-white shadow-lg"
     >
       {/* Role Playlist Tabs (Public) OR Single-Role Portal Header (In-Portal Locked) */}
       <div className="border-b border-white/10 bg-[#0c2340] px-3.5 py-3 sm:px-5">

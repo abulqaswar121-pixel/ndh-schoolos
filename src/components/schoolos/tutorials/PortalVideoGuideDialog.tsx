@@ -32,11 +32,11 @@ export function PortalVideoGuideDialog() {
 
   return (
     <Dialog open={portalVideoGuideOpen} onOpenChange={setPortalVideoGuideOpen}>
-      <DialogContent className="max-h-[92vh] max-w-4xl overflow-y-auto border-slate-200 bg-white p-4 sm:p-6">
+      <DialogContent className="max-h-[92vh] w-[calc(100vw-1rem)] min-w-0 max-w-4xl overflow-x-hidden overflow-y-auto border-slate-200 bg-white p-3 sm:p-6">
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2 text-base font-extrabold text-[#0b1220] sm:text-lg">
             <PlayCircle className="h-5 w-5 text-[#1a4a6e]" />
-            <span>{videoMeta.fullTitle} — In-Portal Video Guide</span>
+            <span className="min-w-0 break-words pr-8">{videoMeta.fullTitle} — In-Portal Video Guide</span>
           </DialogTitle>
           <DialogDescription className="text-xs text-[#667085]">
             Step-by-step spoken walkthrough tailored strictly to your{" "}
@@ -46,7 +46,7 @@ export function PortalVideoGuideDialog() {
         </DialogHeader>
 
         {portalVideoGuideOpen && (
-          <div className="mt-1">
+          <div className="mt-1 w-full min-w-0 max-w-full overflow-hidden">
             <RoleVideoTutorialPlayer
               lockedRoleId={lockedRoleId}
               autoPlay
