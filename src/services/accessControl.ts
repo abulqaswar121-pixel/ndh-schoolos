@@ -1,4 +1,5 @@
 import { normalizePhoneKey } from "./calculations";
+import { hasHalqahAssignment, placementProgrammes } from "./learnerPlacements";
 import type {
   ActivePortalSession,
   NavSectionId,
@@ -271,6 +272,7 @@ export function getAuthorizedSnapshot(
   if (portal.role === "class_teacher" || portal.role === "muallim") {
     const staffMember = getStaffForPortal(rawDb, portal);
     const assignedClassSet = new Set(staffMember?.assignedClassIds ?? []);
+    progFilteredClasses.filter(c => c.formTeacherId === staffMember?.id).forEach(c => assignedClassSet.add(c.id));
     const myGroups = allTeachingGroups.filter(
       (g) => g.teacherStaffId === staffMember?.id
     );
@@ -309,7 +311,9 @@ export function getAuthorizedSnapshot(
 
     return {
       ...rawDb,
-      classes: allowedClasses,
+      classes: hasHalqahAssignment(rawDb, portal)
+        ? progFilteredClasses.filter(c => allowedClassIdSet.has(c.id) || placementProgrammes(rawDb).some(p => p.id === c.programmeId))
+        : allowedClasses,
       subjects: progFilteredSubjects.filter((sub) =>
         allowedProgSetForTeacher.has(sub.programmeId)
       ),

@@ -13,6 +13,7 @@ import { getPublicSchoolBranding } from "@/services/publicSchoolBranding.functio
 import { schoolEntryId } from "@/services/schoolApp";
 import { offlineBranding } from "@/services/offlineBranding";
 import { applyLearnerDetails, type LearnerDetailRow } from "@/services/learnerDetails";
+import { validatePlacementChange } from "@/services/learnerPlacements";
 import { readOfflineSchool, saveOfflineSchool, clearOfflineSchools, sameOfflineScope } from "@/services/offlineSchoolStore";
 import {
   CloudSaveQueue,
@@ -2766,10 +2767,15 @@ export function SchoolOSProvider({ children }: { children: React.ReactNode }) {
   );
 
   const saveLearnerDetails = useCallback(async (rows: LearnerDetailRow[]) => {
-    if (!["admin", "class_teacher", "secretary"].includes(portal.role)) throw new Error("You cannot update learner details.");
+    if (!["admin", "class_teacher", "muallim", "secretary"].includes(portal.role)) throw new Error("You cannot update learner details.");
     const scope = getAuthorizedSnapshot(rawDb, portal);
     if (rows.some(r => !scope.students.some(s => s.id === r.studentId))) throw new Error("Learner outside your assigned classes.");
     const next = applyLearnerDetails(rawDb, rows);
+    for (const row of rows) {
+      const old = rawDb.students.find(s => s.id === row.studentId);
+      const updated = next.students.find(s => s.id === row.studentId);
+      if (old && updated) validatePlacementChange(rawDb, old, updated, portal);
+    }
     const queue = saveQueue.current;
     if (cloudConfigured && !queue) throw new Error("Your school is still loading.");
     setRawDb(next);

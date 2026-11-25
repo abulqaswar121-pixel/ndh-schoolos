@@ -1,4 +1,9 @@
 # Agreed school experience updates
+## Markaz Arabic placements
+- [ ] Add Markaz's Arabic Fusul with room to add or rename classes and arms.
+- [ ] Let Halqah teachers review learner details and assign Conventional and Arabic classes for their own learners.
+- [ ] Extend reviewed photo scanning for these placements, without creating a new printable sheet or changing report layout.
+- [ ] Test permissions, saved placements and unchanged Halqah/report settings.
 ## Workshop corrections
 - [x] Keep installed school apps on their own school after refresh and sign-in. Live installed-app updates still need publishing.
 - [x] Save staff edits with linked portal roles kept in step.

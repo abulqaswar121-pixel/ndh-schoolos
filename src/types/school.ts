@@ -3,6 +3,7 @@ export type ProgrammeId = string;
 export interface SchoolProgramme {
   id: ProgrammeId;
   name: string;
+  includeInReports?: boolean;
   groupLabel?: string;
   description?: string | undefined;
 }
@@ -208,6 +209,7 @@ export interface SchoolSettings {
   currencyCode: string;
   setupCompleted: boolean;
   multiProgrammeEnabled: boolean;
+  halqahPlacementEnabled?: boolean;
   programmes: SchoolProgramme[];
   enableQuranModule: boolean;
   smsCreditsBalance: number;

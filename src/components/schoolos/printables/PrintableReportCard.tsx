@@ -828,6 +828,7 @@ export function PrintableReportCard({
   if (!student) return null;
 
   const activeProgs = getActiveProgrammes(settings).filter((prog) => {
+    if (prog.includeInReports === false) return false;
     if (programmeFilter && prog.id !== programmeFilter) return false;
     return Boolean(student.programmeClasses[prog.id]);
   });

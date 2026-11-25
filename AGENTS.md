@@ -21,3 +21,5 @@
 - Installed school entry hints are routing-only; school UUIDs remain the start address and every restore verifies the requested school to prevent refresh leaving its portal.
 - Linked staff roles synchronize atomically on administrator workspace saves; contact edits never rewrite shared authentication credentials.
 - Subject teacher access uses academic programmes and assigned classes, with server-checked attendance; learner detail imports preserve identifiers, placements and financial records.
+- Learner placement changes use a school-enabled Halqah assignment policy checked against the original roster on the server; destination class catalogues do not grant access to their other learners.
+- Programmes excluded from reports remain available for learner placement; report rendering filters them without changing the shared report layout.

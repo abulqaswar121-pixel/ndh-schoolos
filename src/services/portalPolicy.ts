@@ -1,5 +1,6 @@
 import { getAuthorizedSnapshot, evaluateScoreWritePermission, canMarkAttendanceForClass } from "./accessControl";
 import type { ActivePortalSession, SchoolDatabaseSnapshot } from "@/types/school";
+import { validatePlacementChange } from "./learnerPlacements";
 
 export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolDatabaseSnapshot, portal: ActivePortalSession): SchoolDatabaseSnapshot {
   const scope = getAuthorizedSnapshot(raw, portal);
@@ -7,7 +8,7 @@ export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolData
     ? ["students", "payments", "payroll", "parentNotices", "feeItems", "staff"]
     : portal.role === "secretary" ? ["students", "attendance", "parentNotices", "examPapers"]
     : portal.role === "parent" ? ["payments"]
-    : ["scores", "attendance", "affective", "quranRecords", "examPapers", "pendingScoreEdits", "termLocks", ...(portal.role === "class_teacher" ? ["students" as const] : [])];
+    : ["scores", "attendance", "affective", "quranRecords", "examPapers", "pendingScoreEdits", "termLocks", ...(["class_teacher", "muallim"].includes(portal.role) ? ["students" as const] : [])];
   const merged = { ...raw };
   for (const key of Object.keys(scope) as Array<keyof SchoolDatabaseSnapshot>) {
     // Client audit text is never trusted; keep the server's existing audit trail.
@@ -31,13 +32,14 @@ export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolData
         if (!old || JSON.stringify(fixed(old)) !== JSON.stringify(fixed(member))) throw new Error("Only school administrators can change staff access or assignments.");
       }
     }
-    if (key === "students" && portal.role === "class_teacher") {
+    if (key === "students" && ["class_teacher", "muallim"].includes(portal.role)) {
       const fields = ["fullName", "arabicName", "gender", "dateOfBirth", "healthNotes", "homeAddress", "guardianName", "guardianRelationship", "parentPhone", "parentEmail"];
       if (before.length !== after.length) throw new Error("Teachers cannot add or remove learners.");
       for (const student of after as SchoolDatabaseSnapshot["students"]) {
         const old = scope.students.find(s => s.id === student.id);
         if (!old) throw new Error("Learner outside your assigned classes.");
-        const unchanged = (value: typeof student) => Object.fromEntries(Object.entries(value).filter(([field]) => !fields.includes(field)));
+        validatePlacementChange(raw, old, student, portal);
+        const unchanged = (value: typeof student) => Object.fromEntries(Object.entries(value).filter(([field]) => field !== "programmeClasses" && !fields.includes(field)));
         if (JSON.stringify(unchanged(old)) !== JSON.stringify(unchanged(student))) throw new Error("Teachers can update learner details, not placements or fees.");
         if (!student.fullName.trim()) throw new Error("Learner name is required.");
       }
