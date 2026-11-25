@@ -5,7 +5,7 @@ import { canEditLearnerPlacement } from "@/services/learnerPlacements";
 import { getAuthorizedSnapshot } from "@/services/accessControl";
 import { mergePortalChanges } from "@/services/portalPolicy";
 import { getStudentProgrammeLabels } from "@/services/schoolExperience";
-import type { ActivePortalSession, StaffMember, Student } from "@/types/school";
+import type { ActivePortalSession, Student } from "@/types/school";
 
 const teacher: ActivePortalSession = { isAuthenticated: true, role: "muallim", staffId: "teacher", displayName: "Teacher", subtitle: "" };
 function fixture() {
@@ -15,7 +15,7 @@ function fixture() {
   db.settings.halqahPlacementEnabled = true;
   db.settings.programmes = [{ id: "h", name: "Halqah", groupLabel: "Halqah" }, { id: "c", name: "Conventional", groupLabel: "Class" }, { id: "a", name: "Arabic", groupLabel: "Fasl", includeInReports: false }];
   db.classes = [{ id: "h1", name: "Hafs", programmeId: "h", levelOrder: 1 }, { id: "h2", name: "Warsh", programmeId: "h", levelOrder: 2 }, { id: "c1", name: "Basic 1", programmeId: "c", levelOrder: 1 }, { id: "c2", name: "Basic 2", programmeId: "c", levelOrder: 2 }, { id: "a1", name: "Fasl al-Awwal أ", programmeId: "a", levelOrder: 1 }, { id: "a2", name: "Fasl al-Awwal ب", programmeId: "a", levelOrder: 1 }];
-  db.staff = [{ id: "teacher", assignedClassIds: ["h1"], assignedSubjectIds: [], systemRole: "muallim", status: "Active", fullName: "Teacher" }] as StaffMember[];
+  db.staff = [{ id: "teacher", staffCode: "TEST", role: "Mu'allim", phone: "", email: "", bankName: "", accountNumber: "", joinedDate: "2026-09-01", salary: { baseSalary: 0, teachingAllowance: 0, overtime: 0, transport: 0, absenceFines: 0, pension: 0, salaryAdvanceRepayment: 0 }, assignedClassIds: ["h1"], assignedSubjectIds: [], systemRole: "muallim", status: "Active", fullName: "Teacher" }];
   const student: Student = { id: "learner", admissionId: "MKS/001", fullName: "CORRECT NAME", gender: "Male", dateOfBirth: "", bloodGroup: "O+", healthNotes: "", homeAddress: "", status: "Active", admissionDate: "2026-09-01", guardianName: "Parent", guardianRelationship: "Father", parentPhone: "08012345678", parentEmail: "", manualFeeWaiver: 500, programmeClasses: { h: "h1", c: "c1" } };
   db.students = [student, { ...student, id: "outside", programmeClasses: { h: "h2", c: "c2" } }];
   return db;
@@ -35,6 +35,11 @@ describe("Halqah-led learner placement", () => {
     expect(scope.classes.map(c => c.id)).toContain("a2");
     expect(scope.classes.map(c => c.id)).toContain("c2");
     expect(scope.students.map(s => s.id)).toEqual(["learner"]);
+  });
+  it("never treats unassigned classes as belonging to a missing staff account", () => {
+    const scope = getAuthorizedSnapshot(fixture(), { ...teacher, staffId: "missing" });
+    expect(scope.students).toEqual([]);
+    expect(scope.classes).toEqual([]);
   });
   it("rejects moving the Halqah on the server", () => {
     const db = fixture(); const scope = getAuthorizedSnapshot(db, teacher); const student = scope.students[0];

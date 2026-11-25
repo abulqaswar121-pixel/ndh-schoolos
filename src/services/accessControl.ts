@@ -272,9 +272,9 @@ export function getAuthorizedSnapshot(
   if (portal.role === "class_teacher" || portal.role === "muallim") {
     const staffMember = getStaffForPortal(rawDb, portal);
     const assignedClassSet = new Set(staffMember?.assignedClassIds ?? []);
-    progFilteredClasses.filter(c => c.formTeacherId === staffMember?.id).forEach(c => assignedClassSet.add(c.id));
+    if (staffMember) progFilteredClasses.filter(c => c.formTeacherId === staffMember.id).forEach(c => assignedClassSet.add(c.id));
     const myGroups = allTeachingGroups.filter(
-      (g) => g.teacherStaffId === staffMember?.id
+      (g) => Boolean(staffMember && g.teacherStaffId === staffMember.id)
     );
     myGroups.forEach((g) => g.classIds.forEach((cid) => assignedClassSet.add(cid)));
 
