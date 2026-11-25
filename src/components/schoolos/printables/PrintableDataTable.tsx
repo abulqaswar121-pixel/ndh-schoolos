@@ -1,6 +1,7 @@
 import React from "react";
 import { SchoolCrest } from "../SchoolCrest";
 import type { SchoolSettings } from "@/types/school";
+import { PrintableLearnerCollection } from "./PrintableLearnerCollection";
 
 interface PrintableDataTableProps {
   settings: SchoolSettings;
@@ -17,6 +18,7 @@ export function PrintableDataTable({
   headers,
   rows,
 }: PrintableDataTableProps) {
+  if (title.endsWith("— LEARNER DETAILS COLLECTION")) return <PrintableLearnerCollection settings={settings} subtitle={subtitle || ""} rows={rows} />;
   return (
     <section className="mx-auto max-w-[210mm] rounded-xl border border-slate-200 bg-white p-6 print:border-0 print:p-0">
       <div className="flex items-center justify-between gap-4 border-b-2 border-[#0F172A] pb-3">

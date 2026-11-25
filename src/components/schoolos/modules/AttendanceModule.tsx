@@ -302,6 +302,7 @@ export function AttendanceModule() {
               <Button
                 size="sm"
                 onClick={handleMarkAllPresent}
+                disabled={!registerRoster.length || !canMarkAttendanceForClass(db, portal, activeClassId)}
                 className="bg-emerald-700 text-xs font-bold text-white hover:bg-emerald-800"
               >
                 <CheckCheck className="mr-1.5 h-3.5 w-3.5" />

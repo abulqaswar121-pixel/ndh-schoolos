@@ -355,6 +355,11 @@ export function getAuthorizedSnapshot(
       assignedSubjectSet.has(sub.id)
     );
     const allowedSubjectIdSet = new Set(allowedSubjects.map((s) => s.id));
+    // Older workspaces stored academic subjects in their primary Halqah programme.
+    // Resolve assigned subjects for the teacher's academic class without moving saved data.
+    const assignedAcademicProgrammes = new Set(progFilteredClasses.filter(c => assignedClassSet.has(c.id)).map(c => c.programmeId));
+    const singleAcademicProgramme = assignedAcademicProgrammes.size === 1 ? [...assignedAcademicProgrammes][0] : undefined;
+    const resolvedSubjects = allowedSubjects.map(s => singleAcademicProgramme && !academicProgrammeIds.has(s.programmeId) ? { ...s, programmeId: singleAcademicProgramme } : s);
 
     const myGroups = getTeacherAssignedGroups(
       allTeachingGroups,
@@ -399,7 +404,7 @@ export function getAuthorizedSnapshot(
     return {
       ...rawDb,
       classes: allowedClasses,
-      subjects: allowedSubjects,
+      subjects: resolvedSubjects,
       students: allowedStudents,
       scores: rawDb.scores.filter(
         (sc) =>

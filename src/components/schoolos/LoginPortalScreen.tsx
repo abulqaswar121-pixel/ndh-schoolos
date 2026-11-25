@@ -91,10 +91,8 @@ export function LoginPortalScreen({ schoolBranding }: { schoolBranding?: { schoo
     <div className="min-h-screen bg-[#f5f6f8] text-[#0b1220]">
       <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0c2340] px-4 py-3 text-white sm:px-6">
         <div className="mx-auto flex max-w-6xl items-center justify-between">
-          <Link to="/">
-            {schoolBranding ? <div className="flex items-center gap-2"><SchoolCrest settings={brandingSettings} size="sm" /><span className="max-w-64 text-sm font-bold">{schoolBranding.name}</span></div> : <NDHBrandLockup theme="dark" />}
-          </Link>
-          <div className="flex items-center gap-2">
+          {schoolBranding ? <div className="flex min-w-0 items-center gap-2"><SchoolCrest settings={brandingSettings} size="sm" /><span className="max-w-64 break-words text-sm font-bold">{schoolBranding.name}</span></div> : <Link to="/"><NDHBrandLockup theme="dark" /></Link>}
+          {!schoolBranding && <div className="flex items-center gap-2">
             <Button
               asChild
               variant="ghost"
@@ -117,7 +115,7 @@ export function LoginPortalScreen({ schoolBranding }: { schoolBranding?: { schoo
                 Home
               </Link>
             </Button>
-          </div>
+          </div>}
         </div>
       </header>
 
@@ -178,7 +176,7 @@ export function LoginPortalScreen({ schoolBranding }: { schoolBranding?: { schoo
                 <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
               </Button>
             )}
-            <Button
+            {!schoolBranding && <Button
               asChild
               variant="outline"
               size="sm"
@@ -188,7 +186,7 @@ export function LoginPortalScreen({ schoolBranding }: { schoolBranding?: { schoo
                 <PlayCircle className="mr-1.5 h-3.5 w-3.5" />
                 Watch Video Tutorials
               </Link>
-            </Button>
+            </Button>}
           </div>
         </div>
 
@@ -215,8 +213,8 @@ export function LoginPortalScreen({ schoolBranding }: { schoolBranding?: { schoo
 
               <TabsContent value="staff">
                 <form onSubmit={handleStaffSubmit} className="space-y-4">
-                  {portal.isAuthenticated && <Link to="/app" className="text-xs font-bold underline">Open School Workspace</Link>}
-                  {isPlatformOwner && (
+                  {portal.isAuthenticated && !schoolBranding && <Link to="/app" className="text-xs font-bold underline">Open School Workspace</Link>}
+                  {isPlatformOwner && !schoolBranding && (
                     <Link
                       to="/platform"
                       className="text-xs font-bold underline"

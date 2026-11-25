@@ -4,7 +4,7 @@ import type { ActivePortalSession, SchoolDatabaseSnapshot } from "@/types/school
 export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolDatabaseSnapshot, portal: ActivePortalSession): SchoolDatabaseSnapshot {
   const scope = getAuthorizedSnapshot(raw, portal);
   const allowed: Array<keyof SchoolDatabaseSnapshot> = portal.role === "bursar"
-    ? ["students", "payments", "payroll", "parentNotices", "feeItems"]
+    ? ["students", "payments", "payroll", "parentNotices", "feeItems", "staff"]
     : portal.role === "secretary" ? ["students", "attendance", "parentNotices", "examPapers"]
     : portal.role === "parent" ? ["payments"]
     : ["scores", "attendance", "affective", "quranRecords", "examPapers", "pendingScoreEdits", "termLocks", ...(portal.role === "class_teacher" ? ["students" as const] : [])];
@@ -22,6 +22,15 @@ export function mergePortalChanges(raw: SchoolDatabaseSnapshot, next: SchoolData
     const visibleIds = new Set((before as Array<{id: string}>).map((r) => r.id));
     const all = raw[key] as Array<{id: string}>;
     const hiddenIds = new Set(all.filter((r) => !visibleIds.has(r.id)).map((r) => r.id));
+    if (key === "staff" && portal.role === "bursar") {
+      const fields = ["fullName", "phone", "email", "bankName", "accountNumber", "salary"];
+      if (before.length !== after.length) throw new Error("Only school administrators can add or remove staff.");
+      for (const member of after as SchoolDatabaseSnapshot["staff"]) {
+        const old = scope.staff.find(s => s.id === member.id);
+        const fixed = (value: typeof member) => Object.fromEntries(Object.entries(value).filter(([field]) => !fields.includes(field)));
+        if (!old || JSON.stringify(fixed(old)) !== JSON.stringify(fixed(member))) throw new Error("Only school administrators can change staff access or assignments.");
+      }
+    }
     if (key === "students" && portal.role === "class_teacher") {
       const fields = ["fullName", "arabicName", "gender", "dateOfBirth", "healthNotes", "homeAddress", "guardianName", "guardianRelationship", "parentPhone", "parentEmail"];
       if (before.length !== after.length) throw new Error("Teachers cannot add or remove learners.");

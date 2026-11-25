@@ -28,7 +28,7 @@ import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PaperScoreScanner } from "@/components/schoolos/scanner/PaperScoreScanner";
 import { useSchoolOS } from "@/context/SchoolOSContext";
-import { getTermControl } from "@/services/accessControl";
+import { getTermControl, subjectTeacherProgrammeIds } from "@/services/accessControl";
 import {
   computeClassBroadsheet,
   computeQuranProgressPercent,
@@ -80,8 +80,8 @@ export function AcademicsModule() {
     portal.role === "muallim";
 
   const activeProgrammes = useMemo(
-    () => getActiveProgrammes(settings),
-    [settings]
+    () => getActiveProgrammes(settings).filter(p => portal.role !== "subject_teacher" || subjectTeacherProgrammeIds(db).has(p.id)),
+    [settings, portal.role, db]
   );
 
   const [selectedSession, setSelectedSession] = useState(

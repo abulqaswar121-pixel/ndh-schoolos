@@ -370,6 +370,10 @@
 .collection-role-col { width: 20%; }
 .collection-sign-col { width: 11%; }
 .collection-page-footer { text-align: right; font-size: 10px; margin-top: 3mm; }
+.learner-collection-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-bottom: 3mm; font-size: 9px; break-inside: avoid; }
+.learner-collection-table th, .learner-collection-table td { border: 1px solid var(--ink-soft); height: 7mm; padding: 1mm; overflow-wrap: anywhere; text-align: left; }
+.learner-collection-table th { width: 25%; font-weight: 700; }
+.learner-collection-table td { width: 25%; }
 .collection-pages .collection-parent-page { padding: 8mm 10mm; }
 .collection-parent-slip { height: 93.6mm; padding: 3mm 0; box-sizing: border-box; font-size: 11px; }
 .collection-parent-slip:not(:last-child) { border-bottom: 1px dashed var(--ink-soft); }

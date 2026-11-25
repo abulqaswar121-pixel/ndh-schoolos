@@ -774,6 +774,7 @@ export function StaffPayrollModule() {
                 {!isNonTeaching(editingStaff) && <div className="space-y-1">
                   <Label className="text-xs font-bold">System Role</Label>
                   <select
+                    disabled={portal.role !== "admin"}
                     value={editingStaff.systemRole}
                     onChange={(e) => {
                       const sys = e.target.value as Exclude<UserRole, "parent">;

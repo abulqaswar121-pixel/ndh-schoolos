@@ -2784,6 +2784,10 @@ export function SchoolOSProvider({ children }: { children: React.ReactNode }) {
         );
         throw new Error("You cannot manage staff records.");
       }
+      if (!cloudConfigured) {
+        setRawDb(prev => ({ ...prev, staff: prev.staff.some(s => s.id === staff.id) ? prev.staff.map(s => s.id === staff.id ? staff : s) : [...prev.staff, staff] }));
+        return;
+      }
       const next = { ...rawDb, staff: rawDb.staff.some(s => s.id === staff.id)
         ? rawDb.staff.map(s => s.id === staff.id ? staff : s) : [...rawDb.staff, staff] };
       setRawDb(next);

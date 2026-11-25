@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState as ReactUseState, type ReactNode } from "react";
 
 import "../styles.css";
 import appCss from "../styles.css?url";
@@ -17,6 +17,18 @@ import { SchoolOSProvider } from "../context/SchoolOSContext";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { registerOfflineServiceWorker } from "../services/offlineService";
 import { AppChrome } from "../components/pwa/AppChrome";
+import { SCHOOL_APP_KEY, schoolEntryId } from "@/services/schoolApp";
+import { Button } from "@/components/ui/button";
+
+function ReturnToSchool() {
+  const router = useRouter();
+  const [schoolId, setSchoolId] = ReactUseState<string | null>(null);
+  useEffect(() => {
+    const entry = schoolEntryId(window.location.pathname);
+    try { setSchoolId(entry || localStorage.getItem(SCHOOL_APP_KEY)); } catch { setSchoolId(entry); }
+  }, []);
+  return <Button variant="outline" onClick={() => void (schoolId ? router.navigate({ to: "/s/$schoolId", params: { schoolId }, replace: true }) : router.navigate({ to: "/", replace: true }))}>{schoolId ? "Return to school portal" : "Go home"}</Button>;
+}
 
 function NotFoundComponent() {
   return (
@@ -30,12 +42,7 @@ function NotFoundComponent() {
           The page you're looking for doesn't exist or has been moved.
         </p>
         <div className="mt-6">
-          <Link
-            to="/"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Return to NDH SchoolOS
-          </Link>
+          <ReturnToSchool />
         </div>
       </div>
     </div>
@@ -68,12 +75,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
           >
             Try again
           </button>
-          <a
-            href="/"
-            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-          >
-            Go home
-          </a>
+          <ReturnToSchool />
         </div>
       </div>
     </div>
