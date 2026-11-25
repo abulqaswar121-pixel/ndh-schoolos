@@ -2,10 +2,12 @@ import { ExternalLink } from "lucide-react";
 import React from "react";
 import { useSchoolOS } from "@/context/SchoolOSContext";
 import { NDH_PARENT_CONTACT } from "@/data/ndhLinks";
+import { useLocation } from "@tanstack/react-router";
 
 export function EcosystemFooter() {
   const { db, portal, setActiveNav } = useSchoolOS();
-  const links = db.settings.ndhFooterLinks ?? [];
+  const schoolMode = useLocation().pathname.startsWith("/s/");
+  const links = schoolMode ? [] : db.settings.ndhFooterLinks ?? [];
 
   return (
     <footer className="no-print mt-auto border-t border-[#e4e7ec] bg-white px-4 pt-5 pb-20 sm:px-6 sm:pb-5">
@@ -47,7 +49,7 @@ export function EcosystemFooter() {
               )}
             </a>
           ))}
-          {portal.isAuthenticated && portal.role === "admin" && (
+          {!schoolMode && portal.isAuthenticated && portal.role === "admin" && (
             <button
               type="button"
               onClick={() => setActiveNav("settings")}

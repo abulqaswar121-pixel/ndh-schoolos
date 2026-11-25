@@ -59,7 +59,7 @@ export function LearnerDetailsCollection() {
           {db.classes.map(c => <option key={c.id} value={c.id}>{db.settings.programmes.find(p => p.id === c.programmeId)?.groupLabel || "Class"}: {c.name}</option>)}
         </select>
         <div className="flex flex-wrap gap-2">
-          <Button variant="outline" disabled={!roster.length || busy} onClick={() => openPrintPreview({ type: "table", title: `${db.settings.name} — LEARNER DETAILS COLLECTION`, subtitle: `${cls?.name} • Teacher: __________________ • Date: __________ • Correct names in CAPITAL LETTERS for reports and certificates.`, headers, rows: sheetRows })}><Printer className="mr-2 size-4" />Print blank details sheet</Button>
+          <Button variant="outline" disabled={!roster.length || busy} onClick={() => { setOpen(false); openPrintPreview({ type: "table", title: `${db.settings.name} — LEARNER DETAILS COLLECTION`, subtitle: `${cls?.name} • Teacher: __________________ • Date: __________ • Correct names in CAPITAL LETTERS for reports and certificates.`, headers, rows: sheetRows }); }}><Printer className="mr-2 size-4" />Print blank details sheet</Button>
           <Button variant="outline" disabled={!roster.length || busy} onClick={() => exportRowsToCsv(`${cls?.name || "class"}_learner_collection`, headers, sheetRows)}><Download className="mr-2 size-4" />Download sheet</Button>
         </div>
         {portal.role !== "secretary" && <>

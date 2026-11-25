@@ -626,6 +626,10 @@ export function evaluateScoreWritePermission(
       reason: "Staff record not found.",
     };
   }
+  const targetClass = rawDb.classes.find(c => c.id === params.classId);
+  if (portal.role === "subject_teacher" && targetClass && !subjectTeacherProgrammeIds(rawDb).has(targetClass.programmeId)) {
+    return { allowed: false, mode: "denied", reason: "Subject teachers enter marks through academic classes, not Halqah." };
+  }
 
   // Check direct class assignment OR membership in a Combined Teaching Group for this subject
   const inDirectClass = staffMember.assignedClassIds.includes(params.classId);

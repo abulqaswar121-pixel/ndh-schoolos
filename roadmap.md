@@ -1,9 +1,9 @@
 # Agreed school experience updates
 ## Workshop corrections
-- [ ] Keep installed school apps on their own school after refresh and sign-in.
-- [ ] Save staff edits with linked portal roles kept in step.
-- [ ] Prepare a printable learner details sheet and reviewed class-scoped scan import.
-- [ ] Give subject teachers academic class access and class attendance.
+- [x] Keep installed school apps on their own school after refresh and sign-in. Live installed-app updates still need publishing.
+- [x] Save staff edits with linked portal roles kept in step.
+- [x] Prepare a printable learner details sheet and reviewed class-scoped scan import.
+- [x] Give subject teachers academic class access and class attendance. Verified permission tests; a real subject-teacher sign-in remains unchecked.
 
 - [x] Add school-branded login links and server-checked school-scoped access.
 - [x] Make report previews match A4 print layout on phones and desktops.

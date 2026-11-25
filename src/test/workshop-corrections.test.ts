@@ -13,7 +13,8 @@ function fixture() {
   db.classes = [{ id: "halqah", name: "Hafs", programmeId: "h", levelOrder: 1 }, { id: "class", name: "Basic 1", programmeId: "c", levelOrder: 1 }, { id: "other", name: "Basic 2", programmeId: "c", levelOrder: 2 }];
   db.subjects = [{ id: "math", name: "Math", programmeId: "h" }] as typeof db.subjects;
   db.staff = [{ id: "teacher", systemRole: "subject_teacher", assignedClassIds: ["class", "halqah"], assignedSubjectIds: ["math"], status: "Active", fullName: "Teacher" }] as StaffMember[];
-  db.students = [{ id: "learner", admissionId: "MKS/2026/001", fullName: "CORRECT NAME", programmeClasses: { h: "halqah", c: "class" }, parentPhone: "08012345678", guardianName: "Parent", gender: "Male", dateOfBirth: "", manualFeeWaiver: 500 }, { id: "outside", admissionId: "MKS/2026/002", fullName: "OTHER", programmeClasses: { h: "halqah", c: "other" } }] as Student[];
+  const base: Student = { id: "learner", admissionId: "MKS/2026/001", fullName: "CORRECT NAME", programmeClasses: { h: "halqah", c: "class" }, parentPhone: "08012345678", guardianName: "Parent", gender: "Male", dateOfBirth: "", bloodGroup: "O+", healthNotes: "", homeAddress: "", status: "Active", admissionDate: "2026-09-01", guardianRelationship: "Father", parentEmail: "", manualFeeWaiver: 500 };
+  db.students = [base, { ...base, id: "outside", admissionId: "MKS/2026/002", fullName: "OTHER", programmeClasses: { h: "halqah", c: "other" } }];
   db.attendance = [{ id: "day", classId: "class", programmeId: "c", studentId: "learner", date: "2026-11-24", status: "Present", session: "2026/2027", term: "First Term" }];
   return db;
 }

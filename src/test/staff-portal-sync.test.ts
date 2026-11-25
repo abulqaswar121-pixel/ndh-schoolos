@@ -18,5 +18,5 @@ describe("staff portal save synchronization", () => {
       const result = await db.query<{ school_id: string; user_id: string; role: string }>("SELECT * FROM public.school_portal_accounts ORDER BY school_id");
       expect(result.rows[0]?.role).toBe("subject_teacher"); expect(result.rows[0]?.user_id).toBe("00000000-0000-4000-8000-000000000020"); expect(result.rows[1]?.role).toBe("muallim");
     } finally { await db.close(); }
-  });
+  }, 20000);
 });

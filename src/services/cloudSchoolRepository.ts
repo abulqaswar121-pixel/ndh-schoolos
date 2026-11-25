@@ -278,14 +278,11 @@ export const cloudSchoolRepository = {
     failure(authError);
     if (!auth.user) throw new Error("Please sign in to your school account.");
     const user = auth.user;
+    let membershipQuery = db.from("school_members").select("school_id").eq("user_id", user.id).eq("role", "admin");
+    if (requestedSchoolId) membershipQuery = membershipQuery.eq("school_id", requestedSchoolId);
     const [ownerResult, membershipResult] = await Promise.all([
       db.from("platform_owners").select("user_id").eq("user_id", user.id).maybeSingle(),
-      db
-        .from("school_members")
-        .select("school_id")
-        .eq("user_id", user.id)
-        .eq("role", "admin")
-        .order("created_at")
+      membershipQuery.order("created_at")
         .limit(1)
         .maybeSingle(),
     ]);
@@ -293,6 +290,10 @@ export const cloudSchoolRepository = {
     failure(membershipResult.error);
     const isOwner = Boolean(ownerResult.data);
     let schoolId = membershipResult.data?.school_id;
+    if (requestedSchoolId && !schoolId) {
+      const result = await loadSchoolPortal({ data: { schoolId: requestedSchoolId } });
+      return { user, isOwner, ...result };
+    }
     if (requestedSchoolId && schoolId && schoolId !== requestedSchoolId) {
       await db.auth.signOut();
       throw new Error("This account belongs to another school.");
