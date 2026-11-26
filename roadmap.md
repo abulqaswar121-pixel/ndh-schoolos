@@ -1,4 +1,8 @@
 # Agreed school experience updates
+## Submitted Markaz staff sheets
+- [x] Correct all 41 submitted teacher names, phones and checked roles, preserving existing staff identifiers and payment records; retain unlisted staff and archive the older duplicate Umairatu record.
+- [x] Create or reset all 41 school phone logins to the requested PIN; clear submitted teachers' old class/subject assignments for administrator reassignment, without deleting learner or term records.
+- [x] Verify all 41 phone sign-ins and authorized school access; check saved staff directory and both Halqah and subject teacher portals.
 ## Markaz Arabic placements
 - [x] Add Markaz's Arabic Fusul with room to add or rename classes and arms.
 - [x] Let Halqah teachers review learner details and assign Conventional and Arabic classes for their own learners.
