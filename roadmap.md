@@ -1,4 +1,8 @@
 # Agreed school experience updates
+## Markaz First Term 2026/2027 exam sheets
+- [ ] Import the submitted male Halqah rosters and clear marks through the normal authorized school save. Blocked: Markaz's Free Trial expired on 2 December 2026; awaiting the owner's choice on extending it. No learner or score records changed in this update.
+- [ ] Resolve names/marks written on different rows and blanks before completing results; awaiting the owner's answer. Qunbul has 24 written names, not the previously reported 23. Do not turn blank marks into zero or invent attendance dates.
+- [ ] Resolve older learners not on the new sheets before replacing rosters; awaiting the owner's choice. Preserve learner identifiers, financial records, other terms and the existing report design.
 ## Submitted Markaz staff sheets
 - [x] Correct all 41 submitted teacher names, phones and checked roles, preserving existing staff identifiers and payment records; retain unlisted staff and archive the older duplicate Umairatu record.
 - [x] Create or reset all 41 school phone logins to the requested PIN; clear submitted teachers' old class/subject assignments for administrator reassignment, without deleting learner or term records.
