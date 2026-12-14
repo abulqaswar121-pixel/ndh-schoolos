@@ -240,6 +240,9 @@ export interface ClassGroup {
   programmeId: ProgrammeId;
   levelOrder: number;
   nextGroupId?: string | null | undefined;
+  /** All assigned teachers. Optional only for legacy saved snapshots; new editors always save an array. */
+  teacherIds?: string[] | undefined;
+  /** Legacy primary teacher, mirrored to teacherIds[0] when edited. */
   formTeacherId?: string | undefined;
   room?: string | undefined;
 }

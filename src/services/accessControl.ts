@@ -1,3 +1,4 @@
+import { isStaffAssignedToClass } from "./classTeacherAssignments";
 import { normalizePhoneKey } from "./calculations";
 import { hasHalqahAssignment, placementProgrammes } from "./learnerPlacements";
 import type {
@@ -272,7 +273,7 @@ export function getAuthorizedSnapshot(
   if (portal.role === "class_teacher" || portal.role === "muallim") {
     const staffMember = getStaffForPortal(rawDb, portal);
     const assignedClassSet = new Set(staffMember?.assignedClassIds ?? []);
-    if (staffMember) progFilteredClasses.filter(c => c.formTeacherId === staffMember.id).forEach(c => assignedClassSet.add(c.id));
+    if (staffMember) progFilteredClasses.filter(c => isStaffAssignedToClass(c, staffMember)).forEach(c => assignedClassSet.add(c.id));
     const myGroups = allTeachingGroups.filter(
       (g) => Boolean(staffMember && g.teacherStaffId === staffMember.id)
     );
@@ -569,7 +570,7 @@ export function canMarkAttendanceForClass(
   }
   if (portal.role === "class_teacher" || portal.role === "muallim") {
     const staffMember = getStaffForPortal(rawDb, portal);
-    return Boolean(staffMember?.assignedClassIds.includes(classId));
+    return Boolean(rawDb.classes.some(c => c.id === classId && isStaffAssignedToClass(c, staffMember)));
   }
   return false;
 }
@@ -636,7 +637,11 @@ export function evaluateScoreWritePermission(
   }
 
   // Check direct class assignment OR membership in a Combined Teaching Group for this subject
-  const inDirectClass = staffMember.assignedClassIds.includes(params.classId);
+  const inDirectClass = Boolean(targetClass && (
+    portal.role === "class_teacher" || portal.role === "muallim"
+      ? isStaffAssignedToClass(targetClass, staffMember)
+      : staffMember.assignedClassIds.includes(params.classId)
+  ));
   const inCombinedGroup = (rawDb.teachingGroups ?? []).some((g) => {
     const teacherMatches =
       g.teacherStaffId === staffMember.id ||
