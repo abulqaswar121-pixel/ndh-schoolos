@@ -1,0 +1,12 @@
+{
+  "schoolName": "COPY THE EXACT SCHOOL NAME FROM YOUR PRIVATE EXPORT",
+  "schoolCode": "COPY THE EXACT SCHOOL CODE FROM YOUR PRIVATE EXPORT",
+  "halqahClassIds": {
+    "mks-2026-males-al-bazzi": "REPLACE_WITH_EXISTING_AL_BAZZI_CLASS_ID",
+    "mks-2026-males-hisham": "REPLACE_WITH_EXISTING_HISHAM_CLASS_ID",
+    "mks-2026-males-as-susi": "REPLACE_WITH_EXISTING_AS_SUSI_CLASS_ID",
+    "mks-2026-males-qunbul": "REPLACE_WITH_EXISTING_QUNBUL_CLASS_ID"
+  },
+  "removeEmptyHalqahClassIds": [],
+  "otherHalqahTitles": {}
+}
