@@ -1,3 +1,5 @@
+import { ClassTeacherSelector } from "./ClassTeacherSelector";
+import { getClassTeacherIds, withClassTeachers } from "@/services/classTeacherAssignments";
 import { Edit3, Plus, Trash2 } from "lucide-react";
 import React, { useMemo, useState } from "react";
 import { toast } from "sonner";
@@ -14,33 +16,18 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { useSchoolOS } from "@/context/SchoolOSContext";
 import { canManageClassesAndSubjects } from "@/services/accessControl";
-import {
-  exportRowsToCsv,
-  getActiveProgrammes,
-  getProgrammeName,
-} from "@/services/calculations";
+import { exportRowsToCsv, getActiveProgrammes, getProgrammeName } from "@/services/calculations";
 import type { ClassGroup, ProgrammeId } from "@/types/school";
 
 export function ClassesModule() {
-  const {
-    db,
-    portal,
-    upsertClassGroup,
-    deleteClassGroup,
-    openPrintPreview,
-  } = useSchoolOS();
+  const { db, portal, upsertClassGroup, deleteClassGroup, openPrintPreview } = useSchoolOS();
   const { settings, classes, students, staff } = db;
 
   const canManage = canManageClassesAndSubjects(portal);
-  const activeProgrammes = useMemo(
-    () => getActiveProgrammes(settings),
-    [settings]
-  );
+  const activeProgrammes = useMemo(() => getActiveProgrammes(settings), [settings]);
 
   const [search, setSearch] = useState("");
-  const [programmeFilter, setProgrammeFilter] = useState<ProgrammeId | "all">(
-    "all"
-  );
+  const [programmeFilter, setProgrammeFilter] = useState<ProgrammeId | "all">("all");
   const [classFilter, setClassFilter] = useState("all");
   const [termFilter, setTermFilter] = useState(settings.currentTerm);
 
@@ -56,19 +43,17 @@ export function ClassesModule() {
         }
         if (classFilter !== "all" && cls.id !== classFilter) return false;
         if (!q) return true;
-        const teacher =
-          staff.find((s) => s.id === cls.formTeacherId)?.fullName ?? "";
-        return `${cls.name} ${cls.room ?? ""} ${teacher}`
-          .toLowerCase()
-          .includes(q);
+        const teacher = staff
+          .filter((s) => getClassTeacherIds(cls).includes(s.id))
+          .map((s) => s.fullName)
+          .join(", ");
+        return `${cls.name} ${cls.room ?? ""} ${teacher}`.toLowerCase().includes(q);
       })
       .map((cls) => {
         const enrolled = students.filter(
-          (s) =>
-            s.status === "Active" &&
-            s.programmeClasses[cls.programmeId] === cls.id
+          (s) => s.status === "Active" && s.programmeClasses[cls.programmeId] === cls.id,
         );
-        const teacher = staff.find((s) => s.id === cls.formTeacherId);
+        const teachers = staff.filter((s) => getClassTeacherIds(cls).includes(s.id));
         const nextCls = classes.find((c) => c.id === cls.nextGroupId);
         return {
           cls,
@@ -76,19 +61,11 @@ export function ClassesModule() {
           enrolledCount: enrolled.length,
           boysCount: enrolled.filter((s) => s.gender === "Male").length,
           girlsCount: enrolled.filter((s) => s.gender === "Female").length,
-          teacherName: teacher?.fullName ?? "Unassigned",
+          teacherName: teachers.map((s) => s.fullName).join(", ") || "Unassigned",
           nextGroupName: nextCls?.name ?? "Graduating Class",
         };
       });
-  }, [
-    classes,
-    programmeFilter,
-    classFilter,
-    search,
-    staff,
-    students,
-    settings,
-  ]);
+  }, [classes, programmeFilter, classFilter, search, staff, students, settings]);
 
   const handleOpenAdd = () => {
     setEditingGroup({
@@ -98,6 +75,7 @@ export function ClassesModule() {
       levelOrder: classes.length + 1,
       nextGroupId: null,
       room: "",
+      teacherIds: [],
     });
     setFormOpen(true);
   };
@@ -108,7 +86,7 @@ export function ClassesModule() {
       toast.error(`Enter a ${settings.labels.classSingular.toLowerCase()} name.`);
       return;
     }
-    upsertClassGroup(editingGroup);
+    upsertClassGroup(withClassTeachers(editingGroup, getClassTeacherIds(editingGroup)));
     toast.success(`Saved ${editingGroup.name}`);
     setFormOpen(false);
   };
@@ -131,7 +109,7 @@ export function ClassesModule() {
         r.teacherName,
         r.enrolledCount,
         r.nextGroupName,
-      ])
+      ]),
     );
   };
 
@@ -210,12 +188,9 @@ export function ClassesModule() {
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50 text-xs font-bold text-[#0F172A] uppercase">
                 <th className="px-4 py-3">{settings.labels.classSingular}</th>
-                {settings.multiProgrammeEnabled && (
-                  <th className="px-4 py-3">Programme</th>
-                )}
+                {settings.multiProgrammeEnabled && <th className="px-4 py-3">Programme</th>}
                 <th className="px-4 py-3">
-                  {settings.labels.classSingular}{" "}
-                  {settings.labels.teacherSingular}
+                  {settings.labels.classSingular} {settings.labels.teacherSingular}
                 </th>
                 <th className="px-4 py-3 text-center">Students</th>
                 <th className="px-4 py-3">Promotes To</th>
@@ -232,17 +207,11 @@ export function ClassesModule() {
                     </div>
                   </td>
                   {settings.multiProgrammeEnabled && (
-                    <td className="px-4 py-3 font-medium text-slate-700">
-                      {r.programmeName}
-                    </td>
+                    <td className="px-4 py-3 font-medium text-slate-700">{r.programmeName}</td>
                   )}
-                  <td className="px-4 py-3 font-medium text-slate-800">
-                    {r.teacherName}
-                  </td>
+                  <td className="px-4 py-3 font-medium text-slate-800">{r.teacherName}</td>
                   <td className="px-4 py-3 text-center">
-                    <span className="font-bold text-[#0F172A]">
-                      {r.enrolledCount}
-                    </span>
+                    <span className="font-bold text-[#0F172A]">{r.enrolledCount}</span>
                     <span className="ml-1 text-[11px] text-slate-500">
                       ({r.boysCount}B / {r.girlsCount}G)
                     </span>
@@ -256,6 +225,7 @@ export function ClassesModule() {
                         <Button
                           size="sm"
                           variant="outline"
+                          aria-label={`Edit ${r.cls.name}`}
                           onClick={() => {
                             setEditingGroup({ ...r.cls });
                             setFormOpen(true);
@@ -267,6 +237,7 @@ export function ClassesModule() {
                         <Button
                           size="sm"
                           variant="outline"
+                          aria-label={`Delete ${r.cls.name}`}
                           onClick={() => {
                             deleteClassGroup(r.cls.id);
                             toast.success(`Deleted ${r.cls.name}`);
@@ -294,7 +265,8 @@ export function ClassesModule() {
                 : `Add ${settings.labels.classSingular}`}
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-600">
-              Set the name, room, {settings.labels.teacherSingular.toLowerCase()} and next promotion level.
+              Set the name, room, {settings.labels.teacherSingular.toLowerCase()} and next promotion
+              level.
             </DialogDescription>
           </DialogHeader>
           {editingGroup && (
@@ -322,14 +294,10 @@ export function ClassesModule() {
               )}
 
               <div className="space-y-1">
-                <Label className="text-xs font-bold">
-                  {settings.labels.classSingular} Name
-                </Label>
+                <Label className="text-xs font-bold">{settings.labels.classSingular} Name</Label>
                 <Input
                   value={editingGroup.name}
-                  onChange={(e) =>
-                    setEditingGroup({ ...editingGroup, name: e.target.value })
-                  }
+                  onChange={(e) => setEditingGroup({ ...editingGroup, name: e.target.value })}
                   placeholder="e.g. Primary 4 or JSS 1A"
                   required
                 />
@@ -339,41 +307,20 @@ export function ClassesModule() {
                 <Label className="text-xs font-bold">Room / Block</Label>
                 <Input
                   value={editingGroup.room ?? ""}
-                  onChange={(e) =>
-                    setEditingGroup({ ...editingGroup, room: e.target.value })
-                  }
+                  onChange={(e) => setEditingGroup({ ...editingGroup, room: e.target.value })}
                   placeholder="e.g. Block B - Room 102"
                 />
               </div>
 
-              <div className="space-y-1">
-                <Label className="text-xs font-bold">
-                  {settings.labels.classSingular}{" "}
-                  {settings.labels.teacherSingular}
-                </Label>
-                <select
-                  value={editingGroup.formTeacherId ?? ""}
-                  onChange={(e) =>
-                    setEditingGroup({
-                      ...editingGroup,
-                      formTeacherId: e.target.value || undefined,
-                    })
-                  }
-                  className="h-9 w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-3 font-medium"
-                >
-                  <option value="">Unassigned</option>
-                  {staff.map((s) => (
-                    <option key={s.id} value={s.id}>
-                      {s.fullName}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <ClassTeacherSelector
+                staff={staff}
+                teacherIds={getClassTeacherIds(editingGroup)}
+                label={`${settings.labels.classSingular} ${settings.labels.teacherPlural}`}
+                onChange={(ids) => setEditingGroup(withClassTeachers(editingGroup, ids))}
+              />
 
               <div className="space-y-1">
-                <Label className="text-xs font-bold">
-                  Promotes To (End of Session)
-                </Label>
+                <Label className="text-xs font-bold">Promotes To (End of Session)</Label>
                 <select
                   value={editingGroup.nextGroupId ?? ""}
                   onChange={(e) =>
@@ -387,9 +334,7 @@ export function ClassesModule() {
                   <option value="">Graduating Class (Final Year)</option>
                   {classes
                     .filter(
-                      (c) =>
-                        c.programmeId === editingGroup.programmeId &&
-                        c.id !== editingGroup.id
+                      (c) => c.programmeId === editingGroup.programmeId && c.id !== editingGroup.id,
                     )
                     .map((c) => (
                       <option key={c.id} value={c.id}>
@@ -400,11 +345,7 @@ export function ClassesModule() {
               </div>
 
               <div className="flex justify-end gap-2 pt-2">
-                <Button
-                  type="button"
-                  variant="outline"
-                  onClick={() => setFormOpen(false)}
-                >
+                <Button type="button" variant="outline" onClick={() => setFormOpen(false)}>
                   Cancel
                 </Button>
                 <Button

@@ -1,0 +1,1797 @@
+[
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Ibrahim Hussaini",
+    "conventionalClass": "JSS 1",
+    "scores": {
+      "quran": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 32
+      },
+      "arabiyyah": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 15
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 47
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Najib Mudassir",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 5,
+        "ca2": 9,
+        "exam": 34
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 6,
+        "exam": 18
+      },
+      "tahdhib": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 37
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Mus'ab Muhammad Rabi'u",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 38
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 42
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 45
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Yusuf Salis",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 14,
+        "ca2": 6,
+        "exam": 48
+      },
+      "arabiyyah": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 22
+      },
+      "tahdhib": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 43
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Alhassan Malam Umar",
+    "conventionalClass": "Basic 5D",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 13,
+        "exam": 49
+      },
+      "arabiyyah": {
+        "ca1": 15,
+        "ca2": 17,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Fauzan Muhammad",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "exam": 42
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 34
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 46
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Jabir Musa",
+    "conventionalClass": "Basic 3D",
+    "scores": {
+      "quran": {
+        "ca1": 12,
+        "ca2": 4,
+        "exam": 39
+      },
+      "arabiyyah": {
+        "ca1": 17,
+        "ca2": 12,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 48
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Abdul Rahim Muhammad Sani",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 8,
+        "ca2": 7,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 45
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 18
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Abdulwattab Lawal",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 12,
+        "ca2": 13,
+        "exam": 42
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 42
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 54
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Jabir Muhammad Sani",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 14,
+        "ca2": 8,
+        "exam": 31
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 20,
+        "exam": 40
+      },
+      "tahdhib": {
+        "ca1": 14,
+        "ca2": 18,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Imran Mukhtar",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 12,
+        "exam": 42
+      },
+      "arabiyyah": {
+        "ca1": 17,
+        "ca2": 16.5,
+        "exam": 37.5
+      },
+      "tahdhib": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Ahmad Shehu",
+    "conventionalClass": "Basic 5D",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 14,
+        "exam": 53
+      },
+      "arabiyyah": {
+        "ca1": 6,
+        "ca2": 16,
+        "exam": 45
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 51
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Isma'il",
+    "conventionalClass": "Basic 3D",
+    "scores": {
+      "quran": {
+        "ca1": 12,
+        "ca2": 10
+      },
+      "arabiyyah": {
+        "ca1": 8,
+        "ca2": 10,
+        "exam": 32
+      },
+      "tahdhib": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 59
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Aminu Muhammad",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 10,
+        "exam": 47
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 55
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 51
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Mustapha Abdullah",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 10,
+        "ca2": 12,
+        "exam": 42
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 32
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 18
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Abdul Rahman Nasir Aikau",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 12,
+        "ca2": 8,
+        "exam": 46
+      },
+      "arabiyyah": {
+        "ca1": 17,
+        "ca2": 15,
+        "exam": 45
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 17,
+        "exam": 50
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Hassan Malam Umar",
+    "conventionalClass": "Basic 5D",
+    "scores": {
+      "quran": {
+        "ca1": 16
+      },
+      "arabiyyah": {
+        "ca1": 8,
+        "ca2": 12,
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Sabir Malam Umar",
+    "conventionalClass": "Basic 5D",
+    "scores": {
+      "quran": {
+        "ca1": 6,
+        "ca2": 12,
+        "exam": 43
+      },
+      "arabiyyah": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 60
+      },
+      "tahdhib": {
+        "ca1": 10,
+        "ca2": 14,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Sharifuddeen Abdul-Aziz",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 8,
+        "ca2": 9,
+        "exam": 40
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 34
+      },
+      "tahdhib": {
+        "ca1": 14,
+        "ca2": 13,
+        "exam": 48
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Abubakar Sadiq Shehu",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 8,
+        "ca2": 14,
+        "exam": 42
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 8,
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Imran Abdullah",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 17,
+        "ca2": 12,
+        "exam": 40
+      },
+      "arabiyyah": {
+        "ca1": 14,
+        "ca2": 16,
+        "exam": 60
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 19
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Muhammad Bello",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 13,
+        "ca2": 16,
+        "exam": 50
+      },
+      "arabiyyah": {
+        "ca1": 16,
+        "ca2": 5,
+        "exam": 28
+      },
+      "tahdhib": {
+        "ca1": 14,
+        "ca2": 10,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Nasir Nuh",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 12,
+        "ca2": 14,
+        "exam": 53
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 5,
+        "exam": 42
+      },
+      "tahdhib": {
+        "ca1": 14,
+        "ca2": 10,
+        "exam": 38
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Qunbul An Ibn Kathir",
+    "fullName": "Aman Isma'il",
+    "conventionalClass": "JSS 1",
+    "scores": {
+      "quran": {
+        "ca1": 7,
+        "ca2": 5,
+        "exam": 32
+      },
+      "arabiyyah": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 44
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Aliyu Shehu (1)",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 15,
+        "exam": 47
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 18
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 59
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Hamzah Abubakar",
+    "scores": {
+      "quran": {
+        "ca1": 15.5,
+        "ca2": 10.5,
+        "exam": 47
+      },
+      "arabiyyah": {
+        "ca1": 1
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Umar Junaidu",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 13,
+        "exam": 56
+      },
+      "arabiyyah": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Mustafa Usman",
+    "scores": {
+      "quran": {
+        "ca1": 17.5,
+        "ca2": 15,
+        "exam": 54
+      },
+      "arabiyyah": {
+        "ca1": 4,
+        "ca2": 15,
+        "exam": 38
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Yusha'u Aminu",
+    "scores": {
+      "quran": {
+        "ca1": 14.5,
+        "ca2": 15,
+        "exam": 49
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 44
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Abdul-razzaq Jameel",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 13.5,
+        "exam": 56
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 50
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Abdul-rahman Yusuf",
+    "scores": {
+      "quran": {
+        "ca1": 15,
+        "ca2": 14.5,
+        "exam": 56
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Yusuf Ridwan",
+    "scores": {
+      "quran": {
+        "ca1": 6,
+        "ca2": 10,
+        "exam": 45
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 5,
+        "ca2": 13,
+        "exam": 48
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Ukasha Ahmad",
+    "scores": {
+      "quran": {
+        "ca1": 9.5,
+        "ca2": 14,
+        "exam": 50
+      },
+      "arabiyyah": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 52
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 59
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Zaharaddeen Abubakar",
+    "scores": {
+      "quran": {
+        "ca1": 13.5,
+        "ca2": 14.5,
+        "exam": 43
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Mudassir Umar",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 17,
+        "exam": 44
+      },
+      "arabiyyah": {
+        "ca1": 6,
+        "ca2": 15,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 11,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Bilal Aliyu",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 49
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 54
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Hussaini Malami",
+    "scores": {
+      "quran": {
+        "ca1": 12.5,
+        "ca2": 15,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 8,
+        "ca2": 12,
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Yunus Nurah",
+    "scores": {
+      "quran": {
+        "ca1": 9,
+        "ca2": 10,
+        "exam": 42
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Abdul-Fattah Abubakar",
+    "scores": {
+      "quran": {
+        "ca1": 13,
+        "ca2": 5,
+        "exam": 43
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 44
+      },
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 19,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Abdul-Wahhab Nurah",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 10.5,
+        "exam": 47
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 13,
+        "ca2": 16,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Bilal Abbas",
+    "scores": {
+      "quran": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 40
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 15,
+        "exam": 43
+      },
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Khalid Abbas",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 46
+      },
+      "arabiyyah": {
+        "ca1": 14,
+        "ca2": 10,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Abdul-rahman Siraj",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 15,
+        "exam": 35
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Aliyu Shehu (2)",
+    "scores": {
+      "quran": {
+        "ca1": 11,
+        "ca2": 15.5,
+        "exam": 45
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 8,
+        "exam": 31
+      },
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Albani Aminu",
+    "scores": {
+      "quran": {
+        "ca1": 11.5,
+        "exam": 38
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 11,
+        "ca2": 13,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam As-Susi An Abi Amr",
+    "fullName": "Akib Aliyu",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 12
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 14,
+        "ca2": 16
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Ammar Nura",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 20,
+        "ca2": 14.5,
+        "exam": 45
+      },
+      "arabiyyah": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 40
+      },
+      "tahdhib": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 59
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Aminu",
+    "conventionalClass": "Basic 5",
+    "scores": {
+      "quran": {
+        "ca1": 15,
+        "ca2": 12,
+        "exam": 41
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 17,
+        "exam": 56
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 19,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Abdullahi Abdullahi Ishaq",
+    "conventionalClass": "Basic 3D",
+    "scores": {
+      "quran": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      },
+      "arabiyyah": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Basheer Tijjani",
+    "conventionalClass": "Basic 2D",
+    "scores": {
+      "quran": {
+        "ca1": 17,
+        "ca2": 11.5,
+        "exam": 54
+      },
+      "arabiyyah": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 42
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 51
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Ja'afar Aminu Abdullahi",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 15.5,
+        "exam": 57
+      },
+      "arabiyyah": {},
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Khaleed Kabeer",
+    "conventionalClass": "JSS 1",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 53
+      },
+      "arabiyyah": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 56
+      },
+      "tahdhib": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Khuzeifa Hassan",
+    "conventionalClass": "Basic 2D",
+    "scores": {
+      "quran": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 52
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 52
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Umar Shaikhu",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 14.5,
+        "ca2": 13.5,
+        "exam": 49
+      },
+      "arabiyyah": {
+        "ca1": 0,
+        "ca2": 17,
+        "exam": 38
+      },
+      "tahdhib": {
+        "ca1": 8,
+        "ca2": 5,
+        "exam": 30
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Usman Shaikhu",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 54
+      },
+      "arabiyyah": {
+        "ca1": 0,
+        "ca2": 18,
+        "exam": 60
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 46
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Muhammad Al'amin",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 53
+      },
+      "arabiyyah": {
+        "ca1": 4,
+        "ca2": 16,
+        "exam": 15
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Habeebullah Suleiman",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 17.5,
+        "ca2": 19,
+        "exam": 52
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 18,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Yusha'u Usman",
+    "conventionalClass": "JSS 2",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 17,
+        "exam": 54
+      },
+      "arabiyyah": {
+        "ca1": 2,
+        "ca2": 14,
+        "exam": 55
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 52
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Najeeb Ismaeel",
+    "conventionalClass": "Basic 5D",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 17,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Mas'ud Ahmad",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 49
+      },
+      "arabiyyah": {
+        "ca1": 6,
+        "ca2": 20,
+        "exam": 32
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 55
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Ahmad Lawal",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 15.5,
+        "ca2": 15.5,
+        "exam": 43
+      },
+      "arabiyyah": {
+        "ca1": 5,
+        "ca2": 10
+      },
+      "tahdhib": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Ahmad Ibrahim Muhammad",
+    "conventionalClass": "JSS 2",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 5,
+        "ca2": 15
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 9,
+        "exam": 39
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Aliyu Ibrahim",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 49
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 15
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Abubakar Sadiq Shafi'u",
+    "conventionalClass": "Basic 3D",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 28
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 18
+      },
+      "tahdhib": {
+        "ca1": 17,
+        "ca2": 13,
+        "exam": 47
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Abdurrahman Umar",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 14,
+        "ca2": 16.5,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 15
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 50
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Ja'afar Aminu Isah",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 20,
+        "ca2": 16,
+        "exam": 48
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 10
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 12,
+        "exam": 47
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Abubakar Muh'd Abubakar",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 2,
+        "exam": 48
+      },
+      "arabiyyah": {
+        "ca1": 5,
+        "ca2": 10
+      },
+      "tahdhib": {
+        "ca1": 18,
+        "ca2": 11,
+        "exam": 45
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Lawal Mukhtar",
+    "conventionalClass": "Basic 3G",
+    "scores": {
+      "quran": {
+        "ca1": 15.5,
+        "ca2": 16,
+        "exam": 39
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 15
+      },
+      "tahdhib": {
+        "ca1": 16,
+        "ca2": 9,
+        "exam": 49
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Nasir Mukhtar",
+    "conventionalClass": "Basic 2D",
+    "scores": {
+      "quran": {
+        "ca1": 15.5,
+        "ca2": 16,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 15,
+        "ca2": 10
+      },
+      "tahdhib": {
+        "ca1": 17,
+        "ca2": 13,
+        "exam": 48
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Sanusi Ibrahim",
+    "conventionalClass": "Basic 2D",
+    "scores": {
+      "quran": {
+        "ca1": 13,
+        "ca2": 15,
+        "exam": 43
+      },
+      "arabiyyah": {
+        "ca1": 5,
+        "ca2": 15
+      },
+      "tahdhib": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Hisham An Ibn Amir",
+    "fullName": "Rabi'u Sani",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 46
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 15
+      },
+      "tahdhib": {}
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Abdurrazaq Isma'il",
+    "conventionalClass": "Basic 4D",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 55
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 60
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Abdurrahman Abdulhadi",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 11,
+        "ca2": 16.5,
+        "exam": 28.5
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Abdullahi Nasir",
+    "conventionalClass": "JSS 2",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 16.5,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "ca1": 18,
+        "ca2": 18.5,
+        "exam": 58.5
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Abdulmalik Hassan",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 51
+      },
+      "arabiyyah": {
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Ahmad Shehu",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 54
+      },
+      "arabiyyah": {
+        "ca1": 6,
+        "ca2": 16,
+        "exam": 45
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Ahmad Zayyan",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 47
+      },
+      "arabiyyah": {
+        "ca1": 10,
+        "ca2": 5,
+        "exam": 49
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Hafeez Badamasi",
+    "conventionalClass": "JSS 1",
+    "scores": {
+      "quran": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 48
+      },
+      "arabiyyah": {
+        "ca1": 15,
+        "ca2": 12.5,
+        "exam": 27
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Haidar Mukhtar",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 17.5,
+        "ca2": 15,
+        "exam": 47
+      },
+      "arabiyyah": {
+        "ca1": 14,
+        "ca2": 16,
+        "exam": 36
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Ibrahim Umar",
+    "conventionalClass": "Basic 4G",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 56
+      },
+      "arabiyyah": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 54
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 58
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Mahmud Abdullahi",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 49
+      },
+      "arabiyyah": {
+        "ca1": 7,
+        "ca2": 18,
+        "exam": 30
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 52
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Muhammad Bashir",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 54
+      },
+      "arabiyyah": {
+        "ca1": 8,
+        "ca2": 20,
+        "exam": 38
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 57
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Musa Umar",
+    "conventionalClass": "Basic 5D",
+    "scores": {
+      "quran": {
+        "ca1": 16.5,
+        "ca2": 16,
+        "exam": 50
+      },
+      "arabiyyah": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 58
+      },
+      "tahdhib": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Mufaddal Alkasim",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 11,
+        "ca2": 15,
+        "exam": 41
+      },
+      "arabiyyah": {
+        "ca2": 15,
+        "exam": 48
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 53
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Yunus Usman",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 17.5,
+        "ca2": 18,
+        "exam": 50
+      },
+      "arabiyyah": {
+        "ca1": 15,
+        "ca2": 13.5,
+        "exam": 42
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 56
+      }
+    }
+  },
+  {
+    "halqahName": "Halqah Al-Imam Al-Bazzi An Ibn Kathir",
+    "fullName": "Usman Umar",
+    "conventionalClass": "Basic 5G",
+    "scores": {
+      "quran": {
+        "ca1": 14,
+        "ca2": 18.5,
+        "exam": 47
+      },
+      "arabiyyah": {
+        "ca1": 12,
+        "ca2": 16.5,
+        "exam": 25.5
+      },
+      "tahdhib": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 46
+      }
+    }
+  }
+]

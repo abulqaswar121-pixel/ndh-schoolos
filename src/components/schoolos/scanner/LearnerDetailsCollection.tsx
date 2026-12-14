@@ -1,3 +1,4 @@
+import { isStaffAssignedToClass } from "@/services/classTeacherAssignments";
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { Printer, ScanLine, Save, Download, Pencil as EditLearnersIcon } from "lucide-react";
@@ -23,7 +24,7 @@ export function LearnerDetailsCollection() {
   const [busy, setBusy] = useState(false);
   if (!["admin", "class_teacher", "muallim", "secretary"].includes(portal.role)) return null;
   const halqahTeacher = hasHalqahAssignment(db, portal);
-  const collectionClasses = halqahTeacher ? db.classes.filter(c => db.settings.programmes.some(p => p.id === c.programmeId && isHalqahProgramme(p)) && db.staff.some(s => s.id === portal.staffId && (s.assignedClassIds.includes(c.id) || c.formTeacherId === s.id))) : db.classes;
+  const collectionClasses = halqahTeacher ? db.classes.filter(c => db.settings.programmes.some(p => p.id === c.programmeId && isHalqahProgramme(p)) && db.staff.some(s => s.id === portal.staffId && isStaffAssignedToClass(c, s))) : db.classes;
   const cls = db.classes.find(c => c.id === classId);
   const targets = placementProgrammes(db);
   const roster = cls ? db.students.filter(s => s.programmeClasses[cls.programmeId] === cls.id && s.status === "Active") : [];

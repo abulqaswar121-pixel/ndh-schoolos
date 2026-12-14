@@ -1,0 +1,34 @@
+{
+  "schoolLabel": "Markazus-Salaf",
+  "session": "2026/2027",
+  "term": "First Term",
+  "genderOfSuppliedRoster": "Male",
+  "requestedHalqahCount": 6,
+  "suppliedHalqahCount": 4,
+  "missingHalqahCount": 2,
+  "learnerCount": 86,
+  "halqahCounts": {
+    "Halqah Al-Imam Qunbul An Ibn Kathir": 24,
+    "Halqah Al-Imam As-Susi An Abi Amr": 22,
+    "Halqah Al-Imam Hisham An Ibn Amir": 25,
+    "Halqah Al-Imam Al-Bazzi An Ibn Kathir": 15
+  },
+  "subjectIds": {
+    "quran": "sub-mks-1",
+    "arabiyyah": "sub-mks-2",
+    "tahdhib": "sub-mks-3"
+  },
+  "maxima": {
+    "ca1": 20,
+    "ca2": 20,
+    "exam": 60,
+    "total": 100
+  },
+  "blankMarkRepresentation": "Omitted optional property; entirely blank subjects are empty objects.",
+  "blankMarkCount": 62,
+  "jsonSha256": "7e07a49470e62c721c252ab0ee73184fa2ef7a88314b375b224bd4b69a651d9a",
+  "liveImportPerformed": false,
+  "olderLearnersModified": false,
+  "identityCaveat": "No IDs inferred. Preserve Aliyu Shehu (1)/(2); match both Ahmad Shehu rows by Halqah and conventional class using verified student IDs.",
+  "missingInput": "Two additional Halqah names and same-row roster/marks were not supplied."
+}
