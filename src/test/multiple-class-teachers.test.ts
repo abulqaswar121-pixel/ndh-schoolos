@@ -98,9 +98,24 @@ describe("multiple class and Halqah teachers", () => {
     expect(getClassTeacherIds(group)).toEqual(["one"]);
     expect(withClassTeachers(group, ["two", "one", "two"]).teacherIds).toEqual(["two", "one"]);
     expect(withClassTeachers(group, ["two"]).formTeacherId).toBe("two");
-    expect(getClassTeacherIds({ teacherIds: [], formTeacherId: "stale" })).toEqual([]);
+    expect(getClassTeacherIds({ teacherIds: [], formTeacherId: "legacy" })).toEqual(["legacy"]);
+    expect(getClassTeacherIds({ teacherIds: ["one"], formTeacherId: "two" })).toEqual([
+      "one",
+      "two",
+    ]);
     expect(withClassTeachers(group, []).formTeacherId).toBeUndefined();
     expect(getClassTeacherIds({})).toEqual([]);
+  });
+  it("grants access through the legacy primary OR the teacher array, then clears the alias on removal", () => {
+    const db = fixture();
+    db.classes[0]!.teacherIds = ["two"];
+    db.classes[0]!.formTeacherId = "one";
+    for (const id of ["one", "two"]) {
+      expect(getAuthorizedSnapshot(db, portal(id)).students.map((s) => s.id)).toEqual(["learner"]);
+      expect(canMarkAttendanceForClass(db, portal(id), "h1")).toBe(true);
+    }
+    db.classes[0] = withClassTeachers(db.classes[0]!, ["two"]);
+    expect(getAuthorizedSnapshot(db, portal("one")).students).toEqual([]);
   });
   it.each(["one", "two"])(
     "gives %s the assigned Halqah, attendance, scores and permitted learner placements",

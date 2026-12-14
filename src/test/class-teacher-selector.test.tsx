@@ -34,7 +34,7 @@ describe("ClassTeacherSelector", () => {
     expect(screen.getByRole("group", { name: "Halqah Teachers" })).toBeInTheDocument();
     fireEvent.click(screen.getByRole("checkbox", { name: "Second Teacher" }));
     expect(screen.getByTestId("selected")).toHaveTextContent("one,two");
-    fireEvent.click(screen.getByRole("checkbox", { name: "First Teacher" }));
+    fireEvent.click(screen.getByRole("button", { name: "Remove First Teacher" }));
     expect(screen.getByTestId("selected")).toHaveTextContent("two");
     fireEvent.click(screen.getByRole("checkbox", { name: "Second Teacher" }));
     expect(screen.getByTestId("selected")).toBeEmptyDOMElement();

@@ -265,8 +265,8 @@ export function ClassesModule() {
                 : `Add ${settings.labels.classSingular}`}
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-600">
-              Set the name, room, {settings.labels.teacherSingular.toLowerCase()} and next promotion
-              level.
+              Set the name, room, assigned {settings.labels.teacherPlural.toLowerCase()} and next
+              promotion level. A teacher can belong to more than one group.
             </DialogDescription>
           </DialogHeader>
           {editingGroup && (

@@ -85,11 +85,7 @@ export type WorkspaceThemePresetId =
   | "slate_executive"
   | "custom";
 
-export type WorkspaceFontId =
-  | "modern_sans"
-  | "geometric"
-  | "classic_serif"
-  | "system_clean";
+export type WorkspaceFontId = "modern_sans" | "geometric" | "classic_serif" | "system_clean";
 
 export type CrestShapeId = "rounded" | "circle" | "shield";
 
@@ -111,10 +107,7 @@ export type ReportTemplateId =
   | "royal_certificate"
   | "halqah_excel";
 
-export type ReportRankingMode =
-  | "positions_and_grade"
-  | "class_position_only"
-  | "grade_only";
+export type ReportRankingMode = "positions_and_grade" | "class_position_only" | "grade_only";
 
 export type ReportFontFamily = "sans" | "serif" | "mono_tabular";
 export type ReportFontScale = "compact" | "standard" | "large";
@@ -278,7 +271,8 @@ export interface Student {
   arabicName?: string | undefined;
   gender: "Male" | "Female";
   dateOfBirth: string;
-  bloodGroup: "O+" | "O-" | "A+" | "A-" | "B+" | "B-" | "AB+" | "AB-";
+  /** Empty means not supplied; imports must not invent a blood group. */
+  bloodGroup: "" | "O+" | "O-" | "A+" | "A-" | "B+" | "B-" | "AB+" | "AB-";
   healthNotes: string;
   photoUrl?: string | undefined;
   homeAddress: string;
@@ -366,13 +360,7 @@ export interface AuditLogEntry {
 }
 
 export type MurajaahStatus =
-  | "Fluent"
-  | "Strong"
-  | "Needs Work"
-  | "Excellent"
-  | "Good"
-  | "Needs Revision"
-  | "Pending";
+  "Fluent" | "Strong" | "Needs Work" | "Excellent" | "Good" | "Needs Revision" | "Pending";
 
 export interface QuranSessionLog {
   id: string;
@@ -456,12 +444,7 @@ export interface FeeScheduleItem {
   mandatory: boolean;
 }
 
-export type PaymentMethod =
-  | "Paystack"
-  | "Flutterwave"
-  | "Bank Transfer"
-  | "POS"
-  | "Cash";
+export type PaymentMethod = "Paystack" | "Flutterwave" | "Bank Transfer" | "POS" | "Cash";
 
 export interface FeePayment {
   id: string;
@@ -505,7 +488,15 @@ export type StaffJobTitle =
 
 export type StaffCategory = "teaching" | "non_teaching";
 
-export const NON_TEACHING_DUTIES = ["Nanny", "Security", "Cleaner", "Driver", "Cook", "Gardener", "Other"] as const;
+export const NON_TEACHING_DUTIES = [
+  "Nanny",
+  "Security",
+  "Cleaner",
+  "Driver",
+  "Cook",
+  "Gardener",
+  "Other",
+] as const;
 
 export const isNonTeaching = (member: { staffCategory?: StaffCategory | undefined }) =>
   member.staffCategory === "non_teaching";

@@ -1,0 +1,7406 @@
+{
+  "format": "ndh-markaz-roster-replacement-v1",
+  "session": "2026/2027",
+  "term": "First Term",
+  "replacementPolicy": {
+    "mode": "replace-target-halqah-rosters",
+    "mergeOldLearners": false,
+    "matchOldLearnersByName": false,
+    "preserveUntargetedHalaqat": true,
+    "preserveArabicFusul": true,
+    "requireReviewedClassIdMap": true
+  },
+  "programmes": [
+    {
+      "id": "prog-main",
+      "name": "Halqah Programme",
+      "groupLabel": "Halqah"
+    },
+    {
+      "id": "prog-1793617344714",
+      "name": "Conventional Programme",
+      "groupLabel": "Class"
+    },
+    {
+      "id": "prog-arabic",
+      "name": "Arabic Fusul",
+      "groupLabel": "Fasl",
+      "includeInReports": false
+    }
+  ],
+  "halqahNames": [
+    "Halqah Al-Imam Al-Bazzi 'an Ibn Kathir (Males)",
+    "Halqah Al-Imam Hisham 'an Ibn 'Amir (Males)",
+    "Halqah Al-Imam As-Susi 'an Abi 'Amr (Males)",
+    "Halqah Al-Imam Qunbul 'an Ibn Kathir (Males)"
+  ],
+  "femaleHalqahNames": [],
+  "missingInput": [
+    "Female Halqah titles/rosters were not supplied; leave existing female groups intact. Arabic Fusul data will be supplied later."
+  ],
+  "halaqat": [
+    {
+      "id": "mks-2026-males-al-bazzi",
+      "name": "Halqah Al-Imam Al-Bazzi 'an Ibn Kathir (Males)",
+      "programmeId": "prog-main",
+      "levelOrder": 1,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-2026-males-hisham",
+      "name": "Halqah Al-Imam Hisham 'an Ibn 'Amir (Males)",
+      "programmeId": "prog-main",
+      "levelOrder": 2,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-2026-males-as-susi",
+      "name": "Halqah Al-Imam As-Susi 'an Abi 'Amr (Males)",
+      "programmeId": "prog-main",
+      "levelOrder": 3,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-2026-males-qunbul",
+      "name": "Halqah Al-Imam Qunbul 'an Ibn Kathir (Males)",
+      "programmeId": "prog-main",
+      "levelOrder": 4,
+      "teacherIds": []
+    }
+  ],
+  "conventionalClasses": [
+    {
+      "id": "mks-conv-basic-4d",
+      "name": "Basic 4D",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 1,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-4g",
+      "name": "Basic 4G",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 2,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-jss-2",
+      "name": "JSS 2",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 3,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-5g",
+      "name": "Basic 5G",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 4,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-jss-1",
+      "name": "JSS 1",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 5,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-5d",
+      "name": "Basic 5D",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 6,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-3g",
+      "name": "Basic 3G",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 7,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-5",
+      "name": "Basic 5",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 8,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-3d",
+      "name": "Basic 3D",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 9,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-2d",
+      "name": "Basic 2D",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 10,
+      "teacherIds": []
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-mks-1",
+      "name": "Al-Qur'an",
+      "code": "QUR",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "sub-mks-2",
+      "name": "Al-Arabiyyah",
+      "code": "ARB",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "sub-mks-3",
+      "name": "At-Tahdhib",
+      "code": "THD",
+      "programmeId": "prog-main"
+    }
+  ],
+  "gradingComponents": [
+    {
+      "id": "ca1",
+      "label": "CA 1",
+      "maxScore": 20
+    },
+    {
+      "id": "ca2",
+      "label": "CA 2",
+      "maxScore": 20
+    },
+    {
+      "id": "exam",
+      "label": "Exam",
+      "maxScore": 60
+    }
+  ],
+  "teacherAssignments": [
+    {
+      "classId": "mks-2026-males-hisham",
+      "staffName": "Muhammad Anwar Umar"
+    }
+  ],
+  "students": [
+    {
+      "id": "mks-fresh-2026-al-bazzi-01",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/001",
+      "fullName": "Abdurrazaq Isma'il",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-02",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/002",
+      "fullName": "Abdurrahman Abdulhadi",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-03",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/003",
+      "fullName": "Abdullahi Nasir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-jss-2"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-04",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/004",
+      "fullName": "Abdulmalik Hassan",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-05",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/005",
+      "fullName": "Ahmad Shehu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-06",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/006",
+      "fullName": "Ahmad Zayyan",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-07",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/007",
+      "fullName": "Hafeez Badamasi",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-08",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/008",
+      "fullName": "Haidar Mukhtar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-09",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/009",
+      "fullName": "Ibrahim Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-10",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/010",
+      "fullName": "Mahmud Abdullahi",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-11",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/011",
+      "fullName": "Muhammad Bashir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-12",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/012",
+      "fullName": "Musa Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-13",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/013",
+      "fullName": "Mufaddal Alkasim",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-14",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/014",
+      "fullName": "Yunus Usman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-15",
+      "admissionId": "MKS-IMPORT/2026/AL-BAZZI/015",
+      "fullName": "Usman Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-al-bazzi",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-01",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/001",
+      "fullName": "Ammar Nura",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-02",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/002",
+      "fullName": "Aminu (row 2)",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-03",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/003",
+      "fullName": "Abdullahi Abdullahi Ishaq",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-04",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/004",
+      "fullName": "Basheer Tijjani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-2d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-05",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/005",
+      "fullName": "Ja'afar Aminu Abdullahi",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-06",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/006",
+      "fullName": "Khaleed Kabeer",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-07",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/007",
+      "fullName": "Khuzeifa Hassan",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-2d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-08",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/008",
+      "fullName": "Umar Shaikhu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-09",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/009",
+      "fullName": "Usman Shaikhu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-10",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/010",
+      "fullName": "Muhammad Al'amin",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-11",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/011",
+      "fullName": "Habeebullah Suleiman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-12",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/012",
+      "fullName": "Yusha'u Usman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-jss-2"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-13",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/013",
+      "fullName": "Najeeb Ismaeel",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-14",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/014",
+      "fullName": "Mas'ud Ahmad",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-15",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/015",
+      "fullName": "Ahmad Lawal",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-16",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/016",
+      "fullName": "Ahmad Ibrahim Muhammad",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-jss-2"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-17",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/017",
+      "fullName": "Aliyu Ibrahim",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-18",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/018",
+      "fullName": "Abubakar Sadiq Shafi'u",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-19",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/019",
+      "fullName": "Abdurrahman Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-20",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/020",
+      "fullName": "Ja'afar Aminu Isah",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-21",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/021",
+      "fullName": "Abubakar Muh'd Abubakar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-22",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/022",
+      "fullName": "Lawal Mukhtar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-23",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/023",
+      "fullName": "Nasir Mukhtar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-2d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-24",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/024",
+      "fullName": "Sanusi Ibrahim",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-2d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-hisham-25",
+      "admissionId": "MKS-IMPORT/2026/HISHAM/025",
+      "fullName": "Rabi'u Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-hisham",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-01",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/001",
+      "fullName": "Aliyu Shehu (1)",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-02",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/002",
+      "fullName": "Hamzah Abubakar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-03",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/003",
+      "fullName": "Umar Junaidu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-04",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/004",
+      "fullName": "Mustafa Usman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-05",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/005",
+      "fullName": "Yusha'u Aminu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-06",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/006",
+      "fullName": "Abdul-razzaq Jameel",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-07",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/007",
+      "fullName": "Abdul-rahman Yusuf",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-08",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/008",
+      "fullName": "Yusuf Ridwan",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-09",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/009",
+      "fullName": "Ukasha Ahmad",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-10",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/010",
+      "fullName": "Zaharaddeen Abubakar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-11",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/011",
+      "fullName": "Mudassir Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-12",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/012",
+      "fullName": "Bilal Aliyu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-13",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/013",
+      "fullName": "Hussaini Malami",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-14",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/014",
+      "fullName": "Yunus Nurah",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-15",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/015",
+      "fullName": "Abdul-Fattah Abubakar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-16",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/016",
+      "fullName": "Abdul-Wahhab Nurah",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-17",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/017",
+      "fullName": "Bilal Abbas",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-18",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/018",
+      "fullName": "Khalid Abbas",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-19",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/019",
+      "fullName": "Abdul-rahman Siraj",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-20",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/020",
+      "fullName": "Aliyu Shehu (2)",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-21",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/021",
+      "fullName": "Albani Aminu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-22",
+      "admissionId": "MKS-IMPORT/2026/AS-SUSI/022",
+      "fullName": "Akib Aliyu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-as-susi"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-01",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/001",
+      "fullName": "Ibrahim Hussaini",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-02",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/002",
+      "fullName": "Najib Mudassir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-03",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/003",
+      "fullName": "Mus'ab Muhammad Rabi'u",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-04",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/004",
+      "fullName": "Yusuf Salis",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-05",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/005",
+      "fullName": "Alhassan Malam Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-06",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/006",
+      "fullName": "Fauzan Muhammad",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-07",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/007",
+      "fullName": "Jabir Musa",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-08",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/008",
+      "fullName": "Abdul Rahim Muhammad Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-09",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/009",
+      "fullName": "Abdulwattab Lawal",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-10",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/010",
+      "fullName": "Jabir Muhammad Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-11",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/011",
+      "fullName": "Imran Mukhtar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-12",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/012",
+      "fullName": "Ahmad Shehu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-13",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/013",
+      "fullName": "Isma'il (row 13)",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-14",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/014",
+      "fullName": "Aminu Muhammad",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-15",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/015",
+      "fullName": "Mustapha Abdullah",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-16",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/016",
+      "fullName": "Abdul Rahman Nasir Aikau",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-17",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/017",
+      "fullName": "Hassan Malam Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-18",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/018",
+      "fullName": "Sabir Malam Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-19",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/019",
+      "fullName": "Sharifuddeen Abdul-Aziz",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-20",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/020",
+      "fullName": "Abubakar Sadiq Shehu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-21",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/021",
+      "fullName": "Imran Abdullah",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-22",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/022",
+      "fullName": "Muhammad Bello",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-23",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/023",
+      "fullName": "Nasir Nuh",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-basic-3g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-24",
+      "admissionId": "MKS-IMPORT/2026/QUNBUL/024",
+      "fullName": "Aman Isma'il",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qunbul",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    }
+  ],
+  "scores": [
+    {
+      "id": "mks-fresh-2026-al-bazzi-01-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-01",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-01-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-01",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-01-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-01",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-02-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-02",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-02-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-02",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11,
+        "ca2": 16.5,
+        "exam": 28.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-02-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-02",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-03-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-03",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 16.5,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-03-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-03",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18.5,
+        "exam": 58.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-03-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-03",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-04-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-04",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-04-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-04",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-04-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-04",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-05-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-05",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-05-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-05",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 6,
+        "ca2": 16,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-05-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-05",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-06-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-06",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-06-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-06",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 5,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-06-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-06",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-07-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-07",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-07-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-07",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 12.5,
+        "exam": 27
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-07-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-07",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-08-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-08",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17.5,
+        "ca2": 15,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-08-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-08",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 16,
+        "exam": 36
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-08-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-08",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-09-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-09",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-09-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-09",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-09-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-09",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-10-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-10",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-10-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-10",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 7,
+        "ca2": 18,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-10-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-10",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-11-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-11",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-11-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-11",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 20,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-11-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-11",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-12-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-12",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 16,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-12-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-12",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-12-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-12",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-13-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-13",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11,
+        "ca2": 15,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-13-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-13",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca2": 15,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-13-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-13",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-14-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-14",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17.5,
+        "ca2": 18,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-14-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-14",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 13.5,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-14-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-14",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-15-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-15",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 18.5,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-15-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-15",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 16.5,
+        "exam": 25.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-al-bazzi-15-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-al-bazzi-15",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-al-bazzi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-01-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-01",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 14.5,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-01-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-01",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-01-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-01",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-02-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-02",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 12,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-02-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-02",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 17,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-02-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-02",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 19,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-03-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-03",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-03-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-03",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-03-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-03",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-04-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-04",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 11.5,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-04-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-04",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-04-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-04",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-05-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-05",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 15.5,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-05-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-05",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-hisham-05-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-05",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-06-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-06",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-06-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-06",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-06-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-06",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-07-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-07",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-07-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-07",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-07-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-07",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-08-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-08",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14.5,
+        "ca2": 13.5,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-08-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-08",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 0,
+        "ca2": 17,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-08-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-08",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 5,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-09-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-09",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-09-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-09",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 0,
+        "ca2": 18,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-09-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-09",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-10-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-10",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-10-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-10",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 4,
+        "ca2": 16,
+        "exam": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-10-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-10",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-11-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-11",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17.5,
+        "ca2": 19,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-11-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-11",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 18,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-11-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-11",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-12-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-12",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 17,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-12-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-12",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 2,
+        "ca2": 14,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-12-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-12",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-13-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-13",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 17,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-13-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-13",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-13-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-13",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-14-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-14",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-14-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-14",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 6,
+        "ca2": 20,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-14-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-14",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-15-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-15",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15.5,
+        "ca2": 15.5,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-15-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-15",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 5,
+        "ca2": 10
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-15-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-15",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-16-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-16",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-16-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-16",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 5,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-16-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-16",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 9,
+        "exam": 39
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-17-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-17",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-17-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-17",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-17-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-17",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-18-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-18",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-18-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-18",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-18-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-18",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 13,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-19-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-19",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 16.5,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-19-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-19",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-19-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-19",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-20-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-20",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 16,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-20-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-20",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-20-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-20",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 12,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-21-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-21",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 2,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-21-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-21",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 5,
+        "ca2": 10
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-21-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-21",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 11,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-22-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-22",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15.5,
+        "ca2": 16,
+        "exam": 39
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-22-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-22",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-22-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-22",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 9,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-23-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-23",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15.5,
+        "ca2": 16,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-23-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-23",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 10
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-23-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-23",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 13,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-24-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-24",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 13,
+        "ca2": 15,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-24-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-24",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 5,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-24-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-24",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-25-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-hisham-25",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-25-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-hisham-25",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-hisham-25-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-hisham-25",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-hisham",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-01-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-01",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 15,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-01-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-01",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-01-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-01",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-02-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-02",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15.5,
+        "ca2": 10.5,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-02-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-02",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 1
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-02-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-02",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-03-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-03",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 13,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-03-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-03",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-03-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-03",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-04-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-04",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17.5,
+        "ca2": 15,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-04-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-04",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 4,
+        "ca2": 15,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-04-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-04",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-05-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-05",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14.5,
+        "ca2": 15,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-05-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-05",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-05-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-05",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-06-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-06",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 13.5,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-06-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-06",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-06-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-06",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-07-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-07",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14.5,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-07-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-07",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-07-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-07",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-08-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-08",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 6,
+        "ca2": 10,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-08-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-08",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-08-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-08",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 5,
+        "ca2": 13,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-09-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-09",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 9.5,
+        "ca2": 14,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-09-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-09",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-09-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-09",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-10-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-10",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 13.5,
+        "ca2": 14.5,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-10-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-10",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-10-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-10",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-11-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-11",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 17,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-11-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-11",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 6,
+        "ca2": 15,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-11-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-11",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 11,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-12-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-12",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-12-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-12",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-12-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-12",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-13-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-13",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12.5,
+        "ca2": 15,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-13-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-13",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 12,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-13-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-13",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-14-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-14",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 9,
+        "ca2": 10,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-14-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-14",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-14-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-14",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-15-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-15",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 13,
+        "ca2": 5,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-15-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-15",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-15-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-15",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 19,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-16-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-16",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 10.5,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-16-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-16",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-16-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-16",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 13,
+        "ca2": 16,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-17-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-17",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-17-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-17",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 15,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-17-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-17",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-18-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-18",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 16,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-18-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-18",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 10,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-18-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-18",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-19-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-19",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 15,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-19-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-19",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-19-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-19",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-20-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-20",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11,
+        "ca2": 15.5,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-20-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-20",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 8,
+        "exam": 31
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-20-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-20",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-21-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-21",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11.5,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-21-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-21",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-21-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-21",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11,
+        "ca2": 13,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-22-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-as-susi-22",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 12
+      }
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-22-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-as-susi-22",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {}
+    },
+    {
+      "id": "mks-fresh-2026-as-susi-22-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-as-susi-22",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-as-susi",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 16
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-01-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-01",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-01-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-01",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-01-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-01",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-02-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-02",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 5,
+        "ca2": 9,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-02-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-02",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 6,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-02-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-02",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 37
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-03-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-03",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-03-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-03",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-03-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-03",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-04-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-04",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 6,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-04-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-04",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 22
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-04-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-04",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-05-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-05",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 13,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-05-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-05",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 17,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-05-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-05",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-06-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-06",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-06-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-06",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-06-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-06",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-07-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-07",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 4,
+        "exam": 39
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-07-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-07",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 12,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-07-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-07",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-08-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-08",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 7,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-08-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-08",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-08-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-08",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-09-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-09",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 13,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-09-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-09",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-09-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-09",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-10-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-10",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 8,
+        "exam": 31
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-10-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-10",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 20,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-10-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-10",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 18,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-11-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-11",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 12,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-11-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-11",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 16.5,
+        "exam": 37.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-11-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-11",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-12-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-12",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 14,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-12-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-12",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 6,
+        "ca2": 16,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-12-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-12",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-13-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-13",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-13-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-13",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 10,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-13-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-13",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-14-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-14",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 10,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-14-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-14",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-14-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-14",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-15-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-15",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 12,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-15-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-15",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-15-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-15",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-16-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-16",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 8,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-16-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-16",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 15,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-16-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-16",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 17,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-17-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-17",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-17-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-17",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 12,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-17-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-17",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-18-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-18",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 6,
+        "ca2": 12,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-18-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-18",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-18-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-18",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 14,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-19-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-19",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 9,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-19-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-19",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-19-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-19",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 13,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-20-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-20",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 14,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-20-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-20",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 8,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-20-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-20",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-21-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-21",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 12,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-21-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-21",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 16,
+        "exam": 60
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-21-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-21",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 19
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-22-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-22",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 13,
+        "ca2": 16,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-22-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-22",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 5,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-22-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-22",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 10,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-23-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-23",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 14,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-23-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-23",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 5,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-23-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-23",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 10,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-24-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qunbul-24",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 7,
+        "ca2": 5,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-24-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qunbul-24",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qunbul-24-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qunbul-24",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qunbul",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 57
+      }
+    }
+  ],
+  "sourceRows": [
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 1,
+      "studentId": "mks-fresh-2026-al-bazzi-01",
+      "fullName": "Abdurrazaq Isma'il",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 18,
+          "exam": 55
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 60
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 57
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 2,
+      "studentId": "mks-fresh-2026-al-bazzi-02",
+      "fullName": "Abdurrahman Abdulhadi",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 11,
+          "ca2": 16.5,
+          "exam": 28.5
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 3,
+      "studentId": "mks-fresh-2026-al-bazzi-03",
+      "fullName": "Abdullahi Nasir",
+      "conventionalClass": "JSS 2",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 16.5,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 18,
+          "ca2": 18.5,
+          "exam": 58.5
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 4,
+      "studentId": "mks-fresh-2026-al-bazzi-04",
+      "fullName": "Abdulmalik Hassan",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 16,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 5,
+      "studentId": "mks-fresh-2026-al-bazzi-05",
+      "fullName": "Ahmad Shehu",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 54
+        },
+        "sub-mks-2": {
+          "ca1": 6,
+          "ca2": 16,
+          "exam": 45
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 6,
+      "studentId": "mks-fresh-2026-al-bazzi-06",
+      "fullName": "Ahmad Zayyan",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 16,
+          "exam": 47
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 5,
+          "exam": 49
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 7,
+      "studentId": "mks-fresh-2026-al-bazzi-07",
+      "fullName": "Hafeez Badamasi",
+      "conventionalClass": "JSS 1",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 48
+        },
+        "sub-mks-2": {
+          "ca1": 15,
+          "ca2": 12.5,
+          "exam": 27
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 8,
+      "studentId": "mks-fresh-2026-al-bazzi-08",
+      "fullName": "Haidar Mukhtar",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 17.5,
+          "ca2": 15,
+          "exam": 47
+        },
+        "sub-mks-2": {
+          "ca1": 14,
+          "ca2": 16,
+          "exam": 36
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 9,
+      "studentId": "mks-fresh-2026-al-bazzi-09",
+      "fullName": "Ibrahim Umar",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 19,
+          "exam": 56
+        },
+        "sub-mks-2": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 10,
+      "studentId": "mks-fresh-2026-al-bazzi-10",
+      "fullName": "Mahmud Abdullahi",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 18,
+          "exam": 49
+        },
+        "sub-mks-2": {
+          "ca1": 7,
+          "ca2": 18,
+          "exam": 30
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 52
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 11,
+      "studentId": "mks-fresh-2026-al-bazzi-11",
+      "fullName": "Muhammad Bashir",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 16,
+          "exam": 54
+        },
+        "sub-mks-2": {
+          "ca1": 8,
+          "ca2": 20,
+          "exam": 38
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 57
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 12,
+      "studentId": "mks-fresh-2026-al-bazzi-12",
+      "fullName": "Musa Umar",
+      "conventionalClass": "Basic 5D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 16,
+          "exam": 50
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 58
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 59
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 13,
+      "studentId": "mks-fresh-2026-al-bazzi-13",
+      "fullName": "Mufaddal Alkasim",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 11,
+          "ca2": 15,
+          "exam": 41
+        },
+        "sub-mks-2": {
+          "ca2": 15,
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 14,
+      "studentId": "mks-fresh-2026-al-bazzi-14",
+      "fullName": "Yunus Usman",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 17.5,
+          "ca2": 18,
+          "exam": 50
+        },
+        "sub-mks-2": {
+          "ca1": 15,
+          "ca2": 13.5,
+          "exam": 42
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-al-bazzi",
+      "rowNumber": 15,
+      "studentId": "mks-fresh-2026-al-bazzi-15",
+      "fullName": "Usman Umar",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14,
+          "ca2": 18.5,
+          "exam": 47
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 16.5,
+          "exam": 25.5
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 46
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 1,
+      "studentId": "mks-fresh-2026-hisham-01",
+      "fullName": "Ammar Nura",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 20,
+          "ca2": 14.5,
+          "exam": 45
+        },
+        "sub-mks-2": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 40
+        },
+        "sub-mks-3": {
+          "ca1": 19,
+          "ca2": 20,
+          "exam": 59
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 2,
+      "studentId": "mks-fresh-2026-hisham-02",
+      "fullName": "Aminu (row 2)",
+      "conventionalClass": "Basic 5",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15,
+          "ca2": 12,
+          "exam": 41
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 17,
+          "exam": 56
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 19,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 3,
+      "studentId": "mks-fresh-2026-hisham-03",
+      "fullName": "Abdullahi Abdullahi Ishaq",
+      "conventionalClass": "Basic 3D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 53
+        },
+        "sub-mks-2": {
+          "ca1": 17,
+          "ca2": 20,
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 20,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 4,
+      "studentId": "mks-fresh-2026-hisham-04",
+      "fullName": "Basheer Tijjani",
+      "conventionalClass": "Basic 2D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 17,
+          "ca2": 11.5,
+          "exam": 54
+        },
+        "sub-mks-2": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 42
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 51
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 5,
+      "studentId": "mks-fresh-2026-hisham-05",
+      "fullName": "Ja'afar Aminu Abdullahi",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 15.5,
+          "exam": 57
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 6,
+      "studentId": "mks-fresh-2026-hisham-06",
+      "fullName": "Khaleed Kabeer",
+      "conventionalClass": "JSS 1",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 19,
+          "exam": 53
+        },
+        "sub-mks-2": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 56
+        },
+        "sub-mks-3": {
+          "ca1": 19,
+          "ca2": 15,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 7,
+      "studentId": "mks-fresh-2026-hisham-07",
+      "fullName": "Khuzeifa Hassan",
+      "conventionalClass": "Basic 2D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15,
+          "ca2": 15,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 16,
+          "exam": 52
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 14,
+          "exam": 52
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 8,
+      "studentId": "mks-fresh-2026-hisham-08",
+      "fullName": "Umar Shaikhu",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14.5,
+          "ca2": 13.5,
+          "exam": 49
+        },
+        "sub-mks-2": {
+          "ca1": 0,
+          "ca2": 17,
+          "exam": 38
+        },
+        "sub-mks-3": {
+          "ca1": 8,
+          "ca2": 5,
+          "exam": 30
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 9,
+      "studentId": "mks-fresh-2026-hisham-09",
+      "fullName": "Usman Shaikhu",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 16,
+          "exam": 54
+        },
+        "sub-mks-2": {
+          "ca1": 0,
+          "ca2": 18,
+          "exam": 60
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 15,
+          "exam": 46
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 10,
+      "studentId": "mks-fresh-2026-hisham-10",
+      "fullName": "Muhammad Al'amin",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 16,
+          "exam": 53
+        },
+        "sub-mks-2": {
+          "ca1": 4,
+          "ca2": 16,
+          "exam": 15
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 57
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 11,
+      "studentId": "mks-fresh-2026-hisham-11",
+      "fullName": "Habeebullah Suleiman",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 17.5,
+          "ca2": 19,
+          "exam": 52
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 18,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 12,
+      "studentId": "mks-fresh-2026-hisham-12",
+      "fullName": "Yusha'u Usman",
+      "conventionalClass": "JSS 2",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 17,
+          "exam": 54
+        },
+        "sub-mks-2": {
+          "ca1": 2,
+          "ca2": 14,
+          "exam": 55
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 52
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 13,
+      "studentId": "mks-fresh-2026-hisham-13",
+      "fullName": "Najeeb Ismaeel",
+      "conventionalClass": "Basic 5D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 17,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 19,
+          "ca2": 20,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 60
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 14,
+      "studentId": "mks-fresh-2026-hisham-14",
+      "fullName": "Mas'ud Ahmad",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 15,
+          "exam": 49
+        },
+        "sub-mks-2": {
+          "ca1": 6,
+          "ca2": 20,
+          "exam": 32
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 15,
+      "studentId": "mks-fresh-2026-hisham-15",
+      "fullName": "Ahmad Lawal",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15.5,
+          "ca2": 15.5,
+          "exam": 43
+        },
+        "sub-mks-2": {
+          "ca1": 5,
+          "ca2": 10
+        },
+        "sub-mks-3": {
+          "ca1": 19,
+          "ca2": 20,
+          "exam": 57
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 16,
+      "studentId": "mks-fresh-2026-hisham-16",
+      "fullName": "Ahmad Ibrahim Muhammad",
+      "conventionalClass": "JSS 2",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 5,
+          "ca2": 15
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 9,
+          "exam": 39
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 17,
+      "studentId": "mks-fresh-2026-hisham-17",
+      "fullName": "Aliyu Ibrahim",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 49
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 15
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 60
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 18,
+      "studentId": "mks-fresh-2026-hisham-18",
+      "fullName": "Abubakar Sadiq Shafi'u",
+      "conventionalClass": "Basic 3D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 28
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 18
+        },
+        "sub-mks-3": {
+          "ca1": 17,
+          "ca2": 13,
+          "exam": 47
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 19,
+      "studentId": "mks-fresh-2026-hisham-19",
+      "fullName": "Abdurrahman Umar",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14,
+          "ca2": 16.5,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 15
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 12,
+          "exam": 50
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 20,
+      "studentId": "mks-fresh-2026-hisham-20",
+      "fullName": "Ja'afar Aminu Isah",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 20,
+          "ca2": 16,
+          "exam": 48
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 10
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 12,
+          "exam": 47
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 21,
+      "studentId": "mks-fresh-2026-hisham-21",
+      "fullName": "Abubakar Muh'd Abubakar",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 2,
+          "exam": 48
+        },
+        "sub-mks-2": {
+          "ca1": 5,
+          "ca2": 10
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 11,
+          "exam": 45
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 22,
+      "studentId": "mks-fresh-2026-hisham-22",
+      "fullName": "Lawal Mukhtar",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15.5,
+          "ca2": 16,
+          "exam": 39
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 15
+        },
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 9,
+          "exam": 49
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 23,
+      "studentId": "mks-fresh-2026-hisham-23",
+      "fullName": "Nasir Mukhtar",
+      "conventionalClass": "Basic 2D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15.5,
+          "ca2": 16,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 15,
+          "ca2": 10
+        },
+        "sub-mks-3": {
+          "ca1": 17,
+          "ca2": 13,
+          "exam": 48
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 24,
+      "studentId": "mks-fresh-2026-hisham-24",
+      "fullName": "Sanusi Ibrahim",
+      "conventionalClass": "Basic 2D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 13,
+          "ca2": 15,
+          "exam": 43
+        },
+        "sub-mks-2": {
+          "ca1": 5,
+          "ca2": 15
+        },
+        "sub-mks-3": {
+          "ca1": 19,
+          "ca2": 15,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-hisham",
+      "rowNumber": 25,
+      "studentId": "mks-fresh-2026-hisham-25",
+      "fullName": "Rabi'u Sani",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 46
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 15
+        },
+        "sub-mks-3": {}
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 1,
+      "studentId": "mks-fresh-2026-as-susi-01",
+      "fullName": "Aliyu Shehu (1)",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 15,
+          "exam": 47
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 18
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 59
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 2,
+      "studentId": "mks-fresh-2026-as-susi-02",
+      "fullName": "Hamzah Abubakar",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15.5,
+          "ca2": 10.5,
+          "exam": 47
+        },
+        "sub-mks-2": {
+          "ca1": 1
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 3,
+      "studentId": "mks-fresh-2026-as-susi-03",
+      "fullName": "Umar Junaidu",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 13,
+          "exam": 56
+        },
+        "sub-mks-2": {
+          "ca1": 18,
+          "ca2": 19,
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 4,
+      "studentId": "mks-fresh-2026-as-susi-04",
+      "fullName": "Mustafa Usman",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 17.5,
+          "ca2": 15,
+          "exam": 54
+        },
+        "sub-mks-2": {
+          "ca1": 4,
+          "ca2": 15,
+          "exam": 38
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 60
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 5,
+      "studentId": "mks-fresh-2026-as-susi-05",
+      "fullName": "Yusha'u Aminu",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14.5,
+          "ca2": 15,
+          "exam": 49
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 20,
+          "exam": 44
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 6,
+      "studentId": "mks-fresh-2026-as-susi-06",
+      "fullName": "Abdul-razzaq Jameel",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 13.5,
+          "exam": 56
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 17,
+          "exam": 50
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 60
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 7,
+      "studentId": "mks-fresh-2026-as-susi-07",
+      "fullName": "Abdul-rahman Yusuf",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 15,
+          "ca2": 14.5,
+          "exam": 56
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 8,
+      "studentId": "mks-fresh-2026-as-susi-08",
+      "fullName": "Yusuf Ridwan",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 6,
+          "ca2": 10,
+          "exam": 45
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 5,
+          "ca2": 13,
+          "exam": 48
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 9,
+      "studentId": "mks-fresh-2026-as-susi-09",
+      "fullName": "Ukasha Ahmad",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 9.5,
+          "ca2": 14,
+          "exam": 50
+        },
+        "sub-mks-2": {
+          "ca1": 16,
+          "ca2": 20,
+          "exam": 52
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 59
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 10,
+      "studentId": "mks-fresh-2026-as-susi-10",
+      "fullName": "Zaharaddeen Abubakar",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 13.5,
+          "ca2": 14.5,
+          "exam": 43
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 11,
+      "studentId": "mks-fresh-2026-as-susi-11",
+      "fullName": "Mudassir Umar",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 17,
+          "exam": 44
+        },
+        "sub-mks-2": {
+          "ca1": 6,
+          "ca2": 15,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 11,
+          "exam": 57
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 12,
+      "studentId": "mks-fresh-2026-as-susi-12",
+      "fullName": "Bilal Aliyu",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 16,
+          "exam": 49
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 12,
+          "exam": 54
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 13,
+      "studentId": "mks-fresh-2026-as-susi-13",
+      "fullName": "Hussaini Malami",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12.5,
+          "ca2": 15,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 8,
+          "ca2": 12,
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 12,
+          "ca2": 19,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 14,
+      "studentId": "mks-fresh-2026-as-susi-14",
+      "fullName": "Yunus Nurah",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 9,
+          "ca2": 10,
+          "exam": 42
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 15,
+      "studentId": "mks-fresh-2026-as-susi-15",
+      "fullName": "Abdul-Fattah Abubakar",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 13,
+          "ca2": 5,
+          "exam": 43
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 19,
+          "exam": 44
+        },
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 19,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 16,
+      "studentId": "mks-fresh-2026-as-susi-16",
+      "fullName": "Abdul-Wahhab Nurah",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 10.5,
+          "exam": 47
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 13,
+          "ca2": 16,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 17,
+      "studentId": "mks-fresh-2026-as-susi-17",
+      "fullName": "Bilal Abbas",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 40
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 15,
+          "exam": 43
+        },
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 16,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 18,
+      "studentId": "mks-fresh-2026-as-susi-18",
+      "fullName": "Khalid Abbas",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 19,
+          "ca2": 16,
+          "exam": 46
+        },
+        "sub-mks-2": {
+          "ca1": 14,
+          "ca2": 10,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 14,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 19,
+      "studentId": "mks-fresh-2026-as-susi-19",
+      "fullName": "Abdul-rahman Siraj",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 15,
+          "exam": 35
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 18,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 20,
+      "studentId": "mks-fresh-2026-as-susi-20",
+      "fullName": "Aliyu Shehu (2)",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 11,
+          "ca2": 15.5,
+          "exam": 45
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 8,
+          "exam": 31
+        },
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 21,
+      "studentId": "mks-fresh-2026-as-susi-21",
+      "fullName": "Albani Aminu",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 11.5,
+          "exam": 38
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 11,
+          "ca2": 13,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-as-susi",
+      "rowNumber": 22,
+      "studentId": "mks-fresh-2026-as-susi-22",
+      "fullName": "Akib Aliyu",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16.5,
+          "ca2": 12
+        },
+        "sub-mks-2": {},
+        "sub-mks-3": {
+          "ca1": 14,
+          "ca2": 16
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 1,
+      "studentId": "mks-fresh-2026-qunbul-01",
+      "fullName": "Ibrahim Hussaini",
+      "conventionalClass": "JSS 1",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 32
+        },
+        "sub-mks-2": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 15
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 47
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 2,
+      "studentId": "mks-fresh-2026-qunbul-02",
+      "fullName": "Najib Mudassir",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 5,
+          "ca2": 9,
+          "exam": 34
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 6,
+          "exam": 18
+        },
+        "sub-mks-3": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 37
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 3,
+      "studentId": "mks-fresh-2026-qunbul-03",
+      "fullName": "Mus'ab Muhammad Rabi'u",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12,
+          "ca2": 16,
+          "exam": 38
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 19,
+          "exam": 42
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 15,
+          "exam": 45
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 4,
+      "studentId": "mks-fresh-2026-qunbul-04",
+      "fullName": "Yusuf Salis",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14,
+          "ca2": 6,
+          "exam": 48
+        },
+        "sub-mks-2": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 22
+        },
+        "sub-mks-3": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 43
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 5,
+      "studentId": "mks-fresh-2026-qunbul-05",
+      "fullName": "Alhassan Malam Umar",
+      "conventionalClass": "Basic 5D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 13,
+          "exam": 49
+        },
+        "sub-mks-2": {
+          "ca1": 15,
+          "ca2": 17,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 14,
+          "ca2": 14,
+          "exam": 55
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 6,
+      "studentId": "mks-fresh-2026-qunbul-06",
+      "fullName": "Fauzan Muhammad",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "exam": 42
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 12,
+          "exam": 34
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 46
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 7,
+      "studentId": "mks-fresh-2026-qunbul-07",
+      "fullName": "Jabir Musa",
+      "conventionalClass": "Basic 3D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12,
+          "ca2": 4,
+          "exam": 39
+        },
+        "sub-mks-2": {
+          "ca1": 17,
+          "ca2": 12,
+          "exam": 54
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 48
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 8,
+      "studentId": "mks-fresh-2026-qunbul-08",
+      "fullName": "Abdul Rahim Muhammad Sani",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 8,
+          "ca2": 7,
+          "exam": 51
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 16,
+          "exam": 45
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 18
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 9,
+      "studentId": "mks-fresh-2026-qunbul-09",
+      "fullName": "Abdulwattab Lawal",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12,
+          "ca2": 13,
+          "exam": 42
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 42
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 54
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 10,
+      "studentId": "mks-fresh-2026-qunbul-10",
+      "fullName": "Jabir Muhammad Sani",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 14,
+          "ca2": 8,
+          "exam": 31
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 20,
+          "exam": 40
+        },
+        "sub-mks-3": {
+          "ca1": 14,
+          "ca2": 18,
+          "exam": 57
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 11,
+      "studentId": "mks-fresh-2026-qunbul-11",
+      "fullName": "Imran Mukhtar",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 12,
+          "exam": 42
+        },
+        "sub-mks-2": {
+          "ca1": 17,
+          "ca2": 16.5,
+          "exam": 37.5
+        },
+        "sub-mks-3": {
+          "ca1": 10,
+          "ca2": 20,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 12,
+      "studentId": "mks-fresh-2026-qunbul-12",
+      "fullName": "Ahmad Shehu",
+      "conventionalClass": "Basic 5D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16,
+          "ca2": 14,
+          "exam": 53
+        },
+        "sub-mks-2": {
+          "ca1": 6,
+          "ca2": 16,
+          "exam": 45
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 51
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 13,
+      "studentId": "mks-fresh-2026-qunbul-13",
+      "fullName": "Isma'il (row 13)",
+      "conventionalClass": "Basic 3D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12,
+          "ca2": 10
+        },
+        "sub-mks-2": {
+          "ca1": 8,
+          "ca2": 10,
+          "exam": 32
+        },
+        "sub-mks-3": {
+          "ca1": 17,
+          "ca2": 17,
+          "exam": 59
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 14,
+      "studentId": "mks-fresh-2026-qunbul-14",
+      "fullName": "Aminu Muhammad",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 18,
+          "ca2": 10,
+          "exam": 47
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 20,
+          "exam": 55
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 51
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 15,
+      "studentId": "mks-fresh-2026-qunbul-15",
+      "fullName": "Mustapha Abdullah",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 10,
+          "ca2": 12,
+          "exam": 42
+        },
+        "sub-mks-2": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 32
+        },
+        "sub-mks-3": {
+          "ca1": 15,
+          "ca2": 18
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 16,
+      "studentId": "mks-fresh-2026-qunbul-16",
+      "fullName": "Abdul Rahman Nasir Aikau",
+      "conventionalClass": "Basic 5G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12,
+          "ca2": 8,
+          "exam": 46
+        },
+        "sub-mks-2": {
+          "ca1": 17,
+          "ca2": 15,
+          "exam": 45
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 17,
+          "exam": 50
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 17,
+      "studentId": "mks-fresh-2026-qunbul-17",
+      "fullName": "Hassan Malam Umar",
+      "conventionalClass": "Basic 5D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 16
+        },
+        "sub-mks-2": {
+          "ca1": 8,
+          "ca2": 12,
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 16,
+          "ca2": 16,
+          "exam": 58
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 18,
+      "studentId": "mks-fresh-2026-qunbul-18",
+      "fullName": "Sabir Malam Umar",
+      "conventionalClass": "Basic 5D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 6,
+          "ca2": 12,
+          "exam": 43
+        },
+        "sub-mks-2": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 60
+        },
+        "sub-mks-3": {
+          "ca1": 10,
+          "ca2": 14,
+          "exam": 53
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 19,
+      "studentId": "mks-fresh-2026-qunbul-19",
+      "fullName": "Sharifuddeen Abdul-Aziz",
+      "conventionalClass": "Basic 4G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 8,
+          "ca2": 9,
+          "exam": 40
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 34
+        },
+        "sub-mks-3": {
+          "ca1": 14,
+          "ca2": 13,
+          "exam": 48
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 20,
+      "studentId": "mks-fresh-2026-qunbul-20",
+      "fullName": "Abubakar Sadiq Shehu",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 8,
+          "ca2": 14,
+          "exam": 42
+        },
+        "sub-mks-2": {
+          "ca1": 20,
+          "ca2": 8,
+          "exam": 48
+        },
+        "sub-mks-3": {
+          "ca1": 20,
+          "ca2": 15
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 21,
+      "studentId": "mks-fresh-2026-qunbul-21",
+      "fullName": "Imran Abdullah",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 17,
+          "ca2": 12,
+          "exam": 40
+        },
+        "sub-mks-2": {
+          "ca1": 14,
+          "ca2": 16,
+          "exam": 60
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 19
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 22,
+      "studentId": "mks-fresh-2026-qunbul-22",
+      "fullName": "Muhammad Bello",
+      "conventionalClass": "Basic 4D",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 13,
+          "ca2": 16,
+          "exam": 50
+        },
+        "sub-mks-2": {
+          "ca1": 16,
+          "ca2": 5,
+          "exam": 28
+        },
+        "sub-mks-3": {
+          "ca1": 14,
+          "ca2": 10,
+          "exam": 56
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 23,
+      "studentId": "mks-fresh-2026-qunbul-23",
+      "fullName": "Nasir Nuh",
+      "conventionalClass": "Basic 3G",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 12,
+          "ca2": 14,
+          "exam": 53
+        },
+        "sub-mks-2": {
+          "ca1": 10,
+          "ca2": 5,
+          "exam": 42
+        },
+        "sub-mks-3": {
+          "ca1": 14,
+          "ca2": 10,
+          "exam": 38
+        }
+      }
+    },
+    {
+      "halqahId": "mks-2026-males-qunbul",
+      "rowNumber": 24,
+      "studentId": "mks-fresh-2026-qunbul-24",
+      "fullName": "Aman Isma'il",
+      "conventionalClass": "JSS 1",
+      "subjectMarks": {
+        "sub-mks-1": {
+          "ca1": 7,
+          "ca2": 5,
+          "exam": 32
+        },
+        "sub-mks-2": {
+          "ca1": 17,
+          "ca2": 18,
+          "exam": 44
+        },
+        "sub-mks-3": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 57
+        }
+      }
+    }
+  ],
+  "counts": {
+    "halaqat": 4,
+    "students": 86,
+    "scores": 258,
+    "blankMarkCells": 62
+  },
+  "notes": [
+    "Generated IDs are import identifiers, not claims about existing school IDs. Map old Halqah IDs explicitly; reuse exact Conventional class names or create missing named classes.",
+    "MKS-IMPORT admission IDs are new import identifiers; review before restoring. Unknown bio/contact/date fields remain empty; no guardian, PIN, blood group or admission date is invented.",
+    "Blank marks are omitted, including empty score dictionaries for wholly blank subjects. Never turn omitted marks into zero.",
+    "This is a scoped replacement package, not a full school backup. Use the offline preparation tool on a reviewed private export before restoring."
+  ]
+}

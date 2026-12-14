@@ -20,6 +20,24 @@ export function ClassTeacherSelector({
       <p className="text-xs text-slate-500">
         Select all assigned teachers. Uncheck everyone for an unassigned group.
       </p>
+      <div className="flex flex-wrap gap-2" aria-label="Selected teachers">
+        {[...new Set(teacherIds)].map((id) => (
+          <span
+            key={id}
+            className="inline-flex items-center gap-1 rounded-full bg-slate-100 py-1 pl-3 pr-1 text-xs font-medium text-[#0a192f]"
+          >
+            {staff.find((person) => person.id === id)?.fullName ?? `Unavailable staff (${id})`}
+            <button
+              type="button"
+              aria-label={`Remove ${staff.find((person) => person.id === id)?.fullName ?? id}`}
+              onClick={() => onChange(teacherIds.filter((selected) => selected !== id))}
+              className="flex h-8 w-8 items-center justify-center rounded-full hover:bg-slate-200 focus-visible:outline-2"
+            >
+              <span aria-hidden="true">✕</span>
+            </button>
+          </span>
+        ))}
+      </div>
       <div className="max-h-48 space-y-1 overflow-y-auto rounded-lg border border-slate-200 bg-[#F8FAFC] p-2">
         {staff.length === 0 && <p className="p-2 text-xs text-slate-500">No staff records yet.</p>}
         {staff.map((person) => {

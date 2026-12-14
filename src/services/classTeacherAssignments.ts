@@ -1,17 +1,19 @@
 import type { ClassGroup, StaffMember } from "@/types/school";
 
-/** New arrays are authoritative (including []); absent arrays use the legacy teacher. */
+/** Read every explicit assignment: legacy primary OR any member of the new array. */
 export function getClassTeacherIds(
   group: Pick<ClassGroup, "teacherIds" | "formTeacherId">,
 ): string[] {
   return [
     ...new Set(
-      (group.teacherIds ?? (group.formTeacherId ? [group.formTeacherId] : [])).filter(Boolean),
+      [...(group.teacherIds ?? []), ...(group.formTeacherId ? [group.formTeacherId] : [])].filter(
+        Boolean,
+      ),
     ),
   ];
 }
 
-/** Keep the first selected teacher as the legacy primary contact; never grant an extra stale assignment. */
+/** Keep the first selected teacher as the legacy primary contact; clear the legacy primary when the selection is emptied. */
 export function withClassTeachers<T extends ClassGroup>(
   group: T,
   teacherIds: string[],
