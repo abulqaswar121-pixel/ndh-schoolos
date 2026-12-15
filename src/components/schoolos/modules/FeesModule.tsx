@@ -438,8 +438,8 @@ export function FeesModule() {
         </div>
       )}
 
-      <Tabs defaultValue="invoices" className="space-y-4">
-        <TabsList className="bg-slate-200/80">
+      <Tabs defaultValue="invoices" className="min-w-0 max-w-full space-y-4">
+        <TabsList scrollable aria-label="Fees sections" className="bg-slate-200/80">
           <TabsTrigger value="invoices" className="text-xs font-bold">
             Student Balances & Debtors
           </TabsTrigger>

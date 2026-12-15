@@ -286,8 +286,8 @@ export function StaffPayrollModule() {
         </div>
       </div>
 
-      <Tabs defaultValue="payroll" className="space-y-4">
-        <TabsList className="bg-slate-200/80">
+      <Tabs defaultValue="payroll" className="min-w-0 max-w-full space-y-4">
+        <TabsList scrollable aria-label="Staff sections" className="bg-slate-200/80">
           <TabsTrigger value="payroll" className="text-xs font-bold">
             Monthly Payroll
           </TabsTrigger>

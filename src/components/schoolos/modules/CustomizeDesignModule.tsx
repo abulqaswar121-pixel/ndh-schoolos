@@ -159,9 +159,9 @@ export function CustomizeDesignModule() {
 
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-12 xl:items-start">
         {/* LEFT CONTROLS (6 cols on xl) */}
-        <div className="xl:col-span-6">
-          <Tabs defaultValue="report_layout" className="space-y-4">
-            <TabsList className="bg-slate-200/80 p-1">
+        <div className="min-w-0 xl:col-span-6">
+          <Tabs defaultValue="report_layout" className="min-w-0 max-w-full space-y-4">
+            <TabsList scrollable aria-label="Design settings sections" className="bg-slate-200/80 p-1">
               <TabsTrigger value="report_layout" className="text-xs font-bold">
                 <LayoutTemplate className="mr-1.5 h-3.5 w-3.5" />
                 Report Layout & Style
