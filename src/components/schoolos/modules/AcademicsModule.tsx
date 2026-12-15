@@ -575,8 +575,8 @@ export function AcademicsModule() {
         </select>
       </div>
 
-      <Tabs defaultValue="marksheet" className="space-y-4">
-        <TabsList className="flex flex-wrap bg-slate-200/80 h-auto p-1">
+      <Tabs defaultValue="marksheet" className="min-w-0 max-w-full space-y-4">
+        <TabsList scrollable aria-label="Results sections" className="bg-slate-200/80 p-1">
           <TabsTrigger value="marksheet" className="text-xs font-bold">
             Subject Marksheet
           </TabsTrigger>
@@ -607,7 +607,7 @@ export function AcademicsModule() {
         <TabsContent value="marksheet" className="space-y-3">
           {/* Combined / Integrated Multi-Class Recording Bar */}
           <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs">
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 font-bold text-[#0c2340]">
                 <Layers className="h-3.5 w-3.5 text-[#1a4a6e]" />
                 <span>Recording Mode:</span>
@@ -616,7 +616,7 @@ export function AcademicsModule() {
                 aria-label="Choose marksheet recording scope"
                 value={marksheetScope}
                 onChange={(e) => setMarksheetScope(e.target.value)}
-                className="h-8 rounded-lg border border-slate-300 bg-[#F8FAFC] px-2.5 text-xs font-bold text-[#0F172A]"
+                className="h-8 min-w-0 max-w-full rounded-lg border border-slate-300 bg-[#F8FAFC] px-2.5 text-xs font-bold text-[#0F172A]"
               >
                 <option value="single_class">
                   Single {settings.labels.classSingular} ({activeClass?.name ?? "—"})
@@ -690,7 +690,7 @@ export function AcademicsModule() {
               students)
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex max-w-full flex-wrap items-center gap-2">
               <Button
                 size="sm"
                 variant="outline"

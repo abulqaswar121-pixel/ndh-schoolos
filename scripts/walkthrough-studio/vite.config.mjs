@@ -14,6 +14,7 @@ export default defineConfig({
     alias: [
       { find: "@/services/cloudSchoolRepository", replacement: path.join(here, "demo-cloud.ts") },
       { find: /^.*schoolPortal\.functions$/, replacement: path.join(here, "demo-functions.ts") },
+      { find: /^.*(?:paperScanner|learnerDetails|publicSchoolBranding)\.functions$/, replacement: path.join(here, "demo-functions.ts") },
       { find: "@/integrations/supabase/client", replacement: path.join(here, "demo-supabase.ts") },
       { find: "@tanstack/react-start", replacement: path.join(here, "server-function-shim.ts") },
       { find: "@", replacement: path.join(root, "src") },

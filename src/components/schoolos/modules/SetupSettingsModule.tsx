@@ -122,8 +122,8 @@ export function SetupSettingsModule() {
         </div>
       </div>
 
-      <Tabs defaultValue="identity" className="space-y-4">
-        <TabsList className="flex h-auto flex-wrap bg-slate-200/80 p-1">
+      <Tabs defaultValue="identity" className="min-w-0 max-w-full space-y-4">
+        <TabsList scrollable aria-label="Settings sections" className="bg-slate-200/80 p-1">
           <TabsTrigger value="identity" className="text-xs font-bold">
             School Identity & Logo
           </TabsTrigger>

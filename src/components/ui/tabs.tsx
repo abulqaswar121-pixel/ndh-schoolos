@@ -7,14 +7,20 @@ const Tabs = TabsPrimitive.Root;
 
 const TabsList = React.forwardRef<
   React.ElementRef<typeof TabsPrimitive.List>,
-  React.ComponentPropsWithoutRef<typeof TabsPrimitive.List>
->(({ className, ...props }, ref) => (
+  React.ComponentPropsWithoutRef<typeof TabsPrimitive.List> & {
+    /** Opt in for independently scrollable portal menus; other tabs retain their layout. */
+    scrollable?: boolean;
+  }
+>(({ className, scrollable = false, ...props }, ref) => (
   <TabsPrimitive.List
     ref={ref}
     className={cn(
       "inline-flex h-auto max-w-full flex-wrap items-center justify-start gap-1 rounded-xl bg-muted p-1 text-muted-foreground",
       className,
+      scrollable &&
+        "flex w-full min-w-0 max-w-full flex-nowrap overflow-x-auto overflow-y-hidden overscroll-x-contain touch-pan-x whitespace-nowrap [scrollbar-width:thin] [&::-webkit-scrollbar]:h-1.5 [&>[role=tab]]:min-h-11 [&>[role=tab]]:shrink-0",
     )}
+    data-scrollable={scrollable || undefined}
     {...props}
   />
 ));

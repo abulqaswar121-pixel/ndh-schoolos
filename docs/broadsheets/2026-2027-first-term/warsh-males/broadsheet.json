@@ -1,0 +1,2967 @@
+{
+  "format": "ndh-halqah-broadsheet-intake-v1",
+  "session": "2026/2027",
+  "term": "First Term",
+  "halqah": {
+    "id": "mks-2026-males-warsh",
+    "name": "Al-Imam Warsh 'an Nafi' (Males)",
+    "programmeId": "prog-main",
+    "levelOrder": 1,
+    "teacherIds": []
+  },
+  "teacherName": "Nasir Salisu",
+  "grading": {
+    "ca1": 20,
+    "ca2": 20,
+    "exam": 60,
+    "total": 100
+  },
+  "replacement": {
+    "mode": "replace-only-this-halqah-roster",
+    "transferHalqahId": "mks-2026-males-warsh",
+    "matchOldLearnersByName": false,
+    "preserveOtherHalaqat": true,
+    "requiresReviewedExistingClassId": true
+  },
+  "conventionalClasses": [
+    {
+      "id": "mks-conv-basic-5d",
+      "name": "Basic 5D",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 1,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-5g",
+      "name": "Basic 5G",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 2,
+      "teacherIds": []
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-mks-1",
+      "name": "Al-Qur'an",
+      "code": "QUR",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "sub-mks-2",
+      "name": "Al-Arabiyyah",
+      "code": "ARB",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "sub-mks-3",
+      "name": "At-Tahdhib",
+      "code": "THD",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "transfer-subject-english",
+      "name": "English",
+      "code": "ENG",
+      "programmeId": "prog-1793617344714"
+    },
+    {
+      "id": "transfer-subject-maths",
+      "name": "Mathematics",
+      "code": "MTH",
+      "programmeId": "prog-1793617344714"
+    },
+    {
+      "id": "transfer-subject-science",
+      "name": "Basic Science",
+      "code": "BST",
+      "programmeId": "prog-1793617344714"
+    }
+  ],
+  "roster": [
+    {
+      "rowNumber": 1,
+      "studentId": "mks-fresh-2026-warsh-01",
+      "fullName": "Mukhtar Ibrahim",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 55.2
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 12,
+          "exam": 34
+        },
+        "tahdhib": {
+          "ca1": 17,
+          "ca2": 14.6,
+          "exam": 20
+        },
+        "english": {
+          "ca1": 25,
+          "ca2": 15,
+          "exam": 34
+        },
+        "maths": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 54
+        },
+        "science": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 32
+        }
+      }
+    },
+    {
+      "rowNumber": 2,
+      "studentId": "mks-fresh-2026-warsh-02",
+      "fullName": "Abdulmalik Bashir",
+      "conventionalClass": "Basic 5G",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 14,
+          "exam": 37
+        },
+        "tahdhib": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 19
+        },
+        "english": {
+          "ca1": 15,
+          "ca2": 15,
+          "exam": 36
+        },
+        "maths": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 51
+        },
+        "science": {
+          "ca1": 12,
+          "ca2": 15,
+          "exam": 28
+        }
+      }
+    },
+    {
+      "rowNumber": 3,
+      "studentId": "mks-fresh-2026-warsh-03",
+      "fullName": "Aliyu Bello",
+      "conventionalClass": "Basic 5G",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 52
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 12,
+          "exam": 36
+        },
+        "tahdhib": {
+          "ca1": 16,
+          "ca2": 17,
+          "exam": 20
+        },
+        "english": {
+          "ca1": 14,
+          "ca2": 20,
+          "exam": 38
+        },
+        "maths": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 58
+        },
+        "science": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 35
+        }
+      }
+    },
+    {
+      "rowNumber": 4,
+      "studentId": "mks-fresh-2026-warsh-04",
+      "fullName": "Ibrahim Aziz",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 53
+        },
+        "arabiyyah": {
+          "ca1": 16,
+          "ca2": 20,
+          "exam": 36
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 20
+        },
+        "english": {
+          "ca1": 17,
+          "ca2": 18,
+          "exam": 38
+        },
+        "maths": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 52
+        },
+        "science": {
+          "ca1": 16,
+          "ca2": 18,
+          "exam": 30
+        }
+      }
+    },
+    {
+      "rowNumber": 5,
+      "studentId": "mks-fresh-2026-warsh-05",
+      "fullName": "Abdurrazak Suleiman",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 52
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 15,
+          "exam": 35
+        },
+        "tahdhib": {
+          "ca1": 16,
+          "ca2": 18,
+          "exam": 18
+        },
+        "english": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 32
+        },
+        "maths": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 55
+        },
+        "science": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 32
+        }
+      }
+    },
+    {
+      "rowNumber": 6,
+      "studentId": "mks-fresh-2026-warsh-06",
+      "fullName": "Umar Faruq",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15,
+          "ca2": 13,
+          "exam": 47
+        },
+        "arabiyyah": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 33
+        },
+        "tahdhib": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 17
+        },
+        "english": {
+          "ca1": 12,
+          "ca2": 14,
+          "exam": 30
+        },
+        "maths": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 48
+        },
+        "science": {
+          "ca1": 14,
+          "ca2": 15,
+          "exam": 26
+        }
+      }
+    },
+    {
+      "rowNumber": 7,
+      "studentId": "mks-fresh-2026-warsh-07",
+      "fullName": "Abdulmalik Yusuf",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 17,
+          "ca2": 12,
+          "exam": 54
+        },
+        "arabiyyah": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 38
+        },
+        "tahdhib": {
+          "ca1": 16,
+          "ca2": 12,
+          "exam": 20
+        },
+        "english": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 35
+        },
+        "maths": {
+          "ca1": 20,
+          "ca2": 18,
+          "exam": 50
+        },
+        "science": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 30
+        }
+      }
+    },
+    {
+      "rowNumber": 8,
+      "studentId": "mks-fresh-2026-warsh-08",
+      "fullName": "Zaidu Bashir",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 16,
+          "ca2": 18,
+          "exam": 52
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 36
+        },
+        "tahdhib": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 19
+        },
+        "english": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 34
+        },
+        "maths": {
+          "ca1": 19,
+          "ca2": 18,
+          "exam": 51
+        },
+        "science": {
+          "ca1": 15,
+          "ca2": 18,
+          "exam": 28
+        }
+      }
+    },
+    {
+      "rowNumber": 9,
+      "studentId": "mks-fresh-2026-warsh-09",
+      "fullName": "Anas Ismail",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 52
+        },
+        "arabiyyah": {
+          "ca1": 16,
+          "ca2": 17,
+          "exam": 39
+        },
+        "tahdhib": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 20
+        },
+        "english": {
+          "ca1": 25,
+          "ca2": 20,
+          "exam": 37
+        },
+        "maths": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 56
+        },
+        "science": {
+          "ca1": 18,
+          "ca2": 20,
+          "exam": 34
+        }
+      }
+    },
+    {
+      "rowNumber": 10,
+      "studentId": "mks-fresh-2026-warsh-10",
+      "fullName": "Sadiq Auwal",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15,
+          "ca2": 8.5,
+          "exam": 41
+        },
+        "arabiyyah": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 30
+        },
+        "tahdhib": {
+          "ca1": 12,
+          "ca2": 14,
+          "exam": 18
+        },
+        "english": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 28
+        },
+        "maths": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 42
+        },
+        "science": {
+          "ca1": 12,
+          "ca2": 14,
+          "exam": 25
+        }
+      }
+    },
+    {
+      "rowNumber": 11,
+      "studentId": "mks-fresh-2026-warsh-11",
+      "fullName": "Ahmad Sani",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15,
+          "ca2": 16.5,
+          "exam": 48
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 14,
+          "exam": 35
+        },
+        "tahdhib": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 19
+        },
+        "english": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 32
+        },
+        "maths": {
+          "ca1": 18,
+          "ca2": 19,
+          "exam": 48
+        },
+        "science": {
+          "ca1": 15,
+          "ca2": 16,
+          "exam": 28
+        }
+      }
+    },
+    {
+      "rowNumber": 12,
+      "studentId": "mks-fresh-2026-warsh-12",
+      "fullName": "Khalid Bashir",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": null,
+          "ca2": null,
+          "exam": 52
+        },
+        "arabiyyah": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 30
+        },
+        "tahdhib": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 18
+        },
+        "english": {
+          "ca1": 15,
+          "ca2": 10,
+          "exam": 28
+        },
+        "maths": {
+          "ca1": 15,
+          "ca2": 14,
+          "exam": 38
+        },
+        "science": {
+          "ca1": 12,
+          "ca2": 12,
+          "exam": 24
+        }
+      }
+    },
+    {
+      "rowNumber": 13,
+      "studentId": "mks-fresh-2026-warsh-13",
+      "fullName": "Muhammad Rabi'u",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 16,
+          "ca2": 14,
+          "exam": 50
+        },
+        "arabiyyah": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 32
+        },
+        "tahdhib": {
+          "ca1": 15,
+          "ca2": 14,
+          "exam": 18
+        },
+        "english": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 30
+        },
+        "maths": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 42
+        },
+        "science": {
+          "ca1": 14,
+          "ca2": 14,
+          "exam": 26
+        }
+      }
+    },
+    {
+      "rowNumber": 14,
+      "studentId": "mks-fresh-2026-warsh-14",
+      "fullName": "Imran Sulaiman",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 45
+        },
+        "arabiyyah": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 30
+        },
+        "tahdhib": {
+          "ca1": 12,
+          "ca2": 12,
+          "exam": 16
+        },
+        "english": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 28
+        },
+        "maths": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 35
+        },
+        "science": {
+          "ca1": 10,
+          "ca2": 12,
+          "exam": 22
+        }
+      }
+    },
+    {
+      "rowNumber": 15,
+      "studentId": "mks-fresh-2026-warsh-15",
+      "fullName": "Anas Muhammad",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15,
+          "ca2": 14,
+          "exam": 48
+        },
+        "arabiyyah": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 34
+        },
+        "tahdhib": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 18
+        },
+        "english": {
+          "ca1": 15,
+          "ca2": 14,
+          "exam": 32
+        },
+        "maths": {
+          "ca1": 18,
+          "ca2": 16,
+          "exam": 45
+        },
+        "science": {
+          "ca1": 14,
+          "ca2": 15,
+          "exam": 28
+        }
+      }
+    },
+    {
+      "rowNumber": 16,
+      "studentId": "mks-fresh-2026-warsh-16",
+      "fullName": "Aliyu Bello Dalhatu",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 42
+        },
+        "arabiyyah": {
+          "ca1": 10,
+          "ca2": 8,
+          "exam": 28
+        },
+        "tahdhib": {
+          "ca1": 10,
+          "ca2": 12,
+          "exam": 15
+        },
+        "english": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 25
+        },
+        "maths": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 30
+        },
+        "science": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 20
+        }
+      }
+    },
+    {
+      "rowNumber": 17,
+      "studentId": "mks-fresh-2026-warsh-17",
+      "fullName": "Abdurrahman Sani",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 44
+        },
+        "arabiyyah": {
+          "ca1": 12,
+          "ca2": 11,
+          "exam": 30
+        },
+        "tahdhib": {
+          "ca1": 12,
+          "ca2": 14,
+          "exam": 16
+        },
+        "english": {
+          "ca1": 12,
+          "ca2": 12,
+          "exam": 28
+        },
+        "maths": {
+          "ca1": 15,
+          "ca2": 14,
+          "exam": 38
+        },
+        "science": {
+          "ca1": 12,
+          "ca2": 12,
+          "exam": 24
+        }
+      }
+    },
+    {
+      "rowNumber": 18,
+      "studentId": "mks-fresh-2026-warsh-18",
+      "fullName": "Ya'u Hamza",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 10,
+          "ca2": 8,
+          "exam": 38
+        },
+        "arabiyyah": {
+          "ca1": 10,
+          "ca2": 8,
+          "exam": 26
+        },
+        "tahdhib": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 14
+        },
+        "english": {
+          "ca1": 10,
+          "ca2": 8,
+          "exam": 22
+        },
+        "maths": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 28
+        },
+        "science": {
+          "ca1": 8,
+          "ca2": 10,
+          "exam": 18
+        }
+      }
+    },
+    {
+      "rowNumber": 19,
+      "studentId": "mks-fresh-2026-warsh-19",
+      "fullName": "Abdullahi Sani",
+      "conventionalClass": "Basic 5D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 40
+        },
+        "arabiyyah": {
+          "ca1": 12,
+          "ca2": 10,
+          "exam": 28
+        },
+        "tahdhib": {
+          "ca1": 12,
+          "ca2": 12,
+          "exam": 15
+        },
+        "english": {
+          "ca1": 11,
+          "ca2": 10,
+          "exam": 24
+        },
+        "maths": {
+          "ca1": 14,
+          "ca2": 12,
+          "exam": 32
+        },
+        "science": {
+          "ca1": 10,
+          "ca2": 10,
+          "exam": 20
+        }
+      }
+    }
+  ],
+  "students": [
+    {
+      "id": "mks-fresh-2026-warsh-01",
+      "admissionId": "MKS-IMPORT/2026/WARSH/001",
+      "fullName": "Mukhtar Ibrahim",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02",
+      "admissionId": "MKS-IMPORT/2026/WARSH/002",
+      "fullName": "Abdulmalik Bashir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03",
+      "admissionId": "MKS-IMPORT/2026/WARSH/003",
+      "fullName": "Aliyu Bello",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5g"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04",
+      "admissionId": "MKS-IMPORT/2026/WARSH/004",
+      "fullName": "Ibrahim Aziz",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05",
+      "admissionId": "MKS-IMPORT/2026/WARSH/005",
+      "fullName": "Abdurrazak Suleiman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06",
+      "admissionId": "MKS-IMPORT/2026/WARSH/006",
+      "fullName": "Umar Faruq",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07",
+      "admissionId": "MKS-IMPORT/2026/WARSH/007",
+      "fullName": "Abdulmalik Yusuf",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08",
+      "admissionId": "MKS-IMPORT/2026/WARSH/008",
+      "fullName": "Zaidu Bashir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09",
+      "admissionId": "MKS-IMPORT/2026/WARSH/009",
+      "fullName": "Anas Ismail",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10",
+      "admissionId": "MKS-IMPORT/2026/WARSH/010",
+      "fullName": "Sadiq Auwal",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11",
+      "admissionId": "MKS-IMPORT/2026/WARSH/011",
+      "fullName": "Ahmad Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12",
+      "admissionId": "MKS-IMPORT/2026/WARSH/012",
+      "fullName": "Khalid Bashir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13",
+      "admissionId": "MKS-IMPORT/2026/WARSH/013",
+      "fullName": "Muhammad Rabi'u",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14",
+      "admissionId": "MKS-IMPORT/2026/WARSH/014",
+      "fullName": "Imran Sulaiman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15",
+      "admissionId": "MKS-IMPORT/2026/WARSH/015",
+      "fullName": "Anas Muhammad",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16",
+      "admissionId": "MKS-IMPORT/2026/WARSH/016",
+      "fullName": "Aliyu Bello Dalhatu",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17",
+      "admissionId": "MKS-IMPORT/2026/WARSH/017",
+      "fullName": "Abdurrahman Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18",
+      "admissionId": "MKS-IMPORT/2026/WARSH/018",
+      "fullName": "Ya'u Hamza",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19",
+      "admissionId": "MKS-IMPORT/2026/WARSH/019",
+      "fullName": "Abdullahi Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-warsh",
+        "prog-1793617344714": "mks-conv-basic-5d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    }
+  ],
+  "attendanceSummaries": [
+    {
+      "studentId": "mks-fresh-2026-warsh-01",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-02",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-03",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-04",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-05",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-06",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-07",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-08",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-09",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-10",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-11",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-12",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-13",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-14",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-15",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-16",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-17",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-18",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-warsh-19",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    }
+  ],
+  "scoreRecords": [
+    {
+      "id": "mks-fresh-2026-warsh-01-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-01",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 55.2
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-01-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-01",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 12,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-01-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-01",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 14.6,
+        "exam": 20
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-01-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-01",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 25,
+        "ca2": 15,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-01-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-01",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-01-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-01",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-02",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-02",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 37
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-02",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 19
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-02",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5g",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 36
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-02",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5g",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-02-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-02",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5g",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 15,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-03",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-03",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 12,
+        "exam": 36
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-03",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 17,
+        "exam": 20
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-03",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5g",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-03",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5g",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-03-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-03",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5g",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-04",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-04",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 36
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-04",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 20
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-04",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-04",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-04-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-04",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-05",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-05",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-05",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-05",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-05",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-05-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-05",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-06",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 13,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-06",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 33
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-06",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 17
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-06",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 14,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-06",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-06-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-06",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 15,
+        "exam": 26
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-07",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 12,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-07",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-07",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 12,
+        "exam": 20
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-07",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-07",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-07-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-07",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-08",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-08",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 36
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-08",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 19
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-08",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-08",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-08-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-08",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 18,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-09",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-09",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 17,
+        "exam": 39
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-09",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 20
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-09",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 25,
+        "ca2": 20,
+        "exam": 37
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-09",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-09-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-09",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-10",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 8.5,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-10",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-10",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 14,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-10",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-10",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-10-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-10",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 14,
+        "exam": 25
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-11",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16.5,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-11",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-11",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 19
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-11",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-11",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-11-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-11",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-12",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-12",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-12",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-12",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 10,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-12",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-12-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-12",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 24
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-13",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 14,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-13",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-13",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-13",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-13",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-13-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-13",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 26
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-14",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-14",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-14",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 16
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-14",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-14",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-14-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-14",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 12,
+        "exam": 22
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-15",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-15",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-15",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-15",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-15",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 45
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-15-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-15",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 15,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-16",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-16",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 8,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-16",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 12,
+        "exam": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-16",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 25
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-16",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-16-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-16",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 20
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-17",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-17",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 11,
+        "exam": 30
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-17",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 14,
+        "exam": 16
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-17",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-17",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-17-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-17",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 24
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-18",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 8,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-18",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 8,
+        "exam": 26
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-18",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 14
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-18",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 8,
+        "exam": 22
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-18",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-18-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-18",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 10,
+        "exam": 18
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-warsh-19",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-warsh-19",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 28
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-warsh-19",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-warsh",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 15
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-warsh-19",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11,
+        "ca2": 10,
+        "exam": 24
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-warsh-19",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-warsh-19-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-warsh-19",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 20
+      }
+    }
+  ],
+  "validation": {
+    "status": "blocked-needs-correction",
+    "importReady": false,
+    "issues": [
+      {
+        "studentId": "mks-fresh-2026-warsh-01",
+        "fullName": "Mukhtar Ibrahim",
+        "subjectId": "transfer-subject-english",
+        "component": "ca1",
+        "suppliedValue": 25,
+        "maximum": 20,
+        "code": "OUT_OF_RANGE"
+      },
+      {
+        "studentId": "mks-fresh-2026-warsh-09",
+        "fullName": "Anas Ismail",
+        "subjectId": "transfer-subject-english",
+        "component": "ca1",
+        "suppliedValue": 25,
+        "maximum": 20,
+        "code": "OUT_OF_RANGE"
+      }
+    ],
+    "unresolvedBindings": [
+      "Existing Warsh Halqah UUID/class ID",
+      "Actual Basic 5D/5G class IDs",
+      "English/Mathematics/Basic Science subject IDs",
+      "Existing active Nasir Salisu staff ID"
+    ],
+    "notes": [
+      "Do not clamp or replace the two supplied English CA1 marks of 25; obtain confirmed corrections. The stated maximum remains 20.",
+      "Transfer ScoreRecord scores allow null for faithful review. Native numeric ScoreRecords omit null keys only after validation and real class/subject binding; never substitute zero.",
+      "No daily attendance is fabricated from a term-level daysAbsent value. All 19 supplied absence summaries are zero; present days/dates are unknown."
+    ]
+  },
+  "counts": {
+    "learners": 19,
+    "scoreRecords": 114,
+    "subjectScoreCells": 342,
+    "nullScoreCells": 2,
+    "blockingIssues": 2
+  },
+  "notes": [
+    "Religious scores belong to the Warsh Halqah in prog-main. English/Maths/Science belong to the supplied Conventional class, preserving existing subject-teacher boundaries.",
+    "All generated class/learner/admission identifiers and transfer-subject IDs are transfer references, not assertions about existing workspace IDs. The three sub-mks subject IDs come from the prior supplied specification and must still be verified against the target workspace.",
+    "This intake is not a full workspace backup or a completed live replacement. Once corrected, replace only the reviewed Warsh roster with these fresh learners; do not merge old names or delete Conventional classmates/other Halaqat. Back up/review financial and historical dependencies first.",
+    "No real staff identity, parent phone, medical data, admission date, score correction or present-day attendance was invented."
+  ]
+}

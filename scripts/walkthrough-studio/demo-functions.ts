@@ -11,3 +11,8 @@ export const createPhoneLogin = forbidden;
 export const resetPhonePin = forbidden;
 export const removeSchoolAccount = forbidden;
 export const listPortalLogins = async () => [];
+
+// Newer private tools remain unavailable in this isolated recording/browser-QA SPA.
+export const readPaperSheet = forbidden;
+export const scanLearnerDetails = forbidden;
+export const getPublicSchoolBranding = forbidden;

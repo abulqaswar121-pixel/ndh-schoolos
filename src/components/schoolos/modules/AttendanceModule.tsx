@@ -249,8 +249,8 @@ export function AttendanceModule() {
         )}
       </div>
 
-      <Tabs defaultValue="daily" className="space-y-4">
-        <TabsList className="bg-slate-200/80">
+      <Tabs defaultValue="daily" className="min-w-0 max-w-full space-y-4">
+        <TabsList scrollable aria-label="Attendance sections" className="bg-slate-200/80">
           <TabsTrigger value="daily" className="text-xs font-bold">
             Daily Register
           </TabsTrigger>
