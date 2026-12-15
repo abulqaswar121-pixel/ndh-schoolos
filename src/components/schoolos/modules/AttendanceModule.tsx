@@ -136,6 +136,7 @@ export function AttendanceModule() {
       })
       .map((stu) => {
         const sum = computeStudentAttendanceSummary({
+          student: stu,
           attendance,
           studentId: stu.id,
           session: settings.currentSession,

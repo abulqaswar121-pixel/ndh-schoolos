@@ -128,6 +128,7 @@ export function OverviewDashboard() {
     if (activeStudents.length === 0 || attendance.length === 0) return 0;
     const sum = activeStudents.reduce((acc, stu) => {
       const att = computeStudentAttendanceSummary({
+        student: stu,
         attendance,
         studentId: stu.id,
         session: settings.currentSession,
@@ -200,6 +201,7 @@ export function OverviewDashboard() {
       })
       .map((stu) => {
         const att = computeStudentAttendanceSummary({
+          student: stu,
           attendance,
           studentId: stu.id,
           session: settings.currentSession,

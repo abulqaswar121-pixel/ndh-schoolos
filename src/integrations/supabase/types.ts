@@ -26,6 +26,7 @@ export type Database = {
           student_id: string
           term: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -63,6 +64,7 @@ export type Database = {
           created_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           user_id: string
@@ -80,6 +82,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           full_name?: string
@@ -97,16 +100,17 @@ export type Database = {
       school_invoices: {
         Row: {
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           school_id: string
           session: string
           student_id: string
           term: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           school_id: string
           session: string
           student_id: string
@@ -115,7 +119,7 @@ export type Database = {
         }
         Update: {
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           school_id?: string
           session?: string
           student_id?: string
@@ -139,6 +143,7 @@ export type Database = {
           school_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           role?: string
@@ -169,6 +174,7 @@ export type Database = {
           student_ids: string[]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           role: string
           school_id: string
@@ -201,6 +207,7 @@ export type Database = {
           school_id: string
           slug: string | null
         }
+        ComputedFields: never
         Insert: {
           logo_url?: string | null
           motto?: string
@@ -230,18 +237,19 @@ export type Database = {
           class_id: string | null
           id: string
           kind: string
-          payload: Json
+          payload: NonNullable<Json>
           school_id: string
           session: string | null
           student_id: string | null
           term: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           class_id?: string | null
           id: string
           kind: string
-          payload?: Json
+          payload?: NonNullable<Json>
           school_id: string
           session?: string | null
           student_id?: string | null
@@ -252,7 +260,7 @@ export type Database = {
           class_id?: string | null
           id?: string
           kind?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           school_id?: string
           session?: string | null
           student_id?: string | null
@@ -269,23 +277,60 @@ export type Database = {
           },
         ]
       }
+      school_workspace_backups: {
+        Row: {
+          created_at: string
+          id: string
+          reason: string
+          revision: number
+          school_id: string
+          snapshot: NonNullable<Json>
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          reason?: string
+          revision: number
+          school_id: string
+          snapshot: NonNullable<Json>
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          reason?: string
+          revision?: number
+          school_id?: string
+          snapshot?: NonNullable<Json>
+        }
+        Relationships: [
+          {
+            foreignKeyName: "school_workspace_backups_school_id_fkey"
+            columns: ["school_id"]
+            isOneToOne: false
+            referencedRelation: "schools"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       school_workspaces: {
         Row: {
           revision: number
           school_id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           revision?: number
           school_id: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
           updated_at?: string
         }
         Update: {
           revision?: number
           school_id?: string
-          snapshot?: Json
+          snapshot?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: [
@@ -308,6 +353,7 @@ export type Database = {
           subscription_expires_at: string | null
           subscription_status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -336,6 +382,7 @@ export type Database = {
           note: string | null
           school_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -384,7 +431,7 @@ export type Database = {
         Returns: boolean
       }
       list_registered_schools: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           created_by: string | null

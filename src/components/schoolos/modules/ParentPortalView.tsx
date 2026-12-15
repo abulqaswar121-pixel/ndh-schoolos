@@ -91,6 +91,7 @@ export function ParentPortalView() {
   }
 
   const attSummary = computeStudentAttendanceSummary({
+    student: activeChild,
     attendance,
     studentId: activeChild.id,
     session: settings.currentSession,

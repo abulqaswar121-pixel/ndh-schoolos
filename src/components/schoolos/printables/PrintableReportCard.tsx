@@ -928,6 +928,7 @@ export function PrintableReportCard({
     });
 
     const att = computeStudentAttendanceSummary({
+      student: student,
       attendance,
       studentId: student.id,
       session,

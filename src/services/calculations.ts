@@ -407,6 +407,8 @@ export function computeStudentAttendanceSummary(params: {
   term: string;
   programmeId?: ProgrammeId | undefined;
   configuredDaysOpened: number;
+  /** Learner whose paper-register term total applies when no daily logs exist. */
+  student?: Pick<Student, "termAbsences"> | undefined;
 }): TermAttendanceSummary {
   const {
     attendance,
@@ -431,6 +433,20 @@ export function computeStudentAttendanceSummary(params: {
   const daysPresent = strictPresent + daysLate;
 
   const recordedCount = studentLogs.length;
+  const registerAbsent = params.student?.termAbsences?.[`${session}__${term}`];
+  if (recordedCount === 0 && typeof registerAbsent === "number" && registerAbsent >= 0) {
+    const opened = Math.max(configuredDaysOpened || 0, registerAbsent);
+    const present = opened - registerAbsent;
+    return {
+      daysOpened: opened,
+      daysPresent: present,
+      strictPresent: present,
+      daysLate: 0,
+      daysAbsent: registerAbsent,
+      daysExcused: 0,
+      ratePercent: opened > 0 ? Math.round((present / opened) * 100) : 0,
+    };
+  }
   const daysOpened = Math.max(configuredDaysOpened || 0, recordedCount);
   const denominator = recordedCount > 0 ? recordedCount : daysOpened || 1;
   const ratePercent =

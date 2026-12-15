@@ -286,6 +286,8 @@ export interface Student {
   manualFeeWaiver?: number | undefined;
   manualWaiverReason?: string | undefined;
   transferHistory?: StudentClassTransferEntry[] | undefined;
+  /** Term totals copied from a paper register, keyed `${session}__${term}`. Used only when no daily attendance exists for that term. */
+  termAbsences?: Record<string, number> | undefined;
 }
 
 export interface ScoreRecord {
