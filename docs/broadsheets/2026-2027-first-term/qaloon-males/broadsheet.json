@@ -1,0 +1,3722 @@
+{
+  "format": "ndh-halqah-broadsheet-intake-v1",
+  "session": "2026/2027",
+  "term": "First Term",
+  "halqah": {
+    "id": "mks-2026-males-qaloon",
+    "name": "Al-Imam Qaloon 'an Nafi' (Males)",
+    "programmeId": "prog-main",
+    "levelOrder": 1,
+    "teacherIds": []
+  },
+  "teacherName": "Abdullahi Muhammad Rabi'u",
+  "grading": {
+    "ca1": 20,
+    "ca2": 20,
+    "exam": 60,
+    "total": 100
+  },
+  "replacement": {
+    "mode": "replace-only-this-halqah-roster",
+    "transferHalqahId": "mks-2026-males-qaloon",
+    "matchOldLearnersByName": false,
+    "preserveOtherHalaqat": true,
+    "requiresReviewedExistingClassId": true
+  },
+  "conventionalClasses": [
+    {
+      "id": "mks-conv-jss-3",
+      "name": "JSS 3",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 1,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-jss-2",
+      "name": "JSS 2",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 2,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-jss-1",
+      "name": "JSS 1",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 3,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-5",
+      "name": "Basic 5",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 4,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-4",
+      "name": "Basic 4",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 5,
+      "teacherIds": []
+    },
+    {
+      "id": "mks-conv-basic-4d",
+      "name": "Basic 4D",
+      "programmeId": "prog-1793617344714",
+      "levelOrder": 6,
+      "teacherIds": []
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-mks-1",
+      "name": "Al-Qur'an",
+      "code": "QUR",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "sub-mks-2",
+      "name": "Al-Arabiyyah",
+      "code": "ARB",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "sub-mks-3",
+      "name": "At-Tahdhib",
+      "code": "THD",
+      "programmeId": "prog-main"
+    },
+    {
+      "id": "transfer-subject-english",
+      "name": "English",
+      "code": "ENG",
+      "programmeId": "prog-1793617344714"
+    },
+    {
+      "id": "transfer-subject-maths",
+      "name": "Mathematics",
+      "code": "MTH",
+      "programmeId": "prog-1793617344714"
+    },
+    {
+      "id": "transfer-subject-science",
+      "name": "Basic Science",
+      "code": "BST",
+      "programmeId": "prog-1793617344714"
+    }
+  ],
+  "roster": [
+    {
+      "rowNumber": 1,
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "fullName": "Abdullahi Yakub",
+      "conventionalClass": "JSS 3",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 17,
+          "ca2": 14,
+          "exam": 49
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 10,
+          "exam": 45.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 59
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 2,
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "fullName": "Abdullahi Ibrahim",
+      "conventionalClass": "JSS 3",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 17,
+          "ca2": 15,
+          "exam": 47
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 53.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 54
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 3,
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "fullName": "Abdulquddus Umar",
+      "conventionalClass": "JSS 2",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15.5,
+          "ca2": 11.5,
+          "exam": 41
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 50.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 59
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 4,
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "fullName": "Abdulhalim Salih",
+      "conventionalClass": "JSS 2",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 16,
+          "ca2": 15,
+          "exam": 44
+        },
+        "arabiyyah": {
+          "ca1": 19,
+          "ca2": 18,
+          "exam": 56
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 56
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 5,
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "fullName": "Abdulfattah Abdurrahman Suyudi",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 15.5,
+          "ca2": 16.5,
+          "exam": 55
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 15,
+          "exam": 54.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 56
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 6,
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "fullName": "Huzaifah Abubakar Yusuf",
+      "conventionalClass": "JSS 1",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 9.5,
+          "ca2": 15.5,
+          "exam": 41
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 42
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 7,
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "fullName": "Muhammad Mansur",
+      "conventionalClass": "JSS 1",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 8,
+          "ca2": 9,
+          "exam": 38
+        },
+        "arabiyyah": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 50
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 53
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 8,
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "fullName": "Muhammad Ahmad Lukuwa",
+      "conventionalClass": "JSS 1",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 16.5,
+          "ca2": 13,
+          "exam": 47
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 45.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 9,
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "fullName": "Isah Ibrahim",
+      "conventionalClass": "JSS 1",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 12.5,
+          "ca2": 14.5,
+          "exam": 35
+        },
+        "arabiyyah": {
+          "ca1": 18,
+          "ca2": 19,
+          "exam": 52
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 59
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 10,
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "fullName": "Shuaibu Yunus Suleiman",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 48
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 20,
+          "exam": 51.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 55
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 11,
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "fullName": "Ahmad Abdulhadi Ishaq",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 19,
+          "ca2": 18,
+          "exam": 51
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 38.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 50
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 12,
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "fullName": "Abdulmajid Ahmad Musa",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 14,
+          "ca2": 16.5,
+          "exam": 44
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 52
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 57
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 13,
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "fullName": "Abdurrazzaq Abdulhadi Ishaq",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 16,
+          "ca2": 16,
+          "exam": 46
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 41
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 57
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 14,
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "fullName": "Lukman Yunus Suleiman",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 13,
+          "ca2": 16,
+          "exam": 41
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 38.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 59
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 15,
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "fullName": "Abdullahi Muhammad Sani",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 17,
+          "ca2": 16.5,
+          "exam": 32
+        },
+        "arabiyyah": {
+          "ca1": 18,
+          "ca2": 19,
+          "exam": 58
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 59
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 16,
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "fullName": "Muhammad Kabir",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 9.5,
+          "ca2": 12.5,
+          "exam": 41
+        },
+        "arabiyyah": {
+          "ca1": 15,
+          "ca2": 20,
+          "exam": 37.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 54
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 17,
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "fullName": "Abdulkarim Muktar",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": null,
+          "ca2": 15.5,
+          "exam": 37
+        },
+        "arabiyyah": {
+          "ca1": 18,
+          "ca2": 15,
+          "exam": 32.5
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 18,
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "fullName": "Anas Hassan Sulaiman",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 9,
+          "ca2": 12,
+          "exam": 37
+        },
+        "arabiyyah": {
+          "ca1": 17,
+          "ca2": 19,
+          "exam": 40
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 49
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 19,
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "fullName": "Imran Awwal",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 9,
+          "ca2": 16.5,
+          "exam": 39
+        },
+        "arabiyyah": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 44
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 20,
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "fullName": "Muhsin Bello Dahir",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 11.5,
+          "ca2": 14,
+          "exam": 44
+        },
+        "arabiyyah": {
+          "ca1": 17,
+          "ca2": 17,
+          "exam": 54
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 21,
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "fullName": "Abdullahi Bin Abdullahi",
+      "conventionalClass": "Basic 5",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 18,
+          "ca2": 12.5,
+          "exam": 34
+        },
+        "arabiyyah": {
+          "ca1": 17,
+          "ca2": 19,
+          "exam": 50
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 53
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 22,
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "fullName": "Abdullahi Sani Abdulqadir",
+      "conventionalClass": "Basic 4",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 18,
+          "ca2": 14.5,
+          "exam": 42
+        },
+        "arabiyyah": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 54
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 23,
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "fullName": "Muhammad Nasir Abubakar",
+      "conventionalClass": "Basic 4D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 20,
+          "ca2": 18.5,
+          "exam": 36
+        },
+        "arabiyyah": {
+          "ca1": 18,
+          "ca2": 18,
+          "exam": 52
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 58
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    },
+    {
+      "rowNumber": 24,
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "fullName": "Abubakar Nasir Abubakar",
+      "conventionalClass": "Basic 4D",
+      "daysAbsent": 0,
+      "scores": {
+        "quran": {
+          "ca1": 14,
+          "ca2": 17,
+          "exam": 43
+        },
+        "arabiyyah": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "tahdhib": {
+          "ca1": 20,
+          "ca2": 15,
+          "exam": 50
+        },
+        "english": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "maths": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        },
+        "science": {
+          "ca1": null,
+          "ca2": null,
+          "exam": null
+        }
+      }
+    }
+  ],
+  "students": [
+    {
+      "id": "mks-fresh-2026-qaloon-01",
+      "admissionId": "MKS-IMPORT/2026/QALOON/001",
+      "fullName": "Abdullahi Yakub",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-3"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02",
+      "admissionId": "MKS-IMPORT/2026/QALOON/002",
+      "fullName": "Abdullahi Ibrahim",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-3"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03",
+      "admissionId": "MKS-IMPORT/2026/QALOON/003",
+      "fullName": "Abdulquddus Umar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-2"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04",
+      "admissionId": "MKS-IMPORT/2026/QALOON/004",
+      "fullName": "Abdulhalim Salih",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-2"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05",
+      "admissionId": "MKS-IMPORT/2026/QALOON/005",
+      "fullName": "Abdulfattah Abdurrahman Suyudi",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06",
+      "admissionId": "MKS-IMPORT/2026/QALOON/006",
+      "fullName": "Huzaifah Abubakar Yusuf",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07",
+      "admissionId": "MKS-IMPORT/2026/QALOON/007",
+      "fullName": "Muhammad Mansur",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08",
+      "admissionId": "MKS-IMPORT/2026/QALOON/008",
+      "fullName": "Muhammad Ahmad Lukuwa",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09",
+      "admissionId": "MKS-IMPORT/2026/QALOON/009",
+      "fullName": "Isah Ibrahim",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-jss-1"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10",
+      "admissionId": "MKS-IMPORT/2026/QALOON/010",
+      "fullName": "Shuaibu Yunus Suleiman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11",
+      "admissionId": "MKS-IMPORT/2026/QALOON/011",
+      "fullName": "Ahmad Abdulhadi Ishaq",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12",
+      "admissionId": "MKS-IMPORT/2026/QALOON/012",
+      "fullName": "Abdulmajid Ahmad Musa",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13",
+      "admissionId": "MKS-IMPORT/2026/QALOON/013",
+      "fullName": "Abdurrazzaq Abdulhadi Ishaq",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14",
+      "admissionId": "MKS-IMPORT/2026/QALOON/014",
+      "fullName": "Lukman Yunus Suleiman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15",
+      "admissionId": "MKS-IMPORT/2026/QALOON/015",
+      "fullName": "Abdullahi Muhammad Sani",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16",
+      "admissionId": "MKS-IMPORT/2026/QALOON/016",
+      "fullName": "Muhammad Kabir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17",
+      "admissionId": "MKS-IMPORT/2026/QALOON/017",
+      "fullName": "Abdulkarim Muktar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18",
+      "admissionId": "MKS-IMPORT/2026/QALOON/018",
+      "fullName": "Anas Hassan Sulaiman",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19",
+      "admissionId": "MKS-IMPORT/2026/QALOON/019",
+      "fullName": "Imran Awwal",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20",
+      "admissionId": "MKS-IMPORT/2026/QALOON/020",
+      "fullName": "Muhsin Bello Dahir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21",
+      "admissionId": "MKS-IMPORT/2026/QALOON/021",
+      "fullName": "Abdullahi Bin Abdullahi",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-5"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22",
+      "admissionId": "MKS-IMPORT/2026/QALOON/022",
+      "fullName": "Abdullahi Sani Abdulqadir",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-4"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23",
+      "admissionId": "MKS-IMPORT/2026/QALOON/023",
+      "fullName": "Muhammad Nasir Abubakar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24",
+      "admissionId": "MKS-IMPORT/2026/QALOON/024",
+      "fullName": "Abubakar Nasir Abubakar",
+      "gender": "Male",
+      "dateOfBirth": "",
+      "bloodGroup": "",
+      "healthNotes": "",
+      "homeAddress": "",
+      "programmeClasses": {
+        "prog-main": "mks-2026-males-qaloon",
+        "prog-1793617344714": "mks-conv-basic-4d"
+      },
+      "status": "Active",
+      "admissionDate": "",
+      "guardianName": "",
+      "guardianRelationship": "",
+      "parentPhone": "",
+      "parentEmail": ""
+    }
+  ],
+  "attendanceSummaries": [
+    {
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    },
+    {
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "session": "2026/2027",
+      "term": "First Term",
+      "daysAbsent": 0
+    }
+  ],
+  "scoreRecords": [
+    {
+      "id": "mks-fresh-2026-qaloon-01-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 14,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-01-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 10,
+        "exam": 45.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-01-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-01-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-3",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-01-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-3",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-01-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-01",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-3",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 15,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 53.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-3",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-3",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-02-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-02",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-3",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15.5,
+        "ca2": 11.5,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 50.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-2",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-2",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-03-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-03",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-2",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 15,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-2",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-2",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-04-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-04",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-2",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15.5,
+        "ca2": 16.5,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 54.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 56
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-05-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-05",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 9.5,
+        "ca2": 15.5,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-06-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-06",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 8,
+        "ca2": 9,
+        "exam": 38
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-07-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-07",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16.5,
+        "ca2": 13,
+        "exam": 47
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 45.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-08-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-08",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 12.5,
+        "ca2": 14.5,
+        "exam": 35
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-09-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-09",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-jss-1",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 48
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 51.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 55
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-10-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-10",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 51
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 38.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-11-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-11",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 16.5,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-12-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-12",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 46
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 57
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-13-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-13",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 13,
+        "ca2": 16,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 38.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-14-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-14",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 16.5,
+        "exam": 32
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 59
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-15-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-15",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 9.5,
+        "ca2": 12.5,
+        "exam": 41
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 37.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-16-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-16",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": 15.5,
+        "exam": 37
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 32.5
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-17-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-17",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 9,
+        "ca2": 12,
+        "exam": 37
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 19,
+        "exam": 40
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 49
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-18-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-18",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 9,
+        "ca2": 16.5,
+        "exam": 39
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-19-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-19",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 11.5,
+        "ca2": 14,
+        "exam": 44
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-20-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-20",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 12.5,
+        "exam": 34
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 17,
+        "ca2": 19,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 53
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-21-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-21",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-5",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 14.5,
+        "exam": 42
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 54
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-4",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-4",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-22-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-22",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-4",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 18.5,
+        "exam": 36
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 52
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-4d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-4d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-23-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-23",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-4d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24-sub-mks-1-first-term",
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "subjectId": "sub-mks-1",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 14,
+        "ca2": 17,
+        "exam": 43
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24-sub-mks-2-first-term",
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "subjectId": "sub-mks-2",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24-sub-mks-3-first-term",
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "subjectId": "sub-mks-3",
+      "classId": "mks-2026-males-qaloon",
+      "programmeId": "prog-main",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 50
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24-transfer-subject-english-first-term",
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "subjectId": "transfer-subject-english",
+      "classId": "mks-conv-basic-4d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24-transfer-subject-maths-first-term",
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "subjectId": "transfer-subject-maths",
+      "classId": "mks-conv-basic-4d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    },
+    {
+      "id": "mks-fresh-2026-qaloon-24-transfer-subject-science-first-term",
+      "studentId": "mks-fresh-2026-qaloon-24",
+      "subjectId": "transfer-subject-science",
+      "classId": "mks-conv-basic-4d",
+      "programmeId": "prog-1793617344714",
+      "session": "2026/2027",
+      "term": "First Term",
+      "scores": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null
+      }
+    }
+  ],
+  "validation": {
+    "status": "ready-for-id-mapping",
+    "importReady": false,
+    "issues": [],
+    "unresolvedBindings": [
+      "Existing Qaloon Halqah UUID/class ID",
+      "Actual JSS 3/JSS 2/JSS 1/Basic 5/Basic 4/Basic 4D class IDs",
+      "English/Mathematics/Basic Science subject IDs",
+      "Existing active Abdullahi Muhammad Rabi'u staff ID"
+    ],
+    "notes": [
+      "All 209 supplied numeric marks are within the stated 20/20/60 maxima. Unrecorded marks stay null, not zero.",
+      "Transfer ScoreRecord scores allow null for faithful review. Native numeric ScoreRecords omit null keys only after validation and real class/subject binding; never substitute zero.",
+      "No daily attendance is fabricated from a term-level daysAbsent value. All 24 supplied absence summaries are zero; present days/dates are unknown."
+    ]
+  },
+  "counts": {
+    "learners": 24,
+    "scoreRecords": 144,
+    "subjectScoreCells": 432,
+    "nullScoreCells": 223,
+    "blockingIssues": 0
+  },
+  "notes": [
+    "Religious scores belong to the Qaloon Halqah in prog-main. English/Maths/Science belong to the supplied Conventional class, preserving existing subject-teacher boundaries.",
+    "All generated class/learner/admission identifiers and transfer-subject IDs are transfer references, not assertions about existing workspace IDs. The three sub-mks subject IDs come from the prior supplied specification and must still be verified against the target workspace.",
+    "This intake is not a full workspace backup or a completed live replacement. After real-ID mapping and dependency review, replace only the reviewed Qaloon roster with these fresh learners; do not merge old names or delete Conventional classmates/other Halaqat. Back up/review financial and historical dependencies first.",
+    "English, Mathematics and Basic Science are entirely unrecorded for all 24 learners; all 216 corresponding score cells remain explicit null. Do not infer Basic 5 or Basic 4 arms from other learners.",
+    "No real staff identity, parent phone, medical data, admission date, score correction or present-day attendance was invented."
+  ]
+}
