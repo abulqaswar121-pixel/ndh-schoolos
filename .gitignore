@@ -39,3 +39,10 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# Private school photo-review packages must never enter public Git history
+artifacts/private/
+
+# Python compiler/test bytecode
+__pycache__/
+*.py[cod]
